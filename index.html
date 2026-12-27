@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NGÔN TỪ – Rèn luyện nghệ thuật giao tiếp</title>
-<meta name="claude:search" content="Trang học tiếng Việt giao tiếp cho người đi làm: kho từ vựng theo chủ đề, bài sửa câu diễn đạt, tình huống ứng xử có phân tích, bài tư duy lập luận, kể chuyện và luyện nói có bấm giờ. Có lộ trình 30 ngày, ôn từ ngắt quãng, nhật ký và chấm điểm 5 tiêu chí. Giao diện sáng màu kem với xanh olive, giống một ứng dụng học kỹ năng mềm.">
+<meta name="claude:search" content="Trang học tiếng Việt giao tiếp cho người đi làm: kho từ vựng theo chủ đề, bài sửa câu diễn đạt, tình huống ứng xử có phân tích, bài tư duy lập luận, kể chuyện và luyện nói có bấm giờ. Có lộ trình 30 ngày, ôn từ ngắt quãng, nhật ký và chấm điểm 5 tiêu chí. Giao diện màu kem với điểm nhấn hồng nhạt, có thanh menu bên trái và nút đổi sáng tối, giống một ứng dụng học kỹ năng mềm.">
 <meta name="description" content="NGÔN TỪ – nền tảng rèn luyện nghệ thuật giao tiếp tiếng Việt: vốn từ, diễn đạt, ứng xử, tư duy, kể chuyện, luyện nói.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,8 +19,9 @@
   --line:light-dark(#E2D7C1,#3A362D);
   --ink:light-dark(#2A251E,#EEE8DB);
   --soft:light-dark(#6B6153,#B4AB9A);
-  --olive:light-dark(#4F5D32,#AFC283);
-  --olive-bg:light-dark(#E5E8D3,#2F3522);
+  --olive:light-dark(#B24D74,#F0A6C2);
+  --olive-bg:light-dark(#FBE3EC,#3E2631);
+  --pink:light-dark(#F7D7E3,#4A2A39);
   --brown:light-dark(#7A5636,#D2AC85);
   --brown-bg:light-dark(#F1E2D0,#3A2E22);
   --bad:light-dark(#9A3B2C,#E5927F);
@@ -67,8 +68,13 @@ nav.menu .grp{font-size:12px;font-weight:600;color:var(--brown);padding:16px 14p
 nav.menu .grp:first-child{padding-top:2px}
 nav.menu .ic{flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 nav.menu a:hover{background:var(--sand);color:var(--ink)}
-nav.menu a.on{background:var(--olive);color:var(--paper)}
+nav.menu a.on{background:var(--pink);color:var(--olive);font-weight:600}
 .scrim{display:none}
+.backbtn{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px 0 10px;margin:0 0 14px;border:1px solid var(--line);background:var(--paper);border-radius:999px;font-size:14px;color:var(--ink)}
+.backbtn:hover{border-color:var(--olive);color:var(--olive)}
+.backbtn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.themebtn{display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 14px;border:1px solid var(--line);background:var(--bg);border-radius:999px;font-size:14px;color:var(--ink)}
+.themebtn .ic{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 main{padding:28px 0 64px}
 footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px;padding:24px 0;background:var(--paper)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
@@ -114,12 +120,13 @@ hr{border:0;border-top:1px solid var(--line);margin:20px 0}
 .hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:stretch}
 .hero .intro{padding:12px 0}
 .hero .intro p{font-size:18px;color:var(--soft);max-width:34em}
-.wod{background:var(--olive);color:#F6F1E6;border-radius:16px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;min-height:320px}
+.wod{background:var(--pink);color:var(--ink);border-radius:16px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;min-height:320px}
 .wod .lbl{font-size:14px;opacity:.85}
 .wod .word{font-family:var(--serif);font-size:clamp(44px,7vw,76px);line-height:1;margin:18px 0 14px}
 .wod .mean{font-size:18px;max-width:30em}
-.wod .ex{font-family:var(--serif);font-style:italic;font-size:18px;border-left:3px solid #DCC6A5;padding-left:14px;margin-top:16px}
-.wod a{color:#F6F1E6}
+.wod .ex{font-family:var(--serif);font-style:italic;font-size:18px;border-left:3px solid var(--olive);padding-left:14px;margin-top:16px}
+.wod a{color:var(--olive);font-weight:500}
+.wod .lbl{color:var(--olive)}
 .stats .n{font-family:var(--serif);font-size:40px;line-height:1}
 .stats .k{font-size:14px;color:var(--soft);margin-top:6px}
 .today a.card{text-decoration:none;color:var(--ink);display:block}
@@ -257,6 +264,7 @@ pre,.scroll{overflow-x:auto}
       <button class="navbtn" type="button" data-act="nav-toggle" aria-label="Mở menu" aria-expanded="false">☰</button>
       <a class="logo" href="#">NGÔN <span>TỪ</span></a>
       <form class="search" role="search" onsubmit="return false"><input type="search" id="top-q" placeholder="Tìm kiến thức: từ chối, cảm ơn, lập luận…" aria-label="Tìm kiếm kiến thức"></form>
+      <button class="themebtn" id="theme-btn" type="button" data-act="theme" aria-label="Đổi giao diện sáng tối"></button>
       <a class="prog" href="#lo-trinh" title="Tiến độ lộ trình 30 ngày"><span class="track"><i id="prog-i" style="width:0"></i></span><span id="prog-t">0% lộ trình</span></a>
     </div>
   </div>
@@ -1513,6 +1521,834 @@ NT.speaking = {
   ]
 };
 
+/* NGÔN TỪ – Chủ đề Phỏng vấn xin việc
+   Thêm 3 tình huống (nhóm "phong-van" trong Giao tiếp ứng xử)
+   và bộ câu hỏi phỏng vấn thường gặp (chế độ luyện nói "phong-van") */
+window.NT = window.NT || {};
+
+NT.sitGroups.push({ id: "phong-van", name: "Phỏng vấn xin việc" });
+
+NT.situations.push(
+  { id: "ux31", group: "phong-van", title: "Vì sao bạn nghỉ việc ở công ty cũ?",
+    context: "Bạn nghỉ việc cũ vì quản lý trực tiếp hay thay đổi yêu cầu và ít ghi nhận. Người phỏng vấn hỏi: “Vì sao bạn rời công ty trước?”",
+    question: "Bạn trả lời thế nào?",
+    options: [
+      { t: "Em đã học được nhiều ở công ty cũ, nhất là quy trình đối soát. Sau hai năm, em muốn làm sâu hơn về vận hành quỹ, mà vị trí ở đó không có hướng này. Vị trí bên anh chị đúng mảng em muốn theo.", r: "tot", pros: "Ghi nhận nơi cũ, lý do hướng tới tương lai, nối thẳng sang vị trí đang ứng tuyển. Thật, vì đó cũng là một lý do có thật.", cons: "Nếu bị hỏi sâu về quản lý cũ, cần một câu trả lời trung thực, ngắn, không chê bai." },
+      { t: "Sếp cũ của em rất khó tính, thay đổi liên tục và không ghi nhận nhân viên.", r: "tranh", pros: "Thật lòng.", cons: "Chê người cũ làm người phỏng vấn lo bạn sẽ nói về họ như vậy sau này. Câu trả lời xoay quanh quá khứ, không nói gì về điều bạn muốn." },
+      { t: "Dạ em muốn tìm môi trường mới để phát triển bản thân ạ.", r: "tam", pros: "An toàn, không chê ai.", cons: "Câu ai cũng nói, không có thông tin. Người phỏng vấn sẽ hỏi tiếp “phát triển cái gì?”." }
+    ],
+    best: "Nói một điều bạn học được ở nơi cũ, rồi nói điều bạn muốn mà nơi cũ không có, rồi nối sang vị trí mới. Nếu được hỏi về khó khăn với quản lý, nói ngắn về cách làm việc khác nhau và điều bạn đã học, không kể lỗi của người khác.",
+    avoid: ["Chê công ty hoặc sếp cũ", "Nói vì lương nếu đó không phải lý do chính", "Trả lời chung chung “môi trường mới”", "Kể dài về mâu thuẫn"] },
+  { id: "ux32", group: "phong-van", title: "Mức lương mong muốn của bạn là bao nhiêu?",
+    context: "Vòng phỏng vấn thứ hai, trưởng phòng hỏi: “Mức lương mong muốn của em là bao nhiêu?” Bạn đã tìm hiểu mặt bằng thị trường cho vị trí này là 18 đến 22 triệu.",
+    question: "Bạn trả lời thế nào?",
+    options: [
+      { t: "Dựa trên mặt bằng vị trí này và kinh nghiệm hai năm đối soát của em, em mong mức khoảng 20 đến 22 triệu. Em cũng muốn hiểu thêm về thưởng và lộ trình xét lương bên mình để cân nhắc tổng thể ạ.", r: "tot", pros: "Đưa khoảng số có căn cứ, mở đường trao đổi tổng thu nhập, không ép.", cons: "Cần chắc chắn khoảng số mình đưa là mức mình thật sự chấp nhận được." },
+      { t: "Dạ em sao cũng được ạ, tùy công ty.", r: "tranh", pros: "Có vẻ dễ chịu.", cons: "Mất quyền thương lượng, có thể nhận mức thấp hơn thị trường. Người phỏng vấn cũng thấy bạn chưa chuẩn bị." },
+      { t: "Em muốn 30 triệu.", r: "tam", pros: "Rõ ràng.", cons: "Cao hơn hẳn thị trường mà không có lý do, dễ bị loại hoặc phải hạ xuống, mất thế." }
+    ],
+    best: "Chuẩn bị trước khoảng số theo thị trường. Nói khoảng, kèm một hai căn cứ (kinh nghiệm, kỹ năng hiếm). Hỏi thêm về thưởng, phúc lợi, lộ trình xét lương để so sánh tổng thể.",
+    avoid: ["Nói “sao cũng được”", "Đưa con số không có căn cứ", "Nói lương cũ nếu không được hỏi", "Kể nhu cầu cá nhân (trả nợ, mua nhà) làm lý do"] },
+  { id: "ux33", group: "phong-van", title: "Bạn có câu hỏi gì cho chúng tôi không?",
+    context: "Cuối buổi phỏng vấn, người phỏng vấn hỏi: “Em có câu hỏi gì cho bọn chị không?”",
+    question: "Bạn nói gì?",
+    options: [
+      { t: "Dạ có ạ. Trong ba tháng đầu, chị mong người ở vị trí này làm được những gì? Và nhóm mình hiện đang gặp khó khăn lớn nhất ở khâu nào ạ?", r: "tot", pros: "Hỏi về công việc thật, cho thấy bạn nghĩ đến việc làm tốt từ đầu. Câu trả lời giúp bạn biết vị trí có hợp không.", cons: "Nên chuẩn bị sẵn 2–3 câu, chọn câu chưa được nhắc trong buổi." },
+      { t: "Dạ em không có câu hỏi gì ạ.", r: "tranh", pros: "Kết thúc nhanh.", cons: "Dễ bị hiểu là bạn không quan tâm hoặc không chuẩn bị." },
+      { t: "Công ty mình có cho làm từ xa và nghỉ phép nhiều không ạ?", r: "tam", pros: "Câu hỏi chính đáng.", cons: "Hỏi về quyền lợi đầu tiên dễ tạo ấn tượng bạn quan tâm nghỉ hơn làm. Để câu này sau, hoặc hỏi bộ phận nhân sự." }
+    ],
+    best: "Chuẩn bị 2–3 câu về công việc: kỳ vọng ba tháng đầu, cách đánh giá, khó khăn của nhóm, người mình sẽ làm việc cùng. Hỏi một câu, lắng nghe, có thể nói ngắn mình sẽ đóng góp vào đó thế nào.",
+    avoid: ["Nói “không có câu hỏi”", "Hỏi điều đã có trên website hoặc đã được nói", "Mở đầu bằng câu hỏi về lương, nghỉ phép"] }
+);
+
+NT.speaking.modes.push({ id: "phong-van", name: "Câu hỏi phỏng vấn", desc: "Những câu hỏi phỏng vấn hay gặp nhất. Trả lời 1–2 phút, có ví dụ thật, có kết quả.", time: 120 });
+
+NT.speaking.interview = [
+  { q: "Bạn hãy giới thiệu ngắn về bản thân.", hint: "Ba phần, dưới 1 phút: hiện tại bạn làm gì, kinh nghiệm liên quan nhất, vì sao bạn quan tâm vị trí này.", sample: "Em là Lan, hai năm nay em làm chuyên viên đối soát giao dịch ở một công ty chứng khoán. Việc chính của em là khớp lệnh và xử lý sai lệch, trung bình 300 giao dịch mỗi ngày. Em muốn chuyển sang vận hành quỹ vì em thích phần quy trình và kiểm soát, và vị trí bên anh chị đúng mảng đó." },
+  { q: "Điểm mạnh lớn nhất của bạn là gì?", hint: "Một điểm mạnh liên quan tới vị trí, kèm một ví dụ có kết quả.", sample: "Điểm mạnh của em là cẩn thận với số liệu. Năm ngoái em phát hiện một lỗi công thức làm báo cáo lệch 300 triệu trước hạn nộp hai ngày, và sửa kịp. Từ đó nhóm em áp dụng kiểm tra chéo cho mọi bảng quan trọng." },
+  { q: "Điểm yếu của bạn là gì?", hint: "Một điểm yếu thật, không phải điểm mạnh trá hình; nói ví dụ và việc bạn đang làm để khắc phục.", sample: "Em hay ngại từ chối, nên có lúc nhận thêm việc rồi bị dồn. Từ đầu năm, trước khi nhận việc em hỏi lại hạn và thứ tự ưu tiên với trưởng nhóm. Ba tháng gần đây em không bị trễ hạn lần nào." },
+  { q: "Kể về một lần bạn mắc sai lầm trong công việc.", hint: "Nhận sai thật, phần lớn thời gian nói về cách xử lý và điều học được.", sample: "Có lần em gửi nhầm file báo giá cũ cho khách. Em gọi xin lỗi khách ngay trong buổi sáng, gửi bản đúng và báo trưởng phòng. Sau đó em đề xuất tách thư mục file cũ, và từ đó em luôn kiểm tra ngày trên file trước khi gửi." },
+  { q: "Bạn xử lý thế nào khi có nhiều việc gấp cùng lúc?", hint: "Một tình huống thật: bạn xếp ưu tiên ra sao, báo ai, kết quả thế nào.", sample: "Cuối quý vừa rồi em có ba việc cùng hạn. Em liệt kê ra, hỏi trưởng nhóm việc nào ảnh hưởng tới khách trước, làm việc đó trước và báo sớm là một việc sẽ trễ một ngày. Cả ba việc xong, chỉ một việc lùi một ngày đã thống nhất trước." },
+  { q: "Vì sao chúng tôi nên chọn bạn?", hint: "Nối hai ba điểm của bạn với đúng điều vị trí cần, không so sánh với người khác.", sample: "Vị trí này cần người quen quy trình đối soát và cẩn thận với số liệu. Em đã làm đúng việc đó hai năm, xử lý khoảng 300 giao dịch mỗi ngày, và em đã từng đề xuất một bước kiểm tra giúp nhóm giảm lỗi. Em cũng đang học thêm về chứng chỉ quỹ để bắt nhịp nhanh." },
+  { q: "Bạn thấy mình ở đâu sau 5 năm nữa?", hint: "Mục tiêu thật, gắn với vị trí, không nghe như sẽ rời đi sớm hay muốn thay sếp.", sample: "Trong năm năm tới em muốn vững chuyên môn vận hành quỹ đến mức có thể hướng dẫn người mới và phụ trách một mảng quy trình. Em nghĩ vị trí này là bước đầu đúng hướng." },
+  { q: "Kể về một lần bạn bất đồng với đồng nghiệp hoặc cấp trên.", hint: "Có bất đồng thật, bạn nói gì, dựa trên căn cứ nào, kết quả và điều học được.", sample: "Trưởng phòng muốn bỏ bước kiểm thử để ra mắt sớm. Em xin mười phút, đưa số liệu lỗi lần trước làm mất 40 đơn, và đề xuất kiểm thử rút gọn ba ngày. Chị đồng ý, ra mắt chậm hai ngày nhưng không có lỗi thanh toán." },
+  { q: "Bạn biết gì về công ty chúng tôi?", hint: "Hai ba điều cụ thể bạn tìm hiểu được, và vì sao điều đó làm bạn quan tâm.", sample: "Em biết bên mình đang quản lý ba quỹ mở và vừa ra quỹ trái phiếu năm nay. Em đọc báo cáo thường niên thấy số nhà đầu tư cá nhân tăng mạnh, nên em đoán khâu vận hành đang cần thêm người. Đó cũng là lý do em ứng tuyển." },
+  { q: "Bạn làm việc thế nào khi bị áp lực?", hint: "Một lần cụ thể, cách bạn giữ bình tĩnh và tổ chức công việc, không chỉ nói “em chịu áp lực tốt”.", sample: "Kỳ quyết toán năm ngoái, hệ thống lỗi đúng ngày cuối. Em chia việc theo mức gấp, báo khách hàng lớn trước về khả năng chậm, và làm thủ công phần quan trọng nhất. Mọi việc xong trước nửa đêm. Em học được là báo sớm giúp mọi người bình tĩnh hơn." },
+  { q: "Vì sao có khoảng trống trong quá trình làm việc của bạn?", hint: "Nói thật, ngắn, không xin lỗi nhiều; nói bạn đã làm gì trong thời gian đó và vì sao giờ sẵn sàng.", sample: "Em nghỉ sáu tháng để học thạc sĩ toàn thời gian. Trong thời gian đó em làm đề tài về quản trị rủi ro quỹ, rất gần với vị trí này. Giờ em đã xong phần học trên lớp và sẵn sàng đi làm toàn thời gian." },
+  { q: "Khi nào bạn có thể bắt đầu?", hint: "Nói rõ thời gian báo trước với nơi cũ; cho thấy bạn có trách nhiệm bàn giao.", sample: "Em cần báo trước 30 ngày với công ty hiện tại để bàn giao cho người thay. Nếu bên mình nhận em, em có thể bắt đầu từ đầu tháng sau." }
+];
+
+/* NGÔN TỪ – Chủ đề Tình yêu và Hài hước
+   Nhóm từ mới (extra: không đưa vào lộ trình 30 ngày để giữ tiến độ cũ),
+   tình huống ux34–ux39, mô phỏng mp11, bài kể ks13, thơ tỏ tình (tự sáng tác), chuyện cười (tự sáng tác). */
+window.NT = window.NT || {};
+
+NT.vocabGroups.push({
+  id: "tinh-yeu", extra: true,
+  name: "Từ ngữ về tình yêu",
+  desc: "Gọi đúng tên những cảm xúc khi thương một người, để nói ra chân thành mà không sến.",
+  items: [
+    { w: "cảm nắng", m: "Bắt đầu có cảm tình, thấy thích một người sau vài lần gặp.", n: "Khẩu ngữ, nhẹ nhàng, hơi đùa. Hợp kể với bạn bè hơn là nói thẳng với người kia.", s: "để ý, say nắng", a: "dửng dưng", e: "Hình như tớ cảm nắng anh chàng phòng bên rồi.", x: "Tớ yêu anh ấy mất rồi, mới gặp hai lần thôi.", y: "Mới gặp hai lần mà tớ đã hơi cảm nắng anh ấy.", v: "Đúng mức cảm xúc lúc đầu, không vội gọi là yêu." },
+    { w: "rung động", m: "Lòng xao xuyến, có cảm xúc thật trước một người.", n: "Trang trọng và chân thành hơn “cảm nắng”.", s: "xao xuyến, động lòng", a: "thờ ơ", e: "Lần đầu tiên sau nhiều năm, chị thấy mình rung động.", x: "Tớ có cảm giác gì đó với cậu, kiểu kiểu vậy.", y: "Mấy tháng nay, tớ thấy mình rung động mỗi lần cậu nhắn tin.", v: "Gọi tên cảm xúc và có chi tiết thật, người nghe tin hơn." },
+    { w: "thầm thương", m: "Thương một người nhưng giữ trong lòng, chưa nói ra.", n: "Hay đi với “trộm nhớ”. Gợi sự kín đáo, có chút văn chương.", s: "thầm thương trộm nhớ, thích thầm", a: "công khai", e: "Cậu ấy thầm thương cô bạn cùng lớp suốt ba năm cấp ba.", x: "Tớ crush cậu lâu lắm rồi mà không dám nói.", y: "Tớ thầm thương cậu từ hồi năm nhất, hôm nay mới dám nói.", v: "Từ tiếng Việt gần gũi, có thời gian cụ thể." },
+    { w: "tương tư", m: "Nhớ nhung một người đến mức ngẩn ngơ, thường là nhớ một chiều.", n: "Sắc thái văn chương, dùng đùa trong đời thường cũng hợp.", s: "ôm mộng, nhớ nhung", a: "", e: "Từ hôm gặp cô ấy ở hội thảo, anh ta tương tư cả tuần.", x: "Tớ nhớ cậu nhiều lắm luôn ấy.", y: "Từ hôm đi Đà Lạt về, tớ cứ tương tư cái quán nhỏ có cậu ngồi đối diện.", v: "Gắn nỗi nhớ với một hình ảnh, câu nói có hồn hơn." },
+    { w: "đơn phương", m: "Tình cảm chỉ từ một phía, người kia không đáp lại.", n: "Nói về mình thì thật lòng mà không cần bi lụy.", s: "một chiều", a: "tình cảm hai phía", e: "Mình từng đơn phương một người suốt hai năm.", x: "Tớ thật thảm hại, yêu người không yêu mình.", y: "Tớ đơn phương cậu ấy một thời gian. Giờ nghĩ lại thấy cũng đẹp.", v: "Kể lại trải nghiệm mà không tự hạ thấp mình." },
+    { w: "ngại ngùng", m: "Rụt rè, e thẹn, khó nói ra điều mình nghĩ.", n: "Có thể nói thẳng cảm giác này ra để phá băng.", s: "e thẹn, bẽn lẽn", a: "tự nhiên, bạo dạn", e: "Lần đầu hẹn hò, hai đứa đều ngại ngùng, chỉ nói chuyện thời tiết.", x: "(im lặng, nhìn điện thoại suốt buổi)", y: "Thật ra tớ hơi ngại, lần đầu đi cà phê riêng với cậu mà.", v: "Nói ra sự ngại làm không khí nhẹ đi ngay." },
+    { w: "bồi hồi", m: "Xúc động, lòng xốn xang khi nhớ lại hay sắp gặp điều gì.", n: "Hay dùng khi nhớ kỷ niệm, gặp lại người cũ, về nơi cũ.", s: "xốn xang, xao xuyến", a: "bình thản", e: "Đi qua cổng trường cũ, tôi bồi hồi nhớ buổi hẹn đầu.", x: "Tôi cảm thấy rất nhiều cảm xúc.", y: "Đọc lại tin nhắn đầu tiên của em, anh vẫn thấy bồi hồi.", v: "Một từ chính xác thay cho “rất nhiều cảm xúc”." },
+    { w: "nhung nhớ", m: "Nhớ da diết, kéo dài.", n: "Văn chương hơn “nhớ”. Dùng trong thư, thơ, lời nhắn tình cảm.", s: "da diết, mong nhớ", a: "lãng quên", e: "Xa nhau hai tháng, ngày nào cũng nhung nhớ.", x: "Nhớ em quá trời quá đất.", y: "Ở đây trời mưa suốt, anh nhung nhớ cái ô đỏ em hay che chung.", v: "Nỗi nhớ gắn với chi tiết thật, đọc lên thấy được." },
+    { w: "đồng điệu", m: "Cùng nhịp, hợp nhau trong suy nghĩ và cảm xúc.", n: "Hay dùng để nói vì sao mình thích một người.", s: "hợp nhau, tâm đầu ý hợp", a: "lệch nhịp, khác biệt", e: "Hai người đồng điệu đến mức gọi cùng một món.", x: "Tớ thấy bọn mình hợp nhau ghê.", y: "Tớ thấy hai đứa đồng điệu: cùng thích đi bộ đêm, cùng ghét phim kinh dị.", v: "Có ví dụ chứng minh sự “hợp nhau”." },
+    { w: "chung thủy", m: "Trước sau một lòng với người mình yêu.", n: "Từ nặng, trang trọng; hợp nói về giá trị, ít dùng để hứa vội.", s: "son sắt, một lòng", a: "phụ bạc, thay lòng", e: "Ông bà chung thủy với nhau hơn năm mươi năm.", x: "Anh hứa sẽ yêu em mãi mãi không bao giờ thay đổi.", y: "Anh không hứa điều gì quá xa. Anh chỉ hứa mỗi ngày đều giữ lời với em.", v: "Lời hứa vừa sức dễ tin hơn lời thề lớn." },
+    { w: "vụng về", m: "Không khéo, lúng túng khi làm hay nói.", n: "Thừa nhận mình vụng về khi tỏ tình thường làm lời nói chân thật hơn.", s: "lóng ngóng, lúng túng", a: "khéo léo", e: "Anh vụng về đưa bó hoa, làm rơi mất thiệp.", x: "Anh không giỏi ăn nói nên thôi không nói nữa.", y: "Anh vụng về lắm, nói không hay, nhưng anh muốn em biết là anh thích em.", v: "Biến sự vụng về thành chỗ đáng tin." },
+    { w: "mạnh dạn", m: "Can đảm làm điều mình ngại.", n: "Hay dùng khi tự động viên: “mạnh dạn nói ra”.", s: "bạo dạn, dám", a: "rụt rè", e: "Cuối cùng cô ấy mạnh dạn rủ anh đi xem phim.", x: "Thôi chắc người ta không thích mình đâu.", y: "Mình cứ mạnh dạn rủ một lần. Không đi thì cũng chỉ là một câu trả lời.", v: "Nhìn lời từ chối đúng kích cỡ, bớt sợ." },
+    { w: "trân quý", m: "Coi là quý giá và nâng niu.", n: "Hay dùng khi nói về người, về khoảng thời gian bên nhau.", s: "nâng niu, quý trọng", a: "xem nhẹ", e: "Anh trân quý từng buổi tối hai đứa nấu ăn cùng nhau.", x: "Cảm ơn em đã ở bên anh.", y: "Anh trân quý những tối mình nấu ăn rồi kể nhau nghe chuyện cơ quan.", v: "Nói rõ điều mình quý, lời cảm ơn có hình ảnh." },
+    { w: "hờn dỗi", m: "Giận nhẹ kèm chút nũng nịu, mong được dỗ.", n: "Nhẹ hơn “giận”. Nói ra lý do sớm giúp không thành khó chịu thật.", s: "dỗi, giận yêu", a: "làm lành", e: "Cô ấy hờn dỗi vì anh quên ngày kỷ niệm.", x: "Không có gì. (rồi im lặng cả tối)", y: "Em hơi dỗi vì anh quên ngày kỷ niệm. Tối nay đi ăn bù em nhé.", v: "Nói rõ vì sao dỗi và cần gì, người kia biết dỗ thế nào." },
+    { w: "thấu cảm", m: "Hiểu và cảm được điều người kia đang trải qua như chính mình.", n: "Sâu hơn “thông cảm”. Thể hiện bằng lắng nghe, không vội khuyên.", s: "đồng cảm", a: "vô cảm", e: "Anh không khuyên gì, chỉ ngồi nghe, và cô thấy mình được thấu cảm.", x: "Thôi có gì đâu, chuyện nhỏ mà em.", y: "Chắc hôm nay em mệt lắm. Em kể anh nghe đi, anh nghe hết.", v: "Không xem nhẹ cảm xúc người kia, mời họ chia sẻ." }
+  ]
+});
+
+NT.vocabGroups.push({
+  id: "hai-huoc", extra: true,
+  name: "Từ ngữ về hài hước",
+  desc: "Hiểu các kiểu đùa để biết đùa thế nào thì duyên, thế nào thì thành vô duyên.",
+  items: [
+    { w: "dí dỏm", m: "Vui, có duyên một cách nhẹ nhàng, thông minh.", n: "Lời khen tinh tế cho người nói chuyện vui mà không lố.", s: "hóm hỉnh, duyên dáng", a: "nhạt, khô khan", e: "Bài phát biểu ngắn mà dí dỏm, ai cũng nhớ.", x: "Anh ấy nói chuyện buồn cười lắm.", y: "Anh ấy nói chuyện dí dỏm, chuyện khô như báo cáo thuế mà vẫn làm cả phòng cười.", v: "Khen đúng kiểu hài, có ví dụ." },
+    { w: "hóm hỉnh", m: "Có óc đùa vui, hay nói những câu bất ngờ, thông minh.", n: "Gần “dí dỏm”, thường dùng cho tính cách lâu dài.", s: "tếu, dí dỏm", a: "nghiêm nghị", e: "Ông nội hóm hỉnh, tuổi tám mươi vẫn hay trêu cháu.", x: "Ông vui tính.", y: "Ông hóm hỉnh lắm, cháu hỏi tuổi thì ông bảo “mười tám, năm lần”.", v: "Một câu nói của nhân vật thay cho tính từ chung." },
+    { w: "có duyên", m: "Có sức thu hút tự nhiên khi nói, kể, đùa.", n: "“Có duyên” khác “cố gây cười”: người có duyên không cần ép người khác cười.", s: "duyên dáng", a: "vô duyên, nhạt", e: "Cô ấy kể chuyện có duyên, chuyện nhỏ cũng hấp dẫn.", x: "Bạn ấy nói chuyện được.", y: "Bạn ấy kể chuyện có duyên, biết dừng đúng chỗ để mọi người tự cười.", v: "Chỉ ra cái duyên nằm ở đâu." },
+    { w: "tự trào", m: "Tự đùa về chính mình.", n: "Kiểu hài an toàn nhất: làm người khác cười mà không ai bị tổn thương.", s: "tự giễu", a: "", e: "Anh ấy tự trào về khả năng nấu ăn, cả nhà cười nghiêng ngả.", x: "Nhìn cái Nam kìa, béo như con heo.", y: "Mình định ăn kiêng từ thứ Hai, chỉ là mình chưa nói thứ Hai năm nào.", v: "Đùa về mình thay vì đùa về ngoại hình người khác." },
+    { w: "châm biếm", m: "Dùng lời hài hước để phê phán điều xấu, điều vô lý.", n: "Hợp với hiện tượng, cơ chế; dễ gây tổn thương khi nhắm vào một người cụ thể.", s: "trào phúng, đả kích", a: "ca ngợi", e: "Bài viết châm biếm thói họp hành dài dòng.", x: "Ông trưởng phòng mình đúng là họp để mà họp.", y: "Có những cuộc họp mà kết luận duy nhất là hẹn họp tiếp.", v: "Châm biếm hiện tượng, không nhắm vào cá nhân." },
+    { w: "mỉa mai", m: "Nói ngược ý để chê, giễu người khác.", n: "Dễ làm người nghe tổn thương, nhất là trong tin nhắn vì không có giọng điệu.", s: "khích bác, nói kháy", a: "chân thành", e: "“Giỏi quá nhỉ, trễ có hai tiếng” là câu mỉa mai.", x: "Ồ, hôm nay đến sớm thế, mới 10 giờ.", y: "Hôm nay em đến muộn, có chuyện gì không? Họp 9 giờ mai em đến sớm giúp chị nhé.", v: "Nói thẳng điều cần nói thay vì mỉa." },
+    { w: "trêu chọc", m: "Đùa để người khác ngượng hoặc phản ứng, cho vui.", n: "Vui khi cả hai cùng cười; thành bắt nạt khi chỉ một bên cười.", s: "chọc ghẹo, trêu", a: "", e: "Bạn bè trêu chọc nhau chuyện người yêu là chuyện thường.", x: "Ơ lại ế à, ba mươi rồi còn gì.", y: "(Nếu người kia không cười) Thôi tớ không trêu chuyện này nữa, xin lỗi cậu nhé.", v: "Biết dừng khi người kia không còn thấy vui." },
+    { w: "pha trò", m: "Cố ý nói, làm cho mọi người cười.", n: "Pha trò đúng lúc làm dịu không khí; lúc người khác đang nghiêm túc thì dễ thành coi nhẹ.", s: "làm trò, chọc cười", a: "nghiêm túc", e: "Họp căng quá, chị trưởng nhóm pha trò một câu cho mọi người thở.", x: "(Pha trò khi đồng nghiệp đang kể chuyện buồn)", y: "Chờ người kia nói hết, hỏi thăm trước, chuyện vui để sau.", v: "Pha trò đúng thời điểm mới là duyên." },
+    { w: "câu chốt", m: "Câu cuối cùng của chuyện cười, nơi điều bất ngờ bật ra.", n: "Kể chuyện cười hay là giữ câu chốt đến cuối, không lộ trước, ngừng một nhịp trước khi nói.", s: "điểm gây cười", a: "", e: "Anh ấy kể dài mà câu chốt lại nói trước, nên chẳng ai cười.", x: "Chuyện này buồn cười lắm nè, con mèo nó mở được tủ lạnh…", y: "Nhà tớ nuôi mèo để bắt chuột. Ba tháng rồi, chuột vẫn chạy khắp bếp. Còn mèo… đã học được cách mở tủ lạnh.", v: "Giữ bất ngờ đến cuối, có nhịp dừng." },
+    { w: "dở khóc dở cười", m: "Tình huống vừa đáng buồn vừa buồn cười.", n: "Hợp để kể những chuyện trớ trêu của chính mình.", s: "trớ trêu, khóc không được cười không xong", a: "", e: "Đi phỏng vấn mặc áo trái, đúng là dở khóc dở cười.", x: "Hôm đó xui ơi là xui.", y: "Hôm đó đúng là dở khóc dở cười: chuẩn bị cả tuần, vào phòng mới biết mình mặc áo trái.", v: "Gọi đúng tên kiểu tình huống và cho người nghe thấy chi tiết." },
+    { w: "nhạt", m: "Câu đùa không gây cười, thiếu duyên.", n: "Nói “mình đùa nhạt quá” là cách tự cứu nhẹ nhàng khi không ai cười.", s: "vô duyên, nhạt nhẽo", a: "duyên", e: "Câu đùa nhạt quá, cả phòng im phăng phắc.", x: "(Giải thích câu đùa thêm ba lần)", y: "Thôi câu này nhạt rồi, mình vào việc nhé.", v: "Tự nhận và đi tiếp tốt hơn cố giải thích câu đùa." },
+    { w: "cười xòa", m: "Cười cho qua, xí xóa một chuyện không vui.", n: "Hợp với chuyện nhỏ; chuyện lớn mà chỉ cười xòa có thể bị xem là không nghiêm túc.", s: "cười trừ, xí xóa", a: "để bụng", e: "Bị nhầm tên, anh cười xòa rồi tự giới thiệu lại.", x: "Anh gọi sai tên em rồi đấy, em là Hà chứ không phải Hoa!", y: "(Cười xòa) Dạ em là Hà ạ, tên hai đứa mình hay bị nhầm lắm.", v: "Sửa thông tin mà không làm người kia ngượng." }
+  ]
+});
+
+NT.sitGroups.push({ id: "tinh-yeu", name: "Tình yêu và tỏ tình" }, { id: "hai-huoc", name: "Hài hước đúng lúc" });
+
+NT.situations.push(
+  { id: "ux34", group: "tinh-yeu", title: "Tỏ tình với người bạn thân",
+    context: "Bạn thích người bạn thân đã ba năm. Bạn muốn nói ra nhưng sợ mất cả tình bạn.",
+    question: "Bạn nói thế nào?",
+    options: [
+      { t: "(Hẹn gặp riêng, lúc cả hai thoải mái) Tớ muốn nói thật một chuyện. Tớ thích cậu, không phải kiểu bạn bè. Cậu không cần trả lời ngay đâu, và dù thế nào tớ vẫn muốn là bạn cậu.", r: "tot", pros: "Rõ ràng, chân thành, không ép trả lời, giữ đường lui cho cả hai.", cons: "Cần can đảm và chấp nhận câu trả lời có thể là không." },
+      { t: "Nhắn một tin dài lúc nửa đêm, kể hết cảm xúc ba năm qua.", r: "tam", pros: "Dễ nói hơn khi không phải nhìn mặt.", cons: "Tin dài lúc nửa đêm dễ tạo áp lực, người kia khó trả lời; nhiều chuyện quan trọng nên nói trực tiếp." },
+      { t: "Hay là mình yêu nhau cho đỡ tốn tiền đi ăn nhỉ, haha.", r: "tranh", pros: "Đỡ ngượng.", cons: "Nửa đùa nửa thật khiến người kia không biết bạn nghiêm túc hay không. Nếu bị từ chối, cả hai càng khó xử." }
+    ],
+    best: "Chọn lúc riêng tư, nói thẳng và ngắn. Kể một chi tiết thật cho thấy bạn đã để ý lâu. Nói rõ người kia không phải trả lời ngay và bạn trân trọng tình bạn dù kết quả thế nào.",
+    avoid: ["Đùa nửa thật nửa đùa", "Tỏ tình trước đông người, tạo áp lực phải đồng ý", "Ép trả lời ngay", "Dọa cắt đứt tình bạn nếu bị từ chối"] },
+  { id: "ux35", group: "tinh-yeu", title: "Lời tỏ tình bị từ chối",
+    context: "Bạn vừa tỏ tình và người kia nói nhẹ nhàng: “Tớ quý cậu, nhưng tớ không có tình cảm như vậy.”",
+    question: "Bạn đáp lại thế nào?",
+    options: [
+      { t: "Cảm ơn cậu đã nói thật. Tớ buồn một chút, nhưng tớ hiểu. Cho tớ ít thời gian, rồi mình vẫn đi cà phê như cũ nhé.", r: "tot", pros: "Tôn trọng câu trả lời, thành thật với cảm xúc, giữ lại tình bạn mà không gượng ép.", cons: "Cần thật sự cho mình thời gian, không cố tỏ ra ổn ngay." },
+      { t: "Tại sao? Tớ có gì không tốt? Cậu thích người khác à?", r: "tranh", pros: "Muốn hiểu lý do.", cons: "Ép người kia giải thích, biến lời từ chối thành cuộc tra hỏi. Người kia sẽ ngại gặp lại bạn." },
+      { t: "(Không nói gì, về nhà chặn liên lạc.)", r: "tam", pros: "Bảo vệ cảm xúc lúc đó.", cons: "Người kia không hiểu chuyện gì, cảm thấy có lỗi. Nếu cần khoảng cách, nói ra một câu ngắn thì tốt hơn." }
+    ],
+    best: "Cảm ơn vì người kia thật lòng, nói thật là bạn buồn, xin chút thời gian. Đừng hỏi dồn lý do. Nếu cần giãn cách, nói một câu: “Tớ cần một thời gian không gặp, không phải vì giận cậu.”",
+    avoid: ["Hỏi dồn vì sao", "Trách người kia đã “cho hy vọng”", "Kể chuyện bị từ chối với bạn chung", "Cố tỏ tình lại nhiều lần"] },
+  { id: "ux36", group: "tinh-yeu", title: "Từ chối lời tỏ tình một cách tế nhị",
+    context: "Một đồng nghiệp ngồi cùng phòng tỏ tình với bạn. Bạn quý anh ấy nhưng không có tình cảm, và vẫn phải làm việc cùng nhau hằng ngày.",
+    question: "Bạn trả lời thế nào?",
+    options: [
+      { t: "Cảm ơn anh đã nói thật, em biết không dễ. Nhưng em chỉ xem anh là đồng nghiệp em quý, em không có tình cảm như vậy. Em mong mình vẫn làm việc thoải mái với nhau.", r: "tot", pros: "Rõ ràng là “không”, tôn trọng sự can đảm của người kia, định hướng lại mối quan hệ công việc.", cons: "Người kia vẫn sẽ buồn; đó là điều không tránh được." },
+      { t: "Để em suy nghĩ thêm nhé. (Dù đã biết câu trả lời là không.)", r: "tranh", pros: "Tránh làm người kia buồn ngay.", cons: "Tạo hy vọng giả, kéo dài khó xử, đến lúc từ chối thật còn đau hơn." },
+      { t: "Em chưa muốn yêu ai lúc này.", r: "tam", pros: "Nhẹ nhàng.", cons: "Nếu không đúng sự thật, người kia có thể chờ đợi hoặc hỏi lại sau vài tháng." }
+    ],
+    best: "Cảm ơn trước, từ chối rõ trong một câu, không đưa lý do có thể bị “sửa” (như bận, chưa muốn yêu). Ở nơi làm việc, giữ thái độ bình thường hôm sau, không kể cho đồng nghiệp khác.",
+    avoid: ["Hứa hẹn mơ hồ", "Cười cợt hay kể lại cho người khác", "Tránh mặt đột ngột", "Đưa lý do không thật"] },
+
+  { id: "ux37", group: "hai-huoc", title: "Câu đùa làm đồng nghiệp phật ý",
+    context: "Trong họp, bạn đùa: “Chờ chị Mai gõ xong biên bản chắc mình kịp ăn trưa.” Mọi người cười, nhưng chị Mai im lặng, mặt không vui.",
+    question: "Bạn làm gì?",
+    options: [
+      { t: "Sau họp, nhắn riêng: “Chị ơi, câu đùa lúc nãy của em không hay, em xin lỗi chị. Biên bản chị làm kỹ nhất phòng, em không có ý chê.”", r: "tot", pros: "Nhận ra câu đùa vượt mức, xin lỗi riêng, nói điều thật về người kia.", cons: "Hơi ngượng, nhưng giữ được quan hệ." },
+      { t: "Đùa thôi mà chị, sao chị nhạy cảm thế.", r: "tranh", pros: "Không có.", cons: "Đổ lỗi cho người bị đùa, làm họ tổn thương thêm." },
+      { t: "Lờ đi, chắc chị ấy quên nhanh thôi.", r: "tam", pros: "Không phải nói chuyện khó.", cons: "Người kia có thể để bụng lâu. Mọi người cũng học được rằng đùa kiểu đó là bình thường." }
+    ],
+    best: "Khi một câu đùa làm ai đó không vui, xin lỗi ngắn, riêng, không giải thích dài về ý tốt của mình. Lần sau đùa về tình huống hoặc về chính mình, không về tốc độ, ngoại hình hay năng lực của một người cụ thể.",
+    avoid: ["Nói “đùa thôi mà”", "Đổ cho người kia nhạy cảm", "Lặp lại câu đùa vì thấy người khác cười"] },
+  { id: "ux38", group: "hai-huoc", title: "Mở đầu bài phát biểu bằng chút hài hước",
+    context: "Bạn được mời phát biểu 3 phút ở tiệc tất niên của phòng. Năm ngoái người phát biểu nói quá dài, ai cũng sốt ruột.",
+    question: "Câu mở đầu nào hợp nhất?",
+    options: [
+      { t: "Em hứa phát biểu đúng ba phút, vì em biết mọi người ở đây vì lẩu chứ không vì em.", r: "tot", pros: "Tự trào nhẹ, nói đúng điều cả phòng đang nghĩ, tạo thiện cảm ngay.", cons: "Phải giữ lời: nói ngắn thật." },
+      { t: "Trước khi bắt đầu, em xin kể một chuyện cười em đọc trên mạng…", r: "tam", pros: "Có thể gây cười.", cons: "Chuyện cười không liên quan đến phòng thường kém duyên; nếu mọi người đã nghe rồi thì thành nhạt." },
+      { t: "Em hy vọng năm nay em không nói dài như anh Tuấn năm ngoái.", r: "tranh", pros: "Mọi người có thể cười.", cons: "Đùa trên lưng một đồng nghiệp cụ thể trước đông người, dễ làm anh Tuấn ngượng." }
+    ],
+    best: "Câu đùa mở đầu tốt nhất thường là tự trào, gắn với hoàn cảnh chung của cả phòng. Một câu là đủ, rồi vào nội dung. Giữ đúng điều bạn vừa hứa (nói ngắn) thì câu đùa mới trọn.",
+    avoid: ["Đùa về một người cụ thể", "Kể chuyện cười dài không liên quan", "Cười trước khi mọi người cười"] },
+  { id: "ux39", group: "hai-huoc", title: "Khi người khác kể chuyện cười kém duyên",
+    context: "Trong buổi liên hoan, một người kể chuyện cười chê giọng nói của người ở một vùng miền. Vài người cười, rồi cả bàn nhìn bạn, người ở đúng vùng đó.",
+    question: "Bạn phản ứng thế nào?",
+    options: [
+      { t: "(Bình tĩnh, giọng nhẹ) Chuyện này em nghe hơi chạnh lòng đấy anh. Thôi mình đổi chuyện khác nhé, ai kể chuyện Tết năm nay về quê chưa?", r: "tot", pros: "Nói thật cảm xúc mà không gây gổ, dừng được kiểu đùa đó, chuyển chủ đề cho cả bàn.", cons: "Người kể có thể hơi ngượng, nhưng đó là hệ quả hợp lý." },
+      { t: "(Cười theo cho đỡ khó xử.)", r: "tranh", pros: "Giữ không khí lúc đó.", cons: "Người kể nghĩ đùa vậy là ổn, sẽ lặp lại. Bạn thấy khó chịu mà không ai biết." },
+      { t: "Anh nói thế là kỳ thị đấy, chẳng có gì buồn cười cả.", r: "tam", pros: "Rõ ràng, đúng.", cons: "Thẳng quá trong bữa liên hoan dễ làm căng, người kể phản ứng phòng thủ." }
+    ],
+    best: "Không cười hùa. Nói cảm xúc của mình bằng một câu bình tĩnh rồi chuyển chủ đề. Nếu kiểu đùa đó lặp lại, nói riêng với người kể sau buổi.",
+    avoid: ["Cười hùa", "Đáp trả bằng một câu đùa xúc phạm khác", "Bỏ về không nói gì"] }
+);
+
+NT.speaking.sims.push(
+  { id: "mp11", title: "Tỏ tình", role: "Bạn hẹn người bạn thân ra quán cà phê quen để nói rằng bạn thích họ.",
+    turns: [
+      { bot: "Có chuyện gì mà hẹn tớ ra đây nghiêm túc thế?", hint: "Vào chuyện tự nhiên, không rào đón dài. Có thể thừa nhận mình đang hơi run." },
+      { bot: "Hả… cậu thích tớ á? Từ bao giờ thế?", hint: "Thật lòng, kể một chi tiết cụ thể khiến bạn nhận ra mình thích họ." },
+      { bot: "Tớ bất ngờ quá. Tớ chưa biết trả lời sao nữa.", hint: "Không ép trả lời. Cho người kia thời gian và nói bạn trân trọng tình bạn dù kết quả thế nào." }
+    ], debrief: "Lời tỏ tình tốt ngắn, thật, có một chi tiết riêng, và để người kia tự do trả lời. Không có câu nào đúng để “thắng”, chỉ có câu nói thật lòng." }
+);
+
+NT.stories.push(
+  { id: "ks13", kind: "chu-de", title: "Kể chuyện tình yêu",
+    intro: "Chuyện tình yêu hay không cần lãng mạn như phim. Nó cần một khoảnh khắc thật mà người nghe nhận ra mình trong đó.",
+    points: ["Chọn một khoảnh khắc nhỏ: lần đầu gặp, một lần cãi nhau, một món quà", "Kể chi tiết đời thường, tránh từ sáo: “định mệnh”, “nửa kia hoàn hảo”", "Có chút vụng về hoặc hài hước làm chuyện gần gũi hơn", "Kết bằng điều bạn hiểu ra về người kia hoặc về mình"],
+    sample: { title: "Cái ô màu đỏ", text: "Lần đầu tôi gặp anh là ở bến xe buýt, trời mưa to. Tôi không mang ô, đứng nép vào mái hiên. Anh có một cái ô màu đỏ rất to, loại ô quảng cáo của một hãng sữa. Anh hỏi tôi đi tuyến nào, rồi bảo: “Tôi cũng đi tuyến đó.” Lên xe, tôi mới thấy anh xuống ở bến ngay sau, đi bộ ngược lại dưới mưa. Hai năm sau, đám cưới của chúng tôi, anh vẫn mang theo cái ô đỏ ấy. Anh bảo đó là lần nói dối duy nhất anh không hối hận." },
+    note: "Một khoảnh khắc (bến xe buýt), một vật gắn kết (cái ô đỏ), một chi tiết bất ngờ (anh xuống bến sau), kết quay lại vật đó. Không có từ nào sến.",
+    exercise: { prompt: "Kể về một khoảnh khắc đáng nhớ trong một mối quan hệ (tình yêu, tình bạn, gia đình). Chọn một vật hoặc một câu nói làm điểm nhấn. 2 phút.", time: 120, checklist: ["Có một khoảnh khắc cụ thể", "Có một vật hoặc câu nói làm điểm nhấn", "Không dùng từ sáo như định mệnh, nửa kia", "Kết ngắn, quay lại điểm nhấn"] } }
+);
+
+/* Thơ tỏ tình: em tự viết cho NGÔN TỪ, dùng để đọc, cảm, rồi tự viết bằng lời của mình */
+NT.poems = [
+  { title: "Đơn giản", form: "Lục bát", text: "Anh không biết nói cho hay\nChỉ xin được nắm bàn tay mỗi chiều\nThương em chẳng dám nói nhiều\nNgày nào cũng chỉ một điều: nhớ em.", note: "Lời rất mộc, không hứa hẹn lớn. Hợp với người ít nói, muốn tỏ tình nhẹ nhàng." },
+  { title: "Tin nhắn", form: "Lục bát", text: "Tin nhắn gõ rồi lại xóa\nBa lần định gửi, mở ra, lại thôi\nHôm nay mạnh dạn một hồi\nGửi em hai chữ: thương rồi, biết chưa?", note: "Kể đúng cảm giác ngập ngừng trước khi gửi tin. Câu cuối có chút tinh nghịch." },
+  { title: "Bên thềm", form: "Lục bát", text: "Mai sau tóc bạc da mồi\nVẫn xin được cạnh em ngồi mỗi đêm\nPha ly trà nóng bên thềm\nKể nhau nghe chuyện, ngày thêm một ngày.", note: "Hợp với người đã yêu lâu: lời hứa không to tát, chỉ là những buổi tối bình thường bên nhau." },
+  { title: "Bản tin thời tiết", form: "Thơ tự do", text: "Dự báo hôm nay: trời quang, gió nhẹ.\nKhả năng gặp em lúc tan làm: chín mươi phần trăm.\nNếu em đi qua ngã tư ấy,\nanh sẽ lại giả vờ tình cờ, lần thứ mười hai.", note: "Hài hước, tự trào. Hợp với người thích kiểu tỏ tình vui, không nặng nề." },
+  { title: "Danh sách việc phải làm", form: "Thơ tự do", text: "Anh có một danh sách việc phải làm:\ngửi báo cáo, sửa xe, gọi về cho mẹ.\nVà dòng cuối cùng, viết bằng bút chì vì sợ bị gạch:\nnói với em rằng anh thương em.", note: "Chi tiết “viết bằng bút chì vì sợ bị gạch” nói được nỗi sợ bị từ chối mà không cần than." },
+  { title: "Không biết làm thơ", form: "Thơ tự do", text: "Em bảo anh không biết làm thơ.\nỪ, anh chỉ biết nhớ em vào giờ nghỉ trưa,\nnhớ em lúc chờ đèn đỏ,\nvà nhớ em cả lúc đang cố nghĩ ra một câu thơ.", note: "Lặp “nhớ em” ba lần với ba khoảnh khắc đời thường; câu cuối quay lại chuyện làm thơ." },
+  { title: "Đổi một chữ", form: "Thơ tự do", text: "Mười năm làm bạn, ăn chung gói xôi,\nchép chung bài, khóc chung một bộ phim.\nHôm nay tớ xin đổi một chữ thôi:\nkhông làm bạn nữa, được không?", note: "Dành cho tỏ tình với bạn thân: nhắc kỷ niệm chung rồi hỏi nhẹ, để người kia có đường trả lời." }
+];
+
+/* Chuyện cười: em tự viết, không đùa về vùng miền, ngoại hình hay giới tính */
+NT.jokes = [
+  { title: "Hạn chót", text: "Đồng nghiệp hỏi: “Báo cáo hạn thứ Sáu, sao giờ cậu mới bắt đầu?”\n– Vì thứ Hai tớ chưa đủ hoảng.", note: "Câu chốt ngắn, ai đi làm cũng thấy mình trong đó." },
+  { title: "Thẻ phòng tập", text: "Tôi mua thẻ phòng tập một năm. Đến giờ đã dùng được hai lần: một lần đăng ký, một lần quay lại lấy cái ô bỏ quên.", note: "Tự trào. Liệt kê “hai lần” tạo chờ đợi, lần thứ hai là bất ngờ." },
+  { title: "Bản đồ trên điện thoại", text: "Bà nội nhờ tôi chỉ cách dùng bản đồ trên điện thoại. Hướng dẫn xong, bà gật gù, cất điện thoại vào túi, rồi ra hỏi bác xe ôm đầu ngõ.", note: "Hài từ hành động, không cần câu thoại. Kể chậm, dừng một nhịp trước “rồi ra hỏi”." },
+  { title: "Bữa cơm đầu tiên", text: "Lần đầu nấu cơm cho người yêu, tôi tự tin bày năm món. Ăn xong, người yêu khen: “Món nào cũng có vị rất riêng.” Đến giờ tôi vẫn chưa biết đó có phải lời khen không.", note: "Lời khen mập mờ là điểm gây cười. Kết bằng sự hoang mang của chính mình." },
+  { title: "Biểu tượng cảm xúc", text: "Mẹ tôi mới học dùng biểu tượng cảm xúc. Tôi nhắn: “Con được tăng lương rồi.” Mẹ trả lời bằng một cái đầu lâu. Hỏi lại, mẹ bảo: “Mẹ tưởng đấy là cái mặt cười màu trắng.”", note: "Chuyện gia đình gần gũi; câu chốt giải thích lại sự hiểu nhầm." },
+  { title: "Ngủ gật trong họp", text: "Sếp hỏi: “Sao em ngủ gật trong họp?”\n– Dạ em không ngủ, em nhắm mắt để tập trung lắng nghe.\n– Thế em nghe được gì?\n– Dạ… anh vừa hỏi sao em ngủ gật.", note: "Ba lượt thoại, câu chốt lặp lại chính câu hỏi đầu." },
+  { title: "Kế hoạch tiết kiệm", text: "Đầu tháng tôi lập kế hoạch tiết kiệm năm triệu. Giữa tháng tôi sửa thành “tiết kiệm được bao nhiêu hay bấy nhiêu”. Cuối tháng tôi đổi tên file thành “Kinh nghiệm”.", note: "Ba mốc thời gian, mỗi mốc tụt một bậc; câu chốt là cái tên file." },
+  { title: "Mèo nhà", text: "Nhà tôi nuôi mèo để bắt chuột. Ba tháng nay chuột vẫn chạy khắp bếp. Còn mèo đã học được cách mở tủ lạnh.", note: "Ví dụ mẫu cho “câu chốt”: giữ điều bất ngờ đến chữ cuối cùng." },
+  { title: "Ba trăm ngày", text: "Tôi học tiếng Anh trên ứng dụng ba trăm ngày liên tục. Hôm gặp khách nước ngoài, tôi tự tin nói trọn vẹn một câu: “The cat drinks milk.”", note: "Đối lập giữa nỗ lực lớn và kết quả nhỏ, tự trào nhẹ." },
+  { title: "Thang máy", text: "Tòa nhà có hai thang máy. Cả văn phòng tôi đều có chung một chiến lược: bấm cả hai nút, đi cái nào đến trước. Rồi đứng trong thang máy cùng phàn nàn về những người bấm cả hai nút.", note: "Hài từ sự tự mâu thuẫn mà ai cũng từng làm." }
+];
+
+/* NGÔN TỪ – Kho từ vựng (phần 4: 70 từ bổ sung cho 7 nhóm gốc)
+   Đánh dấu more: true để lộ trình 30 ngày giữ nguyên 150 từ gốc. */
+window.NT = window.NT || {};
+(function () {
+  const add = (gid, items) => { const g = NT.vocabGroups.find(x => x.id === gid); items.forEach(it => { it.more = true; g.items.push(it); }); };
+
+  add("cam-xuc", [
+    { w: "hồi hộp", m: "Tim đập nhanh, căng thẳng chờ đợi một điều sắp xảy ra.", n: "Trung tính, dùng cho cả chuyện vui và chuyện lo.", s: "thấp thỏm, run", a: "bình thản", e: "Chờ gọi tên lên nhận giải, mình hồi hộp đến mức quên cả cười.", x: "Tôi rất là lo lắng và căng thẳng.", y: "Đến lượt mình thuyết trình, mình hồi hộp đến mức tay cầm bút cũng run.", v: "Chi tiết cơ thể cho thấy cảm xúc, bớt chồng từ." },
+    { w: "bối rối", m: "Lúng túng, không biết nên nói hay làm gì.", n: "Hay gặp khi bị hỏi bất ngờ, bị khen trước đông người.", s: "lúng túng, luống cuống", a: "tự tin, điềm tĩnh", e: "Bị hỏi một câu ngoài dự kiến, cậu ấy bối rối mất vài giây.", x: "Lúc đó tôi đứng hình luôn.", y: "Lúc đó mình bối rối, xin vài giây để nghĩ rồi mới trả lời.", v: "Gọi tên cảm xúc và cách mình xử lý." },
+    { w: "tự ti", m: "Tự thấy mình kém người khác, thiếu tin vào bản thân.", n: "Nói về mình nên kèm điều đang làm để thay đổi; nói về người khác thì nên nhẹ.", s: "mặc cảm", a: "tự tin", e: "Hồi mới đi làm, mình tự ti vì không tốt nghiệp trường lớn.", x: "Tôi chẳng giỏi gì cả.", y: "Mình hay tự ti khi phát biểu trước đông người, nên giờ mình tập chuẩn bị sẵn một ý.", v: "Thừa nhận đúng cảm xúc và có hướng đi." },
+    { w: "xấu hổ", m: "Ngượng vì thấy mình đã làm điều không hay hoặc bị người khác nhìn thấy điểm yếu.", n: "Nặng hơn “ngại”. Nói thật “mình thấy xấu hổ” giúp lời xin lỗi chân thành.", s: "ngượng, hổ thẹn", a: "hãnh diện", e: "Gửi nhầm tin nhắn vào nhóm công ty, mình xấu hổ cả ngày.", x: "Em xin lỗi ạ, em bị nhầm.", y: "Em xấu hổ thật vì gửi nhầm vào nhóm chung. Em đã xóa và sẽ kiểm tra kỹ hơn.", v: "Nói được cảm xúc làm lời xin lỗi có hồn." },
+    { w: "nghẹn ngào", m: "Xúc động đến mức khó nói nên lời.", n: "Hay gặp trong lúc chia tay, cảm ơn, nhận tin vui lớn.", s: "nghẹn lời, rưng rưng", a: "thản nhiên", e: "Phát biểu chia tay, chị nghẹn ngào không nói hết câu.", x: "Tôi rất xúc động không biết nói gì.", y: "Đọc thư của học trò cũ, thầy nghẹn ngào, đọc đến dòng cuối thì dừng lại.", v: "Hình ảnh cụ thể diễn tả xúc động tốt hơn lời kể." },
+    { w: "trống trải", m: "Cảm giác thiếu vắng, trống rỗng khi mất đi điều quen thuộc.", n: "Hay dùng khi người thân đi xa, khi nghỉ việc, chuyển nhà.", s: "hụt hẫng, trống vắng", a: "đầy đặn, ấm áp", e: "Con đi du học, nhà bỗng trống trải lạ.", x: "Tôi buồn khi con đi.", y: "Con đi du học, bữa tối chỉ còn hai vợ chồng, mâm cơm thấy trống trải.", v: "Gắn cảm xúc với một hình ảnh đời thường." },
+    { w: "bức bối", m: "Khó chịu, ngột ngạt vì bị gò bó hoặc dồn nén.", n: "Hay dùng khi nói về môi trường, lịch làm việc, không khí.", s: "ngột ngạt, bí bách", a: "thoải mái", e: "Họp liền bốn tiếng không nghỉ, ai cũng bức bối.", x: "Tôi chán công ty quá.", y: "Lịch họp kín cả ngày làm mình bức bối. Mình muốn giữ lại hai buổi sáng không họp.", v: "Nói rõ cái gì gây khó chịu và mong muốn cụ thể." },
+    { w: "hân hoan", m: "Vui mừng rõ rệt, tràn đầy niềm vui.", n: "Hơi trang trọng; hợp để tả không khí sự kiện, lễ hội.", s: "vui mừng, rộn ràng", a: "ủ rũ", e: "Cả phòng hân hoan khi nghe tin dự án được duyệt.", x: "Mọi người vui ơi là vui.", y: "Tin dự án được duyệt đến lúc 5 giờ, cả phòng hân hoan rủ nhau đi ăn mừng.", v: "Từ chính xác kèm hành động cụ thể." },
+    { w: "thanh thản", m: "Nhẹ nhàng, yên ổn trong lòng, không còn gì vướng bận.", n: "Sâu hơn “nhẹ nhõm”; hay dùng sau khi làm điều đúng hoặc buông bỏ.", s: "yên lòng, an nhiên", a: "day dứt", e: "Trả xong khoản nợ, anh thấy thanh thản.", x: "Bây giờ tôi thấy ổn rồi.", y: "Sau khi gọi điện xin lỗi bạn, mình thấy thanh thản hẳn.", v: "“Ổn” chung chung; “thanh thản” nói được sự nhẹ lòng." },
+    { w: "ân hận", m: "Hối tiếc và tự trách vì việc mình đã làm.", n: "Nặng, nghiêm túc. Nói “mình ân hận” khi thật sự nhận ra lỗi.", s: "hối hận, day dứt", a: "thanh thản", e: "Anh ân hận vì đã nói nặng lời với mẹ hôm đó.", x: "Tôi cũng có chút sai.", y: "Mình ân hận vì hôm đó nói nặng với mẹ. Tối nay mình sẽ gọi về xin lỗi.", v: "Nhận đúng mức lỗi và có hành động sửa." }
+  ]);
+
+  add("tinh-cach", [
+    { w: "tận tâm", m: "Hết lòng với công việc, với người mình phục vụ.", n: "Lời khen sâu; nên kèm việc cụ thể.", s: "tận tụy, hết lòng", a: "hời hợt, tắc trách", e: "Cô y tá tận tâm, đêm nào cũng đi kiểm tra từng giường.", x: "Chị ấy làm việc rất tốt.", y: "Chị ấy tận tâm, khách gọi lúc 9 giờ tối vẫn nghe máy hướng dẫn.", v: "Khen đúng phẩm chất bằng hành động." },
+    { w: "chỉn chu", m: "Gọn gàng, cẩn thận, đầy đủ trong cách làm và vẻ ngoài.", n: "Hay dùng cho tài liệu, cách ăn mặc, cách chuẩn bị.", s: "chu đáo, gọn gàng", a: "luộm thuộm, cẩu thả", e: "Bản đề xuất chỉn chu đến từng chú thích nguồn.", x: "File của em đẹp đấy.", y: "File của em chỉn chu lắm, bảng nào cũng có nguồn số liệu.", v: "Chỉ ra cái chỉn chu nằm ở đâu." },
+    { w: "bảo thủ", m: "Giữ nguyên cách nghĩ, cách làm cũ, khó chấp nhận cái mới.", n: "Lời chê; nói về hành vi cụ thể thay vì gắn nhãn sẽ dễ nghe hơn.", s: "cố chấp, cứng nhắc", a: "cởi mở, cầu tiến", e: "Ông ấy bảo thủ, nhất định không dùng phần mềm mới.", x: "Sếp mình bảo thủ lắm.", y: "Sếp mình quen quy trình cũ. Mình thử làm song song hai cách một tháng để sếp thấy số liệu.", v: "Biến lời chê thành cách thuyết phục cụ thể." },
+    { w: "cẩu thả", m: "Làm ẩu, không cẩn thận.", n: "Lời chê nặng; nên góp ý vào sản phẩm cụ thể.", s: "ẩu, qua loa", a: "cẩn thận, chỉn chu", e: "Hợp đồng ghi sai tên khách vì soạn cẩu thả.", x: "Em làm cẩu thả quá.", y: "Hợp đồng này sai tên khách ở trang 2 và trang 5. Em kiểm tra lại toàn bộ tên riêng trước khi gửi nhé.", v: "Chỉ ra lỗi cụ thể và cách kiểm tra." },
+    { w: "hào phóng", m: "Rộng rãi, sẵn lòng cho, chia sẻ.", n: "Lời khen; khác “phung phí” (tiêu bừa).", s: "rộng rãi, phóng khoáng", a: "keo kiệt, bủn xỉn", e: "Anh ấy hào phóng chia sẻ cả kho tài liệu cho người mới.", x: "Anh ấy giàu nên hay cho.", y: "Anh ấy hào phóng với kiến thức, ai hỏi cũng gửi tài liệu và chỉ cách dùng.", v: "Khen phẩm chất, không gắn với tiền bạc." },
+    { w: "sòng phẳng", m: "Rõ ràng, công bằng trong chuyện tiền bạc, công việc, không để ai thiệt.", n: "Lời khen trong quan hệ bạn bè, đối tác.", s: "rõ ràng, minh bạch", a: "lập lờ", e: "Hai đứa đi ăn luôn chia đôi, sòng phẳng mà vẫn thân.", x: "Bạn ấy tính toán lắm.", y: "Bạn ấy sòng phẳng, khoản nào chung cũng ghi lại và chia rõ.", v: "Nhìn từ mặt tích cực, tránh chê oan." },
+    { w: "ba phải", m: "Ai nói gì cũng cho là phải, không có ý kiến riêng.", n: "Lời chê; tự nhận để thay đổi thì tốt.", s: "a dua, gió chiều nào che chiều ấy", a: "có chính kiến", e: "Trong họp anh ấy ba phải, ai nói cũng gật.", x: "Ừ, cậu nói cũng đúng. (rồi đồng ý với người tiếp theo)", y: "Mình thấy cả hai ý đều có lý, nhưng mình nghiêng về ý của Lan vì chi phí thấp hơn.", v: "Có lập trường và lý do, không gật cho qua." },
+    { w: "tự tin", m: "Tin vào khả năng của mình.", n: "Tự tin thật thể hiện ở sự bình tĩnh và dám nói “em chưa biết”.", s: "vững vàng", a: "tự ti", e: "Cô ấy tự tin trình bày dù là lần đầu gặp khách lớn.", x: "Tôi là người rất tự tin.", y: "Lần đầu gặp khách lớn, mình vẫn trình bày trọn bài và thẳng thắn nói phần nào mình cần kiểm tra lại.", v: "Chứng minh bằng việc làm thay vì tự gắn nhãn." },
+    { w: "trầm tính", m: "Ít nói, ít bộc lộ, điềm tĩnh.", n: "Trung tính; không đồng nghĩa với khó gần.", s: "ít nói, điềm đạm", a: "sôi nổi", e: "Anh ấy trầm tính nhưng nói câu nào ra câu nấy.", x: "Bạn ấy khó gần lắm.", y: "Bạn ấy trầm tính, ít nói trong họp nhưng gửi góp ý bằng email rất kỹ.", v: "Tả đúng tính cách, tránh đánh giá oan." },
+    { w: "nóng nảy", m: "Dễ nổi giận, phản ứng nhanh khi không vừa ý.", n: "Tự nhận kèm cách kiểm soát thì người nghe dễ thông cảm.", s: "nóng tính", a: "điềm tĩnh, ôn hòa", e: "Hồi trẻ ông nóng nảy, giờ thì hiền khô.", x: "Tôi nóng tính, ai làm sai là tôi quát.", y: "Mình hay nóng khi bị trễ hạn, nên mình tập đợi mười phút rồi mới nói.", v: "Thừa nhận và có cách tự điều chỉnh." }
+  ]);
+
+  add("tu-duy", [
+    { w: "lập luận", m: "Cách sắp xếp lý lẽ, căn cứ để đi đến một kết luận.", n: "Lập luận chặt chẽ: căn cứ đúng, cầu nối hợp lý, kết luận vừa tầm.", s: "lý lẽ, suy luận", a: "cảm tính", e: "Lập luận của anh ấy có ba bước rõ ràng, khó bác.", x: "Tôi thấy thế là đúng.", y: "Mình lập luận thế này: chi phí giảm 10%, khách không đổi, vậy lợi nhuận tăng.", v: "Cho người nghe thấy đường đi của suy nghĩ." },
+    { w: "luận cứ", m: "Bằng chứng, lý lẽ dùng để chứng minh một luận điểm.", n: "Luận cứ mạnh: có số liệu, ví dụ, nguồn rõ.", s: "dẫn chứng, căn cứ", a: "", e: "Luận cứ chính là khảo sát 300 khách hàng tháng trước.", x: "Nhiều người nói vậy mà.", y: "Luận cứ của mình là khảo sát 300 khách tháng trước: 60% chọn mình vì bảo hành.", v: "Thay lời đồn bằng dữ liệu." },
+    { w: "khái quát hóa", m: "Rút ra nhận định chung từ các trường hợp riêng.", n: "Cần thiết khi đủ trường hợp; thành lỗi khi rút từ một hai ví dụ.", s: "tổng quát hóa", a: "cụ thể hóa", e: "Thấy một nhân viên mới đi muộn mà kết luận cả thế hệ lười là khái quát hóa vội.", x: "Bọn trẻ bây giờ đều thế cả.", y: "Hai bạn mới trong nhóm hay đi muộn. Mình hỏi xem các bạn vướng gì.", v: "Dừng ở những gì mình thật sự thấy." },
+    { w: "ngoại lệ", m: "Trường hợp không theo quy luật chung.", n: "Một ngoại lệ không bác bỏ xu hướng, nhưng nên được nhắc đến.", s: "trường hợp đặc biệt", a: "thông lệ", e: "Đa số khách thích giao nhanh, nhưng khách doanh nghiệp là ngoại lệ.", x: "Ai cũng thích giao nhanh.", y: "Đa số khách lẻ thích giao nhanh; khách doanh nghiệp là ngoại lệ, họ cần đúng hẹn hơn.", v: "Chính xác hơn khi thừa nhận ngoại lệ." },
+    { w: "tương quan", m: "Hai đại lượng thay đổi cùng nhau, nhưng chưa chắc cái này gây ra cái kia.", n: "Phân biệt tương quan với nhân quả là kỹ năng tư duy quan trọng.", s: "liên hệ", a: "", e: "Bán kem tăng và đuối nước tăng có tương quan, vì cùng do mùa hè.", x: "Quảng cáo tăng nên doanh số tăng.", y: "Doanh số tăng cùng lúc chạy quảng cáo, nhưng cũng trùng mùa cao điểm. Mình cần so với cùng kỳ năm ngoái.", v: "Không vội kết luận nhân quả." },
+    { w: "nguyên nhân gốc", m: "Nguyên nhân sâu nhất, sửa được thì vấn đề không lặp lại.", n: "Tìm bằng cách hỏi “vì sao” nhiều lần.", s: "căn nguyên, gốc rễ", a: "triệu chứng", e: "Giao trễ chỉ là biểu hiện, nguyên nhân gốc là đơn sang kho muộn.", x: "Lỗi do nhân viên giao hàng.", y: "Mình hỏi vì sao ba lần thì thấy nguyên nhân gốc là đơn chuyển sang kho muộn hai tiếng.", v: "Sửa đúng gốc thay vì đổ lỗi bề mặt." },
+    { w: "định kiến", m: "Ý nghĩ có sẵn, thường tiêu cực, về một người hay nhóm người.", n: "Nhận ra định kiến của chính mình là bước đầu của tư duy công bằng.", s: "thành kiến", a: "khách quan", e: "Định kiến “người trẻ không chịu khó” làm anh bỏ qua ứng viên giỏi.", x: "Con gái làm kỹ thuật không hợp đâu.", y: "Mình xét theo bài kiểm tra kỹ thuật, ai đạt thì vào vòng sau.", v: "Đánh giá bằng tiêu chí chung, không bằng định kiến." },
+    { w: "thiên kiến xác nhận", m: "Xu hướng chỉ tìm và tin thông tin ủng hộ điều mình đã nghĩ.", n: "Cách chống: chủ động tìm thông tin ngược lại.", s: "", a: "", e: "Đã thích mã cổ phiếu nào thì chỉ đọc tin tốt về nó, đó là thiên kiến xác nhận.", x: "Tin này chứng minh mình đúng rồi.", y: "Mình thử tìm hai bài phân tích phản đối xem họ dựa vào đâu.", v: "Chủ động kiểm tra lại niềm tin của mình." },
+    { w: "tiêu chí", m: "Điều dùng làm thước đo để đánh giá, lựa chọn.", n: "Thống nhất tiêu chí trước giúp tranh luận bớt cảm tính.", s: "thước đo, chuẩn", a: "", e: "Mình chọn nhà cung cấp theo ba tiêu chí: giá, thời gian giao, bảo hành.", x: "Mình chọn bên nào thấy ổn nhất.", y: "Mình chấm ba bên theo ba tiêu chí: giá, thời gian giao và bảo hành.", v: "Lựa chọn có thước đo thì dễ đồng thuận." },
+    { w: "kiểm chứng", m: "Xem xét lại để biết điều gì đó có đúng không.", n: "Thói quen tốt trước khi chia sẻ tin tức, số liệu.", s: "xác minh, đối chiếu", a: "tin ngay", e: "Trước khi chia sẻ tin, mình kiểm chứng ở hai nguồn chính thức.", x: "Mình thấy trên mạng nói vậy.", y: "Tin này mình đã kiểm chứng trên trang của Bộ, số liệu khớp.", v: "Cho người nghe biết độ tin cậy." }
+  ]);
+
+  add("cong-viec", [
+    { w: "hạn chót", m: "Thời điểm cuối cùng phải hoàn thành việc.", n: "Nêu hạn chót kèm giờ, tránh “sớm nhất có thể”.", s: "deadline, thời hạn", a: "", e: "Hạn chót nộp hồ sơ là 5 giờ chiều thứ Sáu.", x: "Gửi sớm sớm giúp mình nhé.", y: "Hạn chót là 3 giờ chiều thứ Năm, để mình còn một ngày kiểm tra.", v: "Mốc rõ thì người nhận biết sắp xếp." },
+    { w: "phân công", m: "Giao việc cho từng người theo phần rõ ràng.", n: "Phân công tốt: ai, làm gì, đến khi nào, ai là người quyết.", s: "giao việc, chia việc", a: "", e: "Trưởng nhóm phân công lại sau khi có người nghỉ.", x: "Mọi người cùng làm nhé.", y: "Mình phân công thế này: Lan làm số liệu, Tuấn làm slide, mình tổng hợp, hạn thứ Năm.", v: "Không ai phải đoán phần của mình." },
+    { w: "điều phối", m: "Sắp xếp, kết nối các bên để công việc chạy nhịp nhàng.", n: "Vai trò của người làm đầu mối giữa nhiều bộ phận.", s: "phối hợp, tổ chức", a: "", e: "Chị Mai điều phối lịch giữa ba bộ phận.", x: "Chị ấy lo chung chung mọi việc.", y: "Chị Mai điều phối lịch giữa kho, bán hàng và kế toán để đơn đi đúng ngày.", v: "Nói rõ phạm vi vai trò." },
+    { w: "cập nhật", m: "Báo thông tin mới nhất về một việc.", n: "Cập nhật tốt: ngắn, có thay đổi gì so với lần trước, có cần ai làm gì không.", s: "báo lại", a: "", e: "Em cập nhật nhanh: khách đã ký, tuần sau bắt đầu.", x: "Có gì mới không mọi người?", y: "Em cập nhật: khách đã ký phụ lục, thứ Hai bắt đầu triển khai, không cần ai hỗ trợ thêm.", v: "Đủ thông tin trong một tin." },
+    { w: "thống nhất", m: "Cùng đồng ý một phương án.", n: "Sau họp nên ghi lại điều đã thống nhất bằng văn bản.", s: "đồng thuận, nhất trí", a: "bất đồng", e: "Hai bên thống nhất giao hàng làm hai đợt.", x: "Ok vậy đi.", y: "Mình thống nhất giao hai đợt, đợt một ngày 10, đợt hai ngày 25. Em gửi biên bản chiều nay.", v: "Ghi rõ nội dung đã đồng ý." },
+    { w: "chủ động", m: "Tự làm, tự đề xuất mà không cần chờ nhắc.", n: "Lời khen phổ biến; khi tự nhận nên có ví dụ.", s: "tự giác", a: "thụ động", e: "Bạn ấy chủ động báo rủi ro trước khi sếp hỏi.", x: "Em là người chủ động.", y: "Tháng trước em thấy kho sắp hết hàng nên chủ động đặt thêm trước một tuần.", v: "Chứng minh bằng việc làm." },
+    { w: "lùi hạn", m: "Dời thời hạn hoàn thành ra muộn hơn.", n: "Xin lùi hạn sớm, kèm lý do và hạn mới.", s: "gia hạn, dời hạn", a: "đúng hạn", e: "Nhóm xin lùi hạn hai ngày vì khách đổi yêu cầu.", x: "Chắc không kịp đâu chị ạ.", y: "Em xin lùi hạn sang thứ Hai vì khách vừa đổi phần thiết kế. Phần còn lại vẫn đúng hạn.", v: "Có hạn mới và phần vẫn giữ được." },
+    { w: "đầu việc", m: "Một việc cụ thể trong danh sách việc phải làm.", n: "Chia việc lớn thành các đầu việc giúp dễ phân công, dễ theo dõi.", s: "hạng mục", a: "", e: "Dự án có mười hai đầu việc, đã xong bảy.", x: "Còn nhiều việc lắm.", y: "Còn năm đầu việc, gấp nhất là chốt bảng giá và in hợp đồng.", v: "Đếm được thì lên kế hoạch được." },
+    { w: "hỗ trợ", m: "Giúp thêm một phần cho người khác làm việc.", n: "Nói rõ hỗ trợ việc gì, bao lâu, tránh hứa chung chung.", s: "giúp đỡ", a: "", e: "Em hỗ trợ chị phần số liệu đến hết thứ Tư được ạ.", x: "Có gì cần em cứ bảo.", y: "Em hỗ trợ chị phần số liệu được, khoảng hai tiếng chiều nay.", v: "Lời đề nghị cụ thể thì người kia dám nhờ." },
+    { w: "minh bạch", m: "Rõ ràng, công khai, ai cũng kiểm tra được.", n: "Hay dùng với tài chính, tiêu chí đánh giá, quy trình.", s: "rõ ràng, công khai", a: "mập mờ", e: "Tiêu chí thưởng minh bạch giúp nhân viên tin tưởng.", x: "Thưởng thì sếp quyết.", y: "Mình công bố tiêu chí thưởng từ đầu quý để mọi người biết cách được đánh giá.", v: "Minh bạch tạo lòng tin." }
+  ]);
+
+  add("quan-he", [
+    { w: "hàn gắn", m: "Làm lành lại một mối quan hệ đã rạn nứt.", n: "Quá trình cần thời gian, không chỉ một lời xin lỗi.", s: "làm lành, nối lại", a: "rạn nứt, đổ vỡ", e: "Sau nhiều năm, hai anh em đã hàn gắn.", x: "Thôi coi như chưa có chuyện gì.", y: "Mình biết không thể quên ngay, nhưng mình muốn từ từ hàn gắn, bắt đầu bằng bữa cơm cuối tuần.", v: "Thừa nhận vết rạn và đưa bước đầu tiên." },
+    { w: "cảm thông", m: "Hiểu và chia sẻ với hoàn cảnh của người khác.", n: "Thể hiện bằng lắng nghe và hành động, không chỉ bằng “mình hiểu mà”.", s: "thông cảm, đồng cảm", a: "thờ ơ", e: "Sếp cảm thông, cho chị nghỉ thêm hai ngày chăm con.", x: "Ừ, ai cũng có lúc khó khăn mà.", y: "Chắc tuần này cậu vất vả lắm. Phần báo cáo để tớ làm trước cho.", v: "Cảm thông có hành động đi kèm." },
+    { w: "nhường nhịn", m: "Chịu thiệt một chút, lùi một bước để giữ hòa khí.", n: "Tốt khi cả hai cùng biết nhường; không nên một bên nhịn mãi.", s: "nhân nhượng", a: "tranh giành", e: "Vợ chồng biết nhường nhịn thì ít cãi nhau.", x: "Lúc nào em cũng phải nhịn anh.", y: "Chuyện nhỏ em nhịn được, nhưng chuyện tiền nhà thì mình cần bàn cho rõ.", v: "Phân biệt chỗ nên nhịn và chỗ cần nói." },
+    { w: "kết nối", m: "Tạo và giữ mối liên hệ giữa người với người.", n: "Hay dùng trong công việc (kết nối khách hàng) và tình cảm (kết nối gia đình).", s: "liên kết, gắn kết", a: "xa cách", e: "Bữa cơm tối là lúc cả nhà kết nối với nhau.", x: "Gia đình mình ít nói chuyện.", y: "Nhà mình thống nhất bữa tối không dùng điện thoại, để cả nhà kết nối với nhau hơn.", v: "Một thói quen cụ thể thay cho lời than." },
+    { w: "hiểu lầm", m: "Hiểu sai ý của người khác.", n: "Hỏi lại sớm giúp hiểu lầm không thành mâu thuẫn.", s: "nhầm ý", a: "hiểu đúng", e: "Hai người giận nhau cả tuần chỉ vì hiểu lầm một tin nhắn.", x: "Sao cậu lại nói với tớ như thế?", y: "Tin nhắn hôm qua mình đọc thấy hơi buồn, có phải mình hiểu lầm ý cậu không?", v: "Hỏi lại thay vì kết luận." },
+    { w: "tha thứ", m: "Bỏ qua lỗi lầm của người khác, không giữ oán giận.", n: "Tha thứ không có nghĩa là quên hay chấp nhận điều sai lặp lại.", s: "bỏ qua, thứ lỗi", a: "oán giận", e: "Chị đã tha thứ cho bạn, nhưng vẫn nói rõ đừng làm vậy nữa.", x: "Thôi tôi tha cho đấy.", y: "Mình bỏ qua chuyện lần này. Mình chỉ mong lần sau có gì cậu nói thẳng với mình.", v: "Tha thứ kèm một mong muốn rõ ràng." },
+    { w: "đồng hành", m: "Cùng đi, cùng làm với ai đó trong một chặng đường.", n: "Từ ấm áp, hay dùng khi cảm ơn người cùng làm việc, cùng vượt khó.", s: "sát cánh, cùng đi", a: "bỏ mặc", e: "Cảm ơn cả nhóm đã đồng hành suốt dự án.", x: "Cảm ơn mọi người.", y: "Cảm ơn cả nhóm đã đồng hành sáu tháng, kể cả những tối ở lại đến 10 giờ.", v: "Lời cảm ơn có thời gian và chi tiết." },
+    { w: "thân mật", m: "Gần gũi, thoải mái như người trong nhà.", n: "Hợp với bạn bè, người thân; với đối tác mới nên chừng mực.", s: "thân tình, gần gũi", a: "xa cách, khách sáo", e: "Không khí buổi gặp thân mật, ai cũng kể chuyện nhà.", x: "Chào anh yêu dấu. (với đối tác mới quen)", y: "Chào anh Minh, hôm nay mình gặp nhau thoải mái nhé.", v: "Đúng mức thân mật với từng người." },
+    { w: "xa lạ", m: "Không quen biết, không gần gũi.", n: "Có thể dùng cho cảm giác với người quen cũ đã đổi khác.", s: "lạ lẫm", a: "quen thuộc", e: "Gặp lại sau mười năm, hai người nói chuyện mà như xa lạ.", x: "Giờ cậu khác quá.", y: "Lâu không gặp, tớ thấy hơi lạ lúc đầu. Kể tớ nghe dạo này cậu làm gì đi.", v: "Thừa nhận cảm giác và mở cuộc trò chuyện." },
+    { w: "nương tựa", m: "Dựa vào nhau để vượt qua khó khăn.", n: "Hay dùng cho gia đình, vợ chồng, anh chị em.", s: "dựa dẫm (nghĩa tiêu cực hơn), tựa vào", a: "đơn độc", e: "Hai chị em mồ côi sớm, nương tựa nhau mà lớn.", x: "Chúng tôi giúp nhau.", y: "Mấy năm bố ốm, hai chị em nương tựa nhau, người đi làm, người chăm bố.", v: "Hình ảnh cụ thể nói được chiều sâu." }
+  ]);
+
+  add("thanh-ngu", [
+    { w: "ăn quả nhớ kẻ trồng cây", m: "Hưởng thành quả thì nhớ ơn người đã tạo ra nó.", n: "Hợp khi cảm ơn người đi trước, thầy cô, cha mẹ.", s: "uống nước nhớ nguồn", a: "ăn cháo đá bát", e: "Thành công hôm nay, em không quên người đã dẫn dắt mình, ăn quả nhớ kẻ trồng cây.", x: "Cảm ơn sếp cũ.", y: "Hôm nay em được thăng chức, em nhắn cảm ơn chị đầu tiên. Ăn quả nhớ kẻ trồng cây mà chị.", v: "Thành ngữ đi kèm một hành động biết ơn." },
+    { w: "lời nói gió bay", m: "Lời nói miệng dễ quên, dễ chối, không chắc chắn bằng giấy tờ.", n: "Nhắc khéo nên ghi lại thỏa thuận.", s: "nói miệng không bằng chứng", a: "giấy trắng mực đen", e: "Lời nói gió bay, mình ghi lại biên bản cho chắc nhé.", x: "Anh có hứa thế đâu.", y: "Lời nói gió bay, mình gửi email tóm tắt những gì đã thống nhất nhé.", v: "Biến lời nhắc thành việc làm cụ thể." },
+    { w: "nói có sách, mách có chứng", m: "Nói điều gì cũng có căn cứ rõ ràng.", n: "Khen người lập luận chắc; cũng là lời nhắc khi tranh luận.", s: "có căn cứ", a: "nói vu vơ", e: "Báo cáo của chị ấy nói có sách mách có chứng, số nào cũng có nguồn.", x: "Tôi nghe người ta nói thế.", y: "Mình nói có sách mách có chứng nhé: số này lấy từ báo cáo quý 3, trang 12.", v: "Dẫn nguồn để người nghe tin." },
+    { w: "chín người mười ý", m: "Đông người thì nhiều ý kiến khác nhau.", n: "Dùng để chuyển sang cách chốt: biểu quyết, tiêu chí, người quyết.", s: "mỗi người một ý", a: "đồng lòng", e: "Chín người mười ý, mình bỏ phiếu cho nhanh.", x: "Cãi mãi chẳng đi đến đâu.", y: "Chín người mười ý cũng là bình thường. Mình chọn theo ba tiêu chí rồi bỏ phiếu nhé.", v: "Thừa nhận khác biệt và đưa cách chốt." },
+    { w: "có qua có lại mới toại lòng nhau", m: "Quan hệ bền khi hai bên cùng cho và nhận.", n: "Nói nhẹ nhàng, đùa vui; nói nặng thì nghe như tính toán.", s: "", a: "", e: "Lần trước cậu giúp tớ, lần này tớ trực thay cậu, có qua có lại mà.", x: "Tớ giúp cậu rồi, giờ cậu phải giúp lại tớ.", y: "Lần này tớ cần cậu đỡ một tay, lần sau cậu cần gì cứ bảo tớ nhé.", v: "Giữ tinh thần qua lại mà không đòi hỏi." },
+    { w: "đi một ngày đàng, học một sàng khôn", m: "Đi nhiều, trải nghiệm nhiều thì học được nhiều.", n: "Hay dùng khi kể chuyện du lịch, công tác, làm việc ở môi trường mới.", s: "", a: "ếch ngồi đáy giếng", e: "Đi công tác Nhật một tuần, đúng là đi một ngày đàng học một sàng khôn.", x: "Đi chơi vui lắm.", y: "Một tuần ở Nhật mình học được cách họ xếp hàng, đi một ngày đàng học một sàng khôn thật.", v: "Thành ngữ đi kèm điều cụ thể đã học." },
+    { w: "tốt gỗ hơn tốt nước sơn", m: "Phẩm chất bên trong quý hơn vẻ ngoài.", n: "Dùng khi nói về con người, sản phẩm.", s: "", a: "", e: "Anh ấy ăn mặc giản dị nhưng làm việc tận tâm, tốt gỗ hơn tốt nước sơn.", x: "Đừng nhìn bề ngoài.", y: "Bao bì bên kia đẹp hơn, nhưng máy bên này bền gấp đôi. Tốt gỗ hơn tốt nước sơn mà.", v: "Thành ngữ đi cùng so sánh cụ thể." },
+    { w: "một cây làm chẳng nên non", m: "Một người không làm nên việc lớn, cần nhiều người góp sức (trích câu “Một cây làm chẳng nên non, ba cây chụm lại nên hòn núi cao”).", n: "Hợp khi cảm ơn tập thể hoặc kêu gọi hợp tác.", s: "đoàn kết là sức mạnh", a: "", e: "Một cây làm chẳng nên non, dự án thành công là nhờ cả nhóm.", x: "Tôi đã làm được dự án này.", y: "Dự án xong là nhờ cả nhóm: một cây làm chẳng nên non mà.", v: "Chia công cho tập thể." },
+    { w: "nói một đằng, làm một nẻo", m: "Lời nói và việc làm không khớp nhau.", n: "Lời chê nặng; nên chỉ ra việc cụ thể thay vì phán.", s: "tiền hậu bất nhất", a: "nói đi đôi với làm", e: "Hứa giảm họp mà lịch kín họp là nói một đằng làm một nẻo.", x: "Anh toàn nói một đằng làm một nẻo.", y: "Tuần trước mình thống nhất giảm họp, nhưng tuần này có năm buổi. Mình xem lại lịch nhé.", v: "Chỉ ra sự lệch bằng sự việc." },
+    { w: "im lặng là vàng", m: "Đôi khi không nói gì lại là cách xử sự khôn ngoan.", n: "Đúng khi đang giận hoặc chưa có thông tin; sai khi cần lên tiếng cho điều đúng.", s: "", a: "", e: "Lúc đang bực, im lặng là vàng.", x: "Thôi im lặng cho xong. (khi thấy đồng nghiệp bị đối xử bất công)", y: "Lúc đang giận thì im lặng là vàng, nhưng chuyện bất công thì mình sẽ nói, khi đã bình tĩnh.", v: "Biết lúc nào nên im, lúc nào cần nói." }
+  ]);
+
+  add("sac-thai", [
+    { w: "tự tin / tự cao", m: "Tự tin: tin vào khả năng mình. Tự cao: cho mình hơn người, coi thường người khác.", n: "Người tự tin vẫn nghe góp ý; người tự cao thì không.", s: "vững vàng / kiêu ngạo", a: "tự ti / khiêm tốn", e: "Cô ấy tự tin nói ý kiến, nhưng luôn hỏi “mọi người thấy sao?”.", x: "Anh ấy tự cao lắm.", y: "Anh ấy nói rất chắc, nhưng ít khi hỏi ý người khác. Mình thử góp ý riêng xem.", v: "Tả hành vi, để ngỏ khả năng thay đổi." },
+    { w: "thật thà / ngây thơ", m: "Thật thà: thành thật, không gian dối. Ngây thơ: thiếu kinh nghiệm, dễ tin.", n: "Khen “thật thà”; “ngây thơ” có thể là chê nhẹ.", s: "chân thật / cả tin", a: "gian dối / từng trải", e: "Bạn ấy thật thà nhận lỗi, không đổ cho ai.", x: "Bạn ấy ngây thơ quá, tin người dễ dàng.", y: "Bạn ấy còn mới nên dễ tin lời khách. Mình chỉ bạn cách kiểm tra lại thông tin.", v: "Biến lời chê thành hướng dẫn." },
+    { w: "nhiệt tình / sốt sắng", m: "Nhiệt tình: hăng hái, hết lòng. Sốt sắng: vội vàng, nóng lòng muốn làm ngay, có khi quá mức.", n: "Khen “nhiệt tình”; “sốt sắng” có thể là nhắc nhẹ đừng vội.", s: "hăng hái / nôn nóng", a: "thờ ơ / bình tĩnh", e: "Cậu ấy nhiệt tình giúp đỡ người mới.", x: "Cậu sốt sắng làm gì thế.", y: "Cảm ơn cậu nhiệt tình nhé. Việc này mình chờ khách xác nhận rồi làm cũng kịp.", v: "Ghi nhận thiện ý trước khi bảo chờ." },
+    { w: "kiệm lời / lạnh lùng", m: "Kiệm lời: ít nói. Lạnh lùng: thiếu tình cảm, thờ ơ với người khác.", n: "Người kiệm lời vẫn có thể rất quan tâm.", s: "trầm / lạnh nhạt", a: "nói nhiều / ấm áp", e: "Ông kiệm lời nhưng tuần nào cũng gọi hỏi thăm con cháu.", x: "Ông ấy lạnh lùng lắm.", y: "Ông ít nói, nhưng để ý mọi người lắm, ai ốm ông cũng biết.", v: "Phân biệt ít nói với thờ ơ." },
+    { w: "nghiêm khắc / khắt khe", m: "Nghiêm khắc: yêu cầu cao, công bằng. Khắt khe: yêu cầu quá mức, ít thông cảm.", n: "“Nghiêm khắc” thường là lời khen người dẫn dắt.", s: "nghiêm / hà khắc", a: "dễ dãi", e: "Thầy nghiêm khắc nhưng luôn giải thích vì sao chấm điểm như vậy.", x: "Cô giáo khắt khe quá.", y: "Cô yêu cầu cao, nhưng nếu cô giải thích tiêu chí rõ hơn thì tụi em dễ làm hơn.", v: "Góp ý cụ thể thay vì chê." },
+    { w: "kỹ lưỡng / vụn vặt", m: "Kỹ lưỡng: cẩn thận đến chi tiết quan trọng. Vụn vặt: sa vào chi tiết nhỏ không đáng.", n: "Biết chi tiết nào đáng soi là kỹ năng.", s: "tỉ mỉ / lặt vặt", a: "qua loa / bao quát", e: "Kiểm tra kỹ lưỡng số liệu, nhưng đừng vụn vặt sửa từng dấu phẩy khi còn một giờ.", x: "Anh soi kỹ thế làm gì.", y: "Phần số liệu mình kiểm kỹ; phần trình bày mình sửa sau khi gửi bản nháp nhé.", v: "Ưu tiên chi tiết quan trọng." },
+    { w: "giản dị / xuề xòa", m: "Giản dị: đơn giản, không cầu kỳ. Xuề xòa: dễ dãi, không chú ý, có khi luộm thuộm.", n: "“Giản dị” là lời khen; “xuề xòa” có thể khen tính dễ chịu hoặc chê sự cẩu thả.", s: "mộc mạc / đại khái", a: "cầu kỳ / chỉn chu", e: "Bà sống giản dị, áo quần chỉ vài bộ.", x: "Anh ấy ăn mặc xuề xòa đi gặp khách.", y: "Lần sau gặp khách, anh mặc áo sơ mi giúp em nhé, khách bên này khá trang trọng.", v: "Góp ý cụ thể, có lý do." },
+    { w: "cầu tiến / háo danh", m: "Cầu tiến: muốn giỏi hơn. Háo danh: ham được tiếng, ham chức vị.", n: "Tự nhận “cầu tiến” cần kèm việc đang học.", s: "chí tiến thủ / hám danh", a: "an phận", e: "Bạn ấy cầu tiến, tối nào cũng học thêm một giờ.", x: "Chắc cô ta háo danh nên mới xin làm trưởng nhóm.", y: "Cô ấy xin làm trưởng nhóm, mình muốn nghe kế hoạch của cô ấy trước khi đánh giá.", v: "Không đoán động cơ khi chưa có căn cứ." },
+    { w: "thân thiện / suồng sã", m: "Thân thiện: dễ gần, cởi mở. Suồng sã: thân quá mức, thiếu giữ ý.", n: "Ranh giới tùy người nghe và hoàn cảnh.", s: "cởi mở / sỗ sàng", a: "lạnh nhạt / giữ ý", e: "Nhân viên lễ tân thân thiện mà vẫn chừng mực.", x: "Ê ông anh, làm gì đấy? (với khách mới)", y: "Chào anh, em có thể giúp gì cho anh ạ?", v: "Đúng mức thân với người mới gặp." },
+    { w: "quyết tâm / liều", m: "Quyết tâm: dốc sức theo mục tiêu đã cân nhắc. Liều: làm bất chấp rủi ro.", n: "Điểm khác nằm ở việc có tính đến rủi ro hay không.", s: "kiên trì / bạt mạng", a: "nản / thận trọng", e: "Cô ấy quyết tâm thi lại, lần này có kế hoạch ôn từng tuần.", x: "Liều thì ăn nhiều.", y: "Mình quyết tâm thử, nhưng vẫn giữ quỹ dự phòng sáu tháng.", v: "Quyết tâm có tính toán." }
+  ]);
+})();
+
+/* NGÔN TỪ – Mẫu câu theo chủ đề
+   Mỗi mẫu: when (dùng khi nào) · say (câu nói) · why (vì sao nói vậy)
+   Đây là khung để tham khảo và tự biến tấu, không phải câu để học thuộc. */
+window.NT = window.NT || {};
+
+NT.phrases = {
+  "noi-lam-viec": [
+    { when: "Nhận việc mà chưa rõ yêu cầu", say: "Dạ em nhận ạ. Em hỏi nhanh để làm đúng ý anh: bản này cho ai đọc, dài khoảng bao nhiêu, và cần trước mấy giờ ạ?", why: "Hỏi gom một lần, đủ ba điều then chốt, tránh làm lại." },
+    { when: "Báo cáo tiến độ", say: "Dự án đã xong 70%, còn phần kiểm thử. Bọn em vẫn kịp hạn thứ Sáu.", why: "Con số và câu trả lời cho câu hỏi thật của sếp: có kịp hạn không." },
+    { when: "Báo sắp trễ hạn", say: "Chị ơi, phần báo cáo em cần thêm đến 10 giờ sáng mai, vì khách vừa đổi số liệu chiều nay. Phần tổng hợp em gửi trước 5 giờ hôm nay.", why: "Báo sớm, có hạn mới, có lý do, và có phần vẫn giao đúng hạn." },
+    { when: "Nhờ đồng nghiệp bộ phận khác", say: "Anh ơi, nhờ bên anh gửi giúp em số liệu quý 2 trước trưa thứ Tư, để em kịp ghép vào báo cáo trình giám đốc nhé.", why: "Việc, hạn và lý do trong một câu; “nhờ” mềm hơn “yêu cầu”." },
+    { when: "Bị giao thêm việc khi đang quá tải", say: "Dạ em muốn nhận. Hiện em có hai việc hạn tuần này. Anh muốn em ưu tiên việc mới trước, hay lùi việc nào giúp em ạ?", why: "Không từ chối thẳng, đưa quyết định ưu tiên về người có quyền." },
+    { when: "Chưa đồng ý trong cuộc họp", say: "Em có một băn khoăn ở phần ngân sách: chi phí in đang cao hơn năm ngoái 15%. Mình xem lại phần này trước khi chốt được không ạ?", why: "Thu hẹp điểm bất đồng, có căn cứ, có đề xuất." },
+    { when: "Muốn phát biểu mà mọi người đang nói", say: "Cho em bổ sung một ý ngắn về phía khách hàng ạ.", why: "Xin lượt lịch sự, báo trước là ngắn, người khác dễ nhường." },
+    { when: "Chốt cuối buổi họp", say: "Mình chốt lại nhé: Lan lo truyền thông, Nam lo kỹ thuật, thứ Sáu họp lại lúc 9 giờ.", why: "Ai làm gì, khi nào, nói một lần cho cả nhóm, tránh mỗi người hiểu một kiểu." },
+    { when: "Nhắc đồng nghiệp việc trễ", say: "Phần tổng hợp đang chờ số liệu của cậu. Cậu đang vướng ở đâu không? Nếu thứ Năm gửi được thì mình vẫn kịp.", why: "Nêu ảnh hưởng, hỏi khó khăn, đưa mốc mới; không trách." },
+    { when: "Nhận lỗi với cấp trên", say: "Lỗi này là của em: em gửi nhầm file cũ. Em đã gửi lại bản đúng và gọi xin lỗi khách. Từ giờ em kiểm tra ngày trên file trước khi gửi.", why: "Nhận lỗi ngay câu đầu, nói đã sửa gì, sẽ phòng thế nào." },
+    { when: "Cảm ơn đồng nghiệp đã giúp", say: "Cảm ơn Hưng đã ngồi lại với mình tối qua. Nhờ cách lọc dữ liệu cậu chỉ mà sáng nay mình nộp sớm một tiếng.", why: "Nói rõ người ta đã làm gì và mang lại kết quả gì." },
+    { when: "Góp ý sản phẩm của đồng nghiệp", say: "Phần phân tích chắc tay lắm. Mình góp hai ý: đưa slide giá lên sớm hơn, và mỗi slide chỉ giữ một ý chính.", why: "Một điểm ghi nhận thật, rồi đúng hai góp ý quan trọng, có cách sửa." },
+    { when: "Xin nghỉ phép", say: "Em xin nghỉ thứ Năm và thứ Sáu tuần sau. Em đã bàn giao ba việc cho Minh, việc gấp vẫn gọi em được buổi sáng ạ.", why: "Xin sớm, có bàn giao, có cách liên lạc khi cần." },
+    { when: "Từ chối nhắn việc ngoài giờ", say: "Sau 10 giờ tối em thường không xem tin nhắn công việc, sáng hôm sau em trả lời ngay. Việc thật gấp anh gọi điện giúp em nhé.", why: "Nêu ranh giới và cách liên hệ khi thật cần; rõ mà không cứng." },
+    { when: "Không biết câu trả lời khi khách hỏi", say: "Câu này em muốn trả lời chính xác, nên em xin kiểm tra với bộ phận kỹ thuật và gửi anh trước 5 giờ chiều nay.", why: "Trung thực, có mốc trả lời rõ ràng." },
+    { when: "Khách đang giận", say: "Em hiểu, chờ hai ngày mà không ai báo thì rất khó chịu. Anh cho em mã đơn, em kiểm tra và gọi lại anh trong 10 phút.", why: "Ghi nhận cảm xúc trước, rồi hành động có thời hạn." },
+    { when: "Đề xuất ý tưởng mới với sếp", say: "Em đề xuất thử gửi email nhắc khách trước hạn thanh toán ba ngày, chạy thử một tháng với 20 khách. Nếu số đơn trễ giảm thì mình áp dụng cho tất cả.", why: "Ý tưởng nhỏ, có cách thử, có tiêu chí đánh giá, sếp dễ đồng ý." },
+    { when: "Hỏi lại khi chưa hiểu", say: "Em chưa rõ phần tỷ lệ chia. Ý anh là chia theo số đơn hay theo giá trị đơn ạ?", why: "Nói rõ chỗ chưa hiểu và đưa hai khả năng, người kia trả lời nhanh." },
+    { when: "Ghi nhận công của người khác trước sếp", say: "Phần số liệu là anh Phong và chị Thu làm, nhờ vậy kế hoạch mới chắc như vậy ạ.", why: "Chia công đúng người, đúng phần, ngay lúc được khen." },
+    { when: "Kết thúc email công việc", say: "Nếu anh cần em sửa gì, anh nhắn em trước thứ Tư để em kịp gửi bản cuối nhé.", why: "Thay câu xã giao chung chung bằng một bước tiếp theo có hạn." }
+  ],
+  "gia-dinh-ban-be": [
+    { when: "Nói với người thân khi buồn", say: "Tối qua con kể chuyện bị sếp nhắc mà mẹ cứ xem tivi, con thấy hơi tủi. Lúc con kể chuyện quan trọng, mẹ nghe con một chút nhé.", why: "Việc cụ thể, cảm xúc, mong muốn; không buộc tội." },
+    { when: "Từ chối cho bạn mượn tiền", say: "Tớ hiểu cậu đang cần. Nhưng khoản này tớ để dành cho việc riêng nên tớ không cho mượn được. Cần tìm chỗ vay lãi thấp, tớ hỏi giúp cậu.", why: "Rõ là không, không bịa lý do, vẫn giúp cách khác." },
+    { when: "Hỏi thăm bạn đang khó khăn", say: "Dạo này cậu thế nào rồi? Không muốn kể cũng được, tớ chỉ muốn cậu biết là cần gì cứ gọi tớ.", why: "Mở lời mà không ép kể, để người kia tự chọn." },
+    { when: "Làm lành sau khi cãi nhau", say: "Hôm đó tớ nói hơi nặng, tớ xin lỗi. Tớ vẫn muốn hai đứa như trước.", why: "Nhận phần mình, nói mong muốn, không đòi người kia nhận lỗi." },
+    { when: "Đặt ranh giới với bố mẹ", say: "Con biết bố mẹ lo cho con. Giờ làm việc con khó nghe máy. Tối nào con cũng gọi lúc 8 giờ, mình nói chuyện thoải mái nhé.", why: "Ghi nhận tình thương trước, rồi đưa một cách làm thay thế." },
+    { when: "Bạn hủy hẹn nhiều lần", say: "Ba lần gần đây cậu báo bận sát giờ, tớ hơi hụt hẫng. Lần sau bận thì báo sớm giúp tớ một ngày nhé, tớ vẫn muốn gặp cậu.", why: "Nói cảm xúc và đề nghị cụ thể, giữ thiện ý." },
+    { when: "Khen người thân", say: "Món canh hôm nay mẹ nấu giống hệt hồi con còn bé, ăn là nhớ nhà.", why: "Khen kèm kỷ niệm, chạm cảm xúc hơn “ngon quá”." },
+    { when: "Từ chối lời mời đám cưới ở xa", say: "Chúc mừng cậu nhé! Hôm đó tớ không về được, tớ gửi quà mừng. Chúc hai bạn hạnh phúc.", why: "Chúc trước, từ chối ngắn, không cần bịa lý do." },
+    { when: "Họ hàng hỏi chuyện riêng trước đông người", say: "Dạ chuyện đó khi nào có tin vui cháu báo cả nhà đầu tiên. Mà cô ơi, dạo này chân cô đỡ chưa ạ?", why: "Trả lời nhẹ, không cho thông tin riêng, chuyển sang quan tâm người hỏi." },
+    { when: "Nhờ bạn thân giúp việc gấp", say: "Chiều nay cậu đón bé Na giúp tớ lúc 5 giờ ở cổng trường được không? Tớ bị giữ lại họp, tớ đã báo cô giáo rồi.", why: "Việc, giờ, địa điểm, lý do, và đã lo phần thủ tục." }
+  ],
+  "cam-xuc": [
+    { when: "Muốn nói mình đang buồn", say: "Hôm nay mình hơi chùng xuống, chắc vì dự án bị dừng. Mình chưa muốn nói nhiều, chỉ báo để cậu biết.", why: "Gọi tên cảm xúc, nguyên nhân, và nói rõ mình cần gì (hoặc chưa cần gì)." },
+    { when: "Bày tỏ sự lo lắng", say: "Mai phỏng vấn, tối nay mình cứ bồn chồn, ngồi đâu cũng không yên.", why: "Chi tiết cơ thể cho thấy cảm xúc, không cần “lo vô cùng”." },
+    { when: "Cảm ơn sâu sắc", say: "Em cảm kích thật vì anh dành cả buổi tối xem hồ sơ cho em. Nhờ góp ý của anh mà phần kinh nghiệm gọn hẳn.", why: "Nói rõ việc và kết quả, lời cảm ơn có trọng lượng." },
+    { when: "Xin lỗi chân thành", say: "Em xin lỗi vì hôm đó không báo trước mà vắng họp, làm anh phải trình bày một mình. Lần sau có việc đột xuất em nhắn anh ngay.", why: "Nhận lỗi cụ thể, nói ảnh hưởng, cam kết thay đổi; không có “nhưng”." },
+    { when: "Động viên người vừa thất bại", say: "Vào được vòng cuối chỗ đó là cậu đã hơn rất nhiều người rồi. Tối nay tớ qua, mình ăn gì đó nhé.", why: "Phản bác lời tự trách bằng sự thật, rồi ở bên bằng hành động." },
+    { when: "Nói mình đang bực mà không gây gổ", say: "Mình đang hơi bực, nói lúc này dễ nặng lời. Cho mình mười phút rồi mình nói tiếp nhé.", why: "Gọi tên cảm xúc, xin khoảng nghỉ thay vì bùng nổ." },
+    { when: "Chia vui với người khác", say: "Nghe tin cậu được nhận mà tớ mừng thật đấy, cậu chuẩn bị cả năm rồi còn gì.", why: "Niềm vui kèm ghi nhận công sức của người kia." },
+    { when: "Nói mình thấy chạnh lòng", say: "Hôm đó cả nhóm đi mà không rủ, mình hơi chạnh lòng. Lần sau nhớ gọi mình nhé.", why: "Nói thật mà nhẹ, không quy kết người khác bỏ rơi." },
+    { when: "Bày tỏ sự nhẹ nhõm", say: "Nộp xong báo cáo, mình nhẹ cả người, tối nay ngủ được rồi.", why: "Cảm xúc đúng (nhẹ nhõm), không phải “vui” chung chung." },
+    { when: "Nói mình cần được lắng nghe", say: "Em không cần anh khuyên đâu, em chỉ cần anh nghe em kể một lúc thôi.", why: "Nói rõ kiểu hỗ trợ mình cần, người kia đỡ đoán sai." }
+  ],
+  "tranh-luan": [
+    { when: "Nêu quan điểm", say: "Mình cho rằng nên làm từ xa hai ngày một tuần, vì tiết kiệm thời gian đi lại cho việc cần tập trung.", why: "Lập trường và lý do chính trong một câu." },
+    { when: "Thêm ví dụ", say: "Ví dụ tháng trước, ngày làm ở nhà mình viết xong đề xuất trong một buổi, ở công ty mất hai ngày.", why: "Ví dụ có số, người nghe tự kiểm chứng được." },
+    { when: "Phản biện nhẹ nhàng", say: "Nếu mình hiểu đúng, anh muốn ra mắt trong ba tháng. Em lo phần thử nghiệm, lần trước riêng khâu này mất sáu tuần.", why: "Nhắc lại ý người kia trước, rồi chỉ đúng điểm lo, có căn cứ." },
+    { when: "Hỏi căn cứ một cách lịch sự", say: "Con số 20% mình dựa trên số liệu nào vậy anh?", why: "Hỏi về dữ liệu, không nghi ngờ con người." },
+    { when: "Đồng tình có bổ sung", say: "Em đồng ý chuyển sang hóa đơn điện tử. Em bổ sung một lý do: tháng trước mình mất hai ngày tìm bản giấy cho kiểm toán.", why: "Đồng tình có nội dung, thêm căn cứ mới." },
+    { when: "Phản đối có phương án", say: "Em chưa đồng ý cắt ngân sách đào tạo. Nếu phải cắt, em đề xuất giữ khóa bán hàng, dời khóa tiếng Anh sang quý sau.", why: "Phản đối một quyết định cụ thể, kèm phương án thay thế." },
+    { when: "Chỉ ra giả định ngầm", say: "Kế hoạch đang giả định khách quay lại mỗi tháng. Nếu hai tháng một lần thì doanh thu chỉ còn một nửa.", why: "Chỉ đúng chỗ yếu, không bác cả kế hoạch." },
+    { when: "Thừa nhận mình sai", say: "Anh nói đúng, em đã không tính chi phí bảo trì. Với con số đó, thuê rẻ hơn mua. Em đổi ý.", why: "Nói rõ điều gì làm mình đổi ý, giữ uy tín cho lần sau." },
+    { when: "Kéo tranh luận về mục tiêu chung", say: "Hai phương án đều để tăng doanh số quý 3. Mình so ba điểm: chi phí, thời gian ra kết quả, và rủi ro nhé.", why: "Chuyển từ cãi nhau sang so sánh có tiêu chí." },
+    { when: "Kết luận sau khi cân nhắc hai mặt", say: "Cân cả hai mặt, mình chọn học thạc sĩ vì mục tiêu năm năm tới là thăng tiến. Nếu công ty không cần bằng, mình sẽ học khóa ngắn hạn.", why: "Có tiêu chí, có kết luận, có điều kiện đổi ý; không dừng ở “còn tùy”." }
+  ],
+  "ke-chuyen-hap-dan": [
+    { when: "Mở đầu giữa hành động", say: "Tôi đang trả lời câu hỏi thứ ba thì nhận ra mình mặc áo trái.", why: "Đặt người nghe vào ngay khoảnh khắc có vấn đề." },
+    { when: "Mở đầu bằng câu nói", say: "“Em có chắc không?”, sếp hỏi tôi lần thứ ba.", why: "Một câu thoại tạo tò mò ngay lập tức." },
+    { when: "Mở đầu bằng con số lạ", say: "Năm lớp sáu, tôi ngã xe đạp mười bảy lần trong một buổi chiều.", why: "Con số cụ thể và bất thường khiến người nghe muốn biết tiếp." },
+    { when: "Chuyển sang đoạn bất ngờ", say: "Mọi thứ đang ổn, cho đến khi điện thoại rung.", why: "Báo hiệu điểm nhấn sắp đến mà không lộ nội dung." },
+    { when: "Tả người bằng hành động", say: "Anh ấy không bao giờ nói “cố lên”. Anh chỉ kéo ghế ngồi cạnh và hỏi: “Mình sửa từ dòng nào?”", why: "Cho thấy tính cách qua việc làm, không cần tính từ." },
+    { when: "Tạo nhịp trước câu chốt", say: "Ba tháng sau… chuột vẫn chạy khắp bếp.", why: "Dấu ngừng giúp người nghe chờ, câu chốt bật ra rõ hơn." },
+    { when: "Kể cảm xúc bằng chi tiết", say: "Tay tôi run đến mức gõ sai mật khẩu ba lần.", why: "Chi tiết cơ thể thay cho câu “tôi rất hồi hộp”." },
+    { when: "Kết bằng hình ảnh quay vòng", say: "Từ hôm đó, tôi luôn soi gương hai lần trước khi ra khỏi nhà.", why: "Quay lại chi tiết mở đầu, bài học ẩn mà không cần giảng." },
+    { when: "Rút bài học ngắn", say: "Nhiều khi mình làm được trước khi mình tin là mình làm được.", why: "Một câu, bằng lời của mình, không dùng danh ngôn." },
+    { when: "Rút gọn chuyện khi bị giới hạn thời gian", say: "Nói ngắn thôi: hai ngày trước hạn, tôi phát hiện bảng lệch 300 triệu, sửa kịp, và từ đó luôn nhờ người kiểm tra chéo.", why: "Giữ đủ mở – nhấn – kết trong một hơi." }
+  ],
+  "phong-van": [
+    { when: "Giới thiệu bản thân", say: "Hai năm nay em làm chuyên viên đối soát, xử lý khoảng 300 giao dịch mỗi ngày. Em muốn chuyển sang vận hành quỹ, đúng mảng vị trí này.", why: "Hiện tại – kinh nghiệm liên quan – vì sao ứng tuyển, dưới một phút." },
+    { when: "Nói điểm mạnh", say: "Điểm mạnh của em là cẩn thận với số liệu. Năm ngoái em phát hiện lỗi công thức làm báo cáo lệch 300 triệu và sửa kịp trước hạn.", why: "Một điểm mạnh, một bằng chứng có số." },
+    { when: "Nói điểm yếu", say: "Em hay ngại từ chối nên có lúc bị dồn việc. Giờ trước khi nhận, em hỏi lại hạn và thứ tự ưu tiên.", why: "Điểm yếu thật kèm cách đang khắc phục." },
+    { when: "Giải thích lý do nghỉ việc", say: "Em học được nhiều ở công ty cũ. Sau hai năm, em muốn làm sâu về vận hành quỹ, mà ở đó không có hướng này.", why: "Ghi nhận nơi cũ, hướng về tương lai, không chê ai." },
+    { when: "Trả lời câu hỏi lương", say: "Dựa trên mặt bằng vị trí này và kinh nghiệm của em, em mong khoảng 20 đến 22 triệu. Em cũng muốn hiểu thêm về thưởng và lộ trình xét lương ạ.", why: "Khoảng số có căn cứ, mở đường trao đổi tổng thể." },
+    { when: "Chưa nghe rõ câu hỏi", say: "Anh cho em hỏi lại để chắc em hiểu đúng: anh muốn em kể về lần xử lý khách hàng khó, đúng không ạ?", why: "Nhắc lại câu hỏi thay vì đoán, cho mình thêm vài giây suy nghĩ." },
+    { when: "Cần vài giây suy nghĩ", say: "Câu này hay, em xin vài giây để chọn ví dụ đúng nhất ạ.", why: "Im lặng có báo trước nghe chủ động, tốt hơn ậm ừ." },
+    { when: "Kể về một sai lầm", say: "Có lần em gửi nhầm file báo giá cũ. Em gọi xin lỗi khách ngay, gửi bản đúng, rồi đề xuất tách thư mục file cũ.", why: "Nhận sai thật, phần lớn thời gian nói về cách xử lý." },
+    { when: "Đặt câu hỏi cho nhà tuyển dụng", say: "Trong ba tháng đầu, chị mong người ở vị trí này làm được những gì ạ?", why: "Hỏi về công việc thật, cho thấy bạn nghĩ đến việc làm tốt." },
+    { when: "Kết thúc buổi phỏng vấn", say: "Em cảm ơn anh chị đã dành thời gian. Sau buổi hôm nay em càng muốn làm ở vị trí này, nhất là phần cải tiến quy trình anh vừa kể.", why: "Cảm ơn kèm một chi tiết từ buổi nói chuyện, cho thấy bạn đã lắng nghe." }
+  ],
+  "lan-dau-gap-go": [
+    { when: "Bắt chuyện ở sự kiện", say: "Chào anh, em là Linh, làm bên phân tích dữ liệu. Phần chia sẻ vừa rồi anh thấy thế nào ạ?", why: "Giới thiệu ngắn, hỏi về điều cả hai vừa cùng trải qua." },
+    { when: "Ngày đầu đi làm", say: "Mọi người đi ăn ở đâu ạ? Em mới đến, cho em đi cùng với nhé.", why: "Chủ động, nói mình là người mới, lời đề nghị cụ thể." },
+    { when: "Quên tên người quen", say: "Ôi lâu lắm rồi! Xin lỗi cậu, mình nhận ra mặt mà quên mất tên, cậu nhắc mình với?", why: "Thật thà, nhẹ nhàng, tránh gọi sai tên về sau." },
+    { when: "Hỏi để người kia nói nhiều hơn", say: "Chị làm mảng này lâu chưa? Điều gì khiến chị chọn nghề này ạ?", why: "Câu hỏi mở, người kia có chuyện để kể." },
+    { when: "Tìm điểm chung", say: "À anh cũng chạy bộ à? Anh hay chạy ở đâu, em đang tìm chỗ chạy buổi sáng.", why: "Bắt lấy điểm chung và nối thành câu hỏi tiếp." },
+    { when: "Khen tự nhiên khi mới quen", say: "Bài nói của anh phần ví dụ về khách hàng nhỏ làm em nhớ nhất.", why: "Khen cụ thể nên không giống xã giao." },
+    { when: "Giới thiệu hai người quen nhau", say: "Đây là Hà, bên tài chính. Hà ơi, đây là Minh, Minh cũng đang học thạc sĩ ở FTU như cậu đấy.", why: "Đưa sẵn một điểm chung để hai người có chuyện nói." },
+    { when: "Kết thúc cuộc trò chuyện lịch sự", say: "Nói chuyện với anh vui quá. Em xin phép qua chào chị Lan một chút, mình giữ liên lạc nhé.", why: "Có lý do kết thúc, để lại thiện cảm." },
+    { when: "Xin thông tin liên lạc", say: "Em xin kết nối với anh trên LinkedIn để gửi anh bài viết em vừa nhắc nhé.", why: "Có lý do cụ thể để liên lạc tiếp, tự nhiên hơn xin số không lý do." },
+    { when: "Nhắn tin sau buổi gặp", say: "Chào anh, em là Linh ở hội thảo hôm qua. Em gửi anh bài viết về định giá như đã hẹn ạ.", why: "Nhắc mình là ai, giữ đúng lời đã hứa." }
+  ],
+  "tinh-yeu": [
+    { when: "Rủ đi chơi lần đầu", say: "Cuối tuần này cậu rảnh không? Có quán cà phê sách mới mở, tớ muốn rủ cậu đi thử.", why: "Lời mời cụ thể, nhẹ nhàng, dễ nhận lời và dễ từ chối." },
+    { when: "Thừa nhận mình đang ngại", say: "Thật ra tớ hơi ngại, lần đầu đi cà phê riêng với cậu mà.", why: "Nói ra sự ngại làm không khí nhẹ ngay." },
+    { when: "Tỏ tình", say: "Tớ thích cậu, không phải kiểu bạn bè. Cậu không cần trả lời ngay đâu, và dù thế nào tớ vẫn muốn là bạn cậu.", why: "Rõ ràng, không ép, giữ đường lui cho cả hai." },
+    { when: "Nói vì sao mình thích", say: "Tớ thích cái cách cậu nhớ tên bác bảo vệ và lần nào cũng chào bác.", why: "Một chi tiết riêng thật hơn mọi lời khen chung." },
+    { when: "Nhắn nhớ khi xa nhau", say: "Ở đây mưa suốt, anh nhớ cái ô đỏ hai đứa hay che chung.", why: "Nỗi nhớ gắn với một hình ảnh chung, không sến." },
+    { when: "Nói khi đang dỗi", say: "Em hơi dỗi vì anh quên ngày kỷ niệm. Tối nay đi ăn bù em nhé.", why: "Nói rõ vì sao dỗi và cần gì, người kia biết dỗ thế nào." },
+    { when: "Xin lỗi người yêu", say: "Anh xin lỗi vì hôm qua cáu với em khi em hỏi chuyện công việc. Lỗi ở anh mệt, không phải ở câu hỏi của em.", why: "Nhận đúng phần mình, không đổ cho hoàn cảnh hay người kia." },
+    { when: "Đáp lại khi bị từ chối", say: "Cảm ơn cậu đã nói thật. Tớ buồn một chút, nhưng tớ hiểu. Cho tớ ít thời gian rồi mình vẫn là bạn nhé.", why: "Tôn trọng câu trả lời, thật với cảm xúc của mình." },
+    { when: "Từ chối lời tỏ tình", say: "Cảm ơn anh đã nói thật, em biết không dễ. Nhưng em không có tình cảm như vậy, em mong mình vẫn thoải mái với nhau.", why: "Rõ ràng là “không”, không tạo hy vọng giả." },
+    { when: "Cảm ơn người yêu", say: "Anh trân quý những tối mình nấu ăn rồi kể nhau nghe chuyện cơ quan.", why: "Cảm ơn bằng một khoảnh khắc cụ thể, không chỉ “cảm ơn em”." }
+  ],
+  "hai-huoc": [
+    { when: "Tự trào khi mắc lỗi nhỏ", say: "Em vừa gửi email cho cả công ty với tiêu đề “test”. Coi như em vừa kiểm tra xong hệ thống ạ.", why: "Tự cười mình làm không khí nhẹ, rồi sửa lỗi tiếp." },
+    { when: "Mở đầu phát biểu", say: "Em hứa nói đúng ba phút, vì em biết mọi người ở đây vì lẩu chứ không vì em.", why: "Tự trào, gắn hoàn cảnh chung, một câu là đủ." },
+    { when: "Phá băng khi họp căng", say: "Mình nghỉ năm phút nhé, trước khi ai đó đề xuất thêm một bảng tính nữa.", why: "Đùa về tình huống, không về người, và có hành động kèm theo." },
+    { when: "Đáp lại lời trêu nhẹ", say: "Đúng rồi, tớ đang luyện kỹ năng đến muộn đều đặn, sắp lên trình độ chuyên gia.", why: "Nhận trêu bằng chút tự trào, không phòng thủ." },
+    { when: "Khi câu đùa của mình không ai cười", say: "Thôi câu này nhạt rồi, mình vào việc nhé.", why: "Tự nhận và đi tiếp, không cố giải thích câu đùa." },
+    { when: "Khi câu đùa làm người khác buồn", say: "Câu đùa lúc nãy của mình không hay, mình xin lỗi cậu. Mình không có ý chê.", why: "Xin lỗi ngắn, riêng, không nói “đùa thôi mà”." },
+    { when: "Đùa nhẹ khi bị khen", say: "Cảm ơn chị, em sẽ in câu này ra dán ở bàn, phòng khi tuần sau em làm hỏng việc.", why: "Nhận lời khen mà vẫn dí dỏm, không tự hạ thấp." },
+    { when: "Không cười hùa câu đùa kém duyên", say: "Chuyện này em nghe hơi chạnh lòng đấy anh. Mình đổi chuyện khác nhé.", why: "Nói thật cảm xúc mà không gây gổ, chuyển chủ đề." },
+    { when: "Kể chuyện dở khóc dở cười", say: "Hôm đó đúng là dở khóc dở cười: chuẩn bị cả tuần, vào phòng mới biết mình mặc áo trái.", why: "Gọi tên kiểu tình huống, để chi tiết bất ngờ ở cuối." },
+    { when: "Đùa để động viên bạn", say: "Trượt vòng này thì cậu có thêm một câu chuyện phỏng vấn để kể, mà cậu kể chuyện hay nhất nhóm còn gì.", why: "Nhẹ nhàng, chuyển thất bại thành điều có ích, vẫn ghi nhận người kia." }
+  ]
+};
+
+/* NGÔN TỪ – 100 câu giao tiếp ứng xử hằng ngày
+   10 nhóm × 10 câu. Mỗi mẫu: g (nhóm) · when (dùng khi nào) · say (câu nói) · why (vì sao nói vậy). */
+window.NT = window.NT || {};
+NT.modPhrases = NT.modPhrases || {};
+(function () {
+  const G = (g, items) => items.map(([when, say, why]) => ({ g, when, say, why }));
+  NT.modPhrases["ung-xu"] = [].concat(
+    G("Chào hỏi và hỏi thăm", [
+      ["Gặp lại người quen lâu ngày", "Lâu lắm mới gặp anh! Dạo này công việc của anh thế nào rồi?", "Hỏi về một điều cụ thể dễ mở chuyện hơn “dạo này khỏe không”."],
+      ["Chào hàng xóm buổi sáng", "Cháu chào bác ạ, sáng nay bác đi tập về sớm thế ạ.", "Chào kèm một nhận xét nhỏ về người kia cho thấy mình để ý."],
+      ["Gặp đồng nghiệp đầu tuần", "Chào chị, cuối tuần vừa rồi chị có đi đâu chơi không?", "Câu hỏi mở, nhẹ, không riêng tư quá."],
+      ["Hỏi thăm người vừa ốm dậy", "Nghe nói tuần trước em ốm, giờ em đỡ hẳn chưa? Có việc gì nặng cứ để chị đỡ một tay.", "Hỏi thăm kèm lời đề nghị cụ thể."],
+      ["Chào người lớn tuổi lần đầu gặp", "Cháu chào cô ạ. Cháu là Mai, bạn cùng lớp của Linh ạ.", "Tự giới thiệu ngay và nói mối liên hệ để người lớn khỏi phải hỏi."],
+      ["Hỏi thăm khi biết nhà người ta có chuyện buồn", "Em nghe tin nhà chị có chuyện. Em không biết nói gì cho đủ, chỉ mong chị giữ sức khỏe. Cần gì chị cứ nhắn em.", "Thật thà nhận mình lúng túng, không hỏi dồn chi tiết."],
+      ["Gặp người quen mà quên tên", "Ôi, gặp anh ở đây vui quá. Em xin lỗi, em nhớ mặt mà quên mất tên, anh nhắc em với.", "Nói thật sớm còn hơn tránh gọi tên suốt buổi."],
+      ["Chào khi đến nhà người khác", "Cháu chào hai bác ạ, cháu xin phép vào nhà. Cháu có mang ít hoa quả biếu hai bác.", "Chào đủ người lớn, xin phép, nói rõ món quà."],
+      ["Hỏi thăm qua tin nhắn người lâu không liên lạc", "Tự nhiên hôm nay tớ đi qua quán chè cũ, nhớ cậu ghê. Dạo này cậu vẫn ổn chứ?", "Có lý do cụ thể để nhắn thì tin nhắn không bị đột ngột."],
+      ["Chào tạm biệt sau buổi gặp", "Hôm nay nói chuyện với anh vui thật. Hẹn anh dịp gần nhất mình cà phê tiếp nhé.", "Khép lại bằng cảm nhận tốt và một lời hẹn."]
+    ]),
+    G("Cảm ơn", [
+      ["Được giúp một việc nhỏ", "Cảm ơn em nhé, nhờ em mà chị kịp chuyến xe.", "Cảm ơn kèm kết quả cụ thể người ta đã giúp."],
+      ["Được giúp một việc lớn", "Chuyện lần này nếu không có anh chắc em không xoay xở được. Em nhớ ơn anh thật lòng.", "Việc lớn cần lời cảm ơn có trọng lượng hơn “thanks”."],
+      ["Được tặng quà", "Ôi, đúng loại trà em thích luôn. Sao chị nhớ hay thế, em cảm ơn chị nhiều.", "Nói ra điều mình quý ở món quà, nhất là sự tinh ý."],
+      ["Cảm ơn người phục vụ, shipper", "Em cảm ơn anh nhé, trời mưa mà anh vẫn giao đúng giờ.", "Ghi nhận công sức trong hoàn cảnh cụ thể."],
+      ["Cảm ơn sau khi được góp ý", "Cảm ơn anh đã nói thẳng. Em sẽ sửa phần mở đầu và gửi lại anh xem.", "Cho người góp ý thấy ý kiến của họ có tác dụng."],
+      ["Cảm ơn bố mẹ", "Con cảm ơn mẹ. Con biết mẹ thức khuya nấu nồi canh này cho con mang đi.", "Gọi tên việc làm cụ thể làm lời cảm ơn ấm hơn."],
+      ["Cảm ơn khi được mời ăn", "Bữa nay ngon quá, cảm ơn anh chị đã mời. Lần tới để em mời lại nhé.", "Khen món ăn, cảm ơn và có ý đáp lễ."],
+      ["Cảm ơn người lạ chỉ đường", "Cháu cảm ơn chú ạ, may có chú chứ cháu đi vòng mãi.", "Ngắn, chân thành, đủ lịch sự với người lạ."],
+      ["Cảm ơn người đã lắng nghe mình", "Cảm ơn cậu đã ngồi nghe tớ than cả tối. Nói ra được tớ nhẹ người hẳn.", "Cảm ơn cả sự có mặt, không chỉ việc làm."],
+      ["Đáp lại lời cảm ơn", "Có gì đâu, chị giúp được là vui rồi. Lần sau cần cứ nói chị nhé.", "Nhận lời cảm ơn nhẹ nhàng, mở cửa cho lần sau."]
+    ]),
+    G("Xin lỗi", [
+      ["Đến muộn", "Em xin lỗi vì để mọi người chờ mười lăm phút. Lần sau em sẽ đi sớm hơn.", "Nói rõ lỗi và thời gian, không kể lể lý do dài."],
+      ["Lỡ lời làm người khác buồn", "Câu hôm qua tớ nói thiếu suy nghĩ, chắc làm cậu buồn. Tớ xin lỗi.", "Nhận đúng lời mình nói và đoán được cảm xúc của người kia."],
+      ["Quên lời hứa", "Mình hứa gọi lại cho cậu mà quên mất, mình xin lỗi. Giờ cậu có tiện nói chuyện không?", "Xin lỗi kèm hành động sửa ngay."],
+      ["Làm hỏng đồ của người khác", "Em lỡ làm xước máy tính của anh. Em xin lỗi, em sẽ mang đi sửa hoặc đền theo giá anh thấy hợp lý.", "Không chờ bị phát hiện, chủ động nhận và đề xuất đền."],
+      ["Xin lỗi khách hàng", "Bên em xin lỗi vì giao hàng chậm hai ngày. Em đã gửi kèm mã giảm giá cho đơn sau và theo dõi đơn này đến khi anh nhận.", "Xin lỗi, đền bù, và cam kết theo dõi."],
+      ["Xin lỗi con", "Lúc nãy bố quát con là bố sai. Bố mệt nhưng không nên nói to với con như thế.", "Người lớn xin lỗi trẻ con dạy trẻ cách nhận lỗi."],
+      ["Xin lỗi khi không hiểu nhầm của mình", "Tớ hiểu nhầm ý cậu nên trả lời cộc lốc. Tớ xin lỗi nhé, giờ tớ hiểu rồi.", "Gọi đúng nguyên nhân là hiểu nhầm, không đổ cho người kia nói khó hiểu."],
+      ["Xin lỗi người lạ khi va phải", "Ôi, cháu xin lỗi bác, bác có sao không ạ?", "Xin lỗi kèm hỏi han, không chỉ nói cho xong."],
+      ["Xin lỗi muộn sau nhiều ngày", "Chuyện tuần trước tớ nghĩ mãi, thấy mình sai. Xin lỗi cậu hơi muộn, nhưng tớ muốn nói ra.", "Muộn còn hơn không, và nói rõ mình đã suy nghĩ."],
+      ["Đáp lại lời xin lỗi", "Ừ, mình bỏ qua nhé. Cảm ơn cậu đã nói ra, lần sau có gì mình nói thẳng với nhau.", "Nhận lời xin lỗi và đặt một thỏa thuận nhẹ cho lần sau."]
+    ]),
+    G("Nhờ vả", [
+      ["Nhờ đồng nghiệp xem giúp tài liệu", "Chị ơi, chị có 10 phút xem giúp em trang đầu bản đề xuất không? Em chỉ cần biết mở đầu đã rõ chưa.", "Nói rõ thời gian và phần cần xem để người kia dễ nhận."],
+      ["Nhờ bạn cho mượn đồ", "Cậu cho tớ mượn cái lều cuối tuần này được không? Chủ nhật tớ trả, lau sạch cho cậu.", "Nói hạn trả và cách giữ đồ."],
+      ["Nhờ người lạ chụp ảnh", "Anh ơi, anh chụp giúp bọn em một tấm với cái tháp đằng sau được không ạ?", "Lời nhờ ngắn, nói rõ muốn ảnh thế nào."],
+      ["Nhờ sếp hỗ trợ", "Anh ơi, em đang vướng phần thương lượng giá với khách. Anh có thể ngồi cùng em buổi họp chiều thứ Năm không ạ?", "Nói rõ vướng gì và cần sếp làm gì cụ thể."],
+      ["Nhờ hàng xóm trông nhà", "Bác ơi, cuối tuần nhà cháu về quê hai ngày. Bác để ý giúp cháu cái cổng với ạ, có gì bác gọi số này cho cháu.", "Nhờ việc nhỏ, có cách liên lạc rõ ràng."],
+      ["Nhờ lần thứ hai khi người ta chưa trả lời", "Em nhắn lại chút ạ, không biết chị đã kịp xem tin hôm thứ Hai chưa. Nếu bận quá thì chị cho em biết để em tìm cách khác.", "Nhắc nhẹ, cho người kia lối ra."],
+      ["Nhờ người lớn tuổi góp ý", "Cháu sắp mở quán nhỏ, bác làm kinh doanh lâu năm, bác cho cháu xin vài lời khuyên được không ạ?", "Nói vì sao mình nhờ đúng người này."],
+      ["Nhờ mà không làm khó người ta", "Nếu tiện thì cậu giúp tớ nhé, không tiện cũng không sao đâu.", "Câu cho phép người kia từ chối mà không ngại."],
+      ["Nhờ người thân giúp tiền", "Em đang thiếu 5 triệu tiền nhà tháng này. Anh cho em vay được không, lương về ngày 10 em trả anh.", "Số tiền, lý do và ngày trả rõ ràng."],
+      ["Cảm ơn trước khi nhờ xong", "Em cảm ơn anh trước nhé, xong em báo lại kết quả cho anh.", "Hứa báo lại kết quả là cách trân trọng người giúp."]
+    ]),
+    G("Từ chối", [
+      ["Từ chối lời mời đi chơi", "Tối nay tớ xin kiếu nhé, tớ cần ngủ sớm. Cuối tuần sau rủ tớ, tớ đi.", "Từ chối gọn, có lý do thật và mở lần sau."],
+      ["Từ chối việc thêm khi quá tải", "Tuần này em đang làm hai báo cáo hạn thứ Sáu. Nếu nhận thêm thì em sẽ làm không tốt. Anh muốn em ưu tiên việc nào ạ?", "Đưa lựa chọn cho người giao việc thay vì nói “không” trống."],
+      ["Từ chối cho vay tiền", "Tháng này tớ cũng đang eo hẹp nên không cho vay được. Tớ tiếc thật, cậu có cần tớ hỏi giúp chỗ khác không?", "Từ chối rõ, không hứa lửng, vẫn tỏ ý quan tâm."],
+      ["Từ chối người bán hàng", "Em cảm ơn, nhưng em không có nhu cầu ạ.", "Ngắn, lịch sự, không cần lý do."],
+      ["Từ chối lời khuyên không mong muốn", "Cháu cảm ơn bác quan tâm. Chuyện này cháu đã tính kỹ rồi ạ.", "Ghi nhận thiện ý, giữ quyền quyết định của mình."],
+      ["Từ chối khi bị hỏi chuyện riêng", "Chuyện đó em xin phép giữ cho riêng mình ạ. Mình nói chuyện khác nhé.", "Giữ ranh giới mà không gay gắt."],
+      ["Từ chối uống thêm rượu", "Em xin phép dừng ở đây ạ, em còn lái xe về. Em uống nước ngọt với mọi người nhé.", "Lý do khó bác và vẫn ngồi cùng mọi người."],
+      ["Từ chối một lời đề nghị công việc", "Em rất cảm ơn anh đã nghĩ đến em. Lần này em xin phép chưa nhận vì đang theo dự án hiện tại. Mong có dịp hợp tác sau.", "Cảm ơn, nói lý do, giữ quan hệ."],
+      ["Từ chối lần thứ hai khi bị nài", "Em hiểu anh muốn em tham gia, nhưng em vẫn giữ quyết định như lúc nãy ạ.", "Nhắc lại bình tĩnh, không giải thích lại từ đầu."],
+      ["Từ chối khéo một món quà quá giá trị", "Món này quý quá, em không dám nhận đâu ạ. Chị ghé nhà em ăn bữa cơm là em vui rồi.", "Từ chối món quà nhưng nhận tấm lòng."]
+    ]),
+    G("Khen và nhận lời khen", [
+      ["Khen đồng nghiệp", "Phần trình bày của em rõ lắm, nhất là cái biểu đồ so sánh, nhìn là hiểu ngay.", "Khen chỉ đích danh chi tiết làm tốt."],
+      ["Khen món ăn", "Canh chua của cô nấu vừa miệng quá, chua thanh mà không gắt.", "Tả được cái ngon cụ thể."],
+      ["Khen trẻ con", "Con tự xếp được cả bộ đồ chơi à? Con kiên nhẫn quá.", "Khen nỗ lực và phẩm chất, không chỉ khen “giỏi”."],
+      ["Khen ngoại hình mà không suồng sã", "Hôm nay chị mặc màu này hợp ghê, trông tươi hẳn.", "Khen lựa chọn của người ta, không bình phẩm cơ thể."],
+      ["Khen sếp mà không nịnh", "Cách anh xử lý cuộc gọi với khách hôm qua em học được nhiều, nhất là lúc anh hỏi lại để khách tự nói ra vấn đề.", "Khen bằng điều mình học được, không tâng bốc."],
+      ["Khen người lớn tuổi", "Bác trồng cây khéo quá, cả dãy phố chỉ nhà bác là xanh mướt.", "Khen công sức và sở thích của họ."],
+      ["Nhận lời khen", "Cảm ơn chị, em vui lắm. Em làm cả tuần mới ra được đấy.", "Nhận lời khen vui vẻ, không chối đây đẩy."],
+      ["Nhận lời khen và chia công", "Cảm ơn anh, nhưng phần số liệu là của Tuấn, em chỉ ghép lại thôi.", "Chia công đúng người, không khiêm tốn giả."],
+      ["Nhận lời khen quá mức", "Anh quá khen rồi, em vẫn còn nhiều chỗ phải học. Nhưng em cảm ơn anh động viên.", "Đón nhận mà vẫn giữ chừng mực."],
+      ["Khen qua tin nhắn sau sự kiện", "Hôm nay buổi tiệc chị tổ chức chu đáo thật, từ chỗ ngồi đến món tráng miệng. Cả nhà em về còn khen mãi.", "Khen sau sự kiện cho người tổ chức biết công sức được thấy."]
+    ]),
+    G("Góp ý và nhận góp ý", [
+      ["Góp ý đồng nghiệp", "Em có một góp ý nhỏ cho bản báo cáo, anh có muốn nghe bây giờ không?", "Hỏi trước khi góp ý để người kia sẵn sàng nghe."],
+      ["Góp ý cụ thể", "Phần kết hơi dài, nếu rút còn ba ý chính thì người đọc dễ nhớ hơn.", "Chỉ ra chỗ cần sửa và lợi ích khi sửa."],
+      ["Góp ý bạn thân", "Tớ nói vì quý cậu nhé: lúc nãy cậu ngắt lời Lan ba lần, chắc bạn ấy hơi buồn.", "Nói lý do mình góp ý và hành vi cụ thể."],
+      ["Góp ý cấp trên", "Em có một đề xuất về lịch họp: nếu mình gom hai buổi sáng thứ Hai và thứ Tư thành một, cả nhóm sẽ có thêm thời gian làm việc.", "Góp ý cấp trên dưới dạng đề xuất có lợi ích chung."],
+      ["Góp ý quán ăn, dịch vụ", "Món ăn ngon lắm, chỉ có nhạc hơi to, khó nói chuyện. Quán để ý giúp nhé.", "Khen trước, góp ý một điểm, nhẹ nhàng."],
+      ["Góp ý người lớn tuổi", "Mẹ ơi, con sợ mẹ trượt ngã nên con mua thảm chống trơn để ở nhà tắm. Mẹ dùng thử nhé.", "Góp ý bằng hành động và sự lo lắng, không ra lệnh."],
+      ["Nhận góp ý", "Cảm ơn anh đã nói. Em hỏi thêm một chút: theo anh phần nào em nên sửa trước?", "Không cãi ngay, hỏi thêm để hiểu đúng."],
+      ["Nhận góp ý mình chưa đồng ý", "Em ghi nhận ý anh. Em xin nghĩ thêm và chiều nay trao đổi lại với anh nhé.", "Không tranh cãi lúc đang nóng, hẹn lúc khác."],
+      ["Nhận góp ý gay gắt", "Em thấy anh đang rất bực. Em muốn hiểu chỗ nào làm anh không hài lòng nhất để sửa trước.", "Gọi tên cảm xúc, kéo câu chuyện về việc cụ thể."],
+      ["Xin góp ý", "Chị xem giúp em hai điều: lập luận đã đủ chặt chưa, và có chỗ nào khó hiểu không?", "Xin góp ý có trọng tâm thì nhận được câu trả lời hữu ích."]
+    ]),
+    G("An ủi và động viên", [
+      ["Bạn trượt phỏng vấn", "Tiếc thật đấy. Cậu đã chuẩn bị kỹ, lần này chưa hợp thôi. Tối nay đi ăn với tớ không?", "Công nhận nỗ lực, không phán đoán, có hành động đi kèm."],
+      ["Người thân mất việc", "Chắc anh đang rối lắm. Mình cứ từ từ, tuần này anh nghỉ cho lại sức đã, việc tìm chỗ mới em phụ anh làm hồ sơ.", "Thừa nhận cảm xúc, đề nghị giúp cụ thể."],
+      ["Đồng nghiệp bị sếp phê bình", "Hôm nay chắc em khó chịu. Nếu muốn, mai chị ngồi cùng em xem lại phần đó nhé.", "Không nói xấu sếp, đề nghị giúp sửa."],
+      ["Bạn chia tay", "Tớ ở đây nghe cậu kể, không cần vội vui lên đâu.", "Cho phép người kia buồn, không ép “quên đi”."],
+      ["Người đang lo trước kỳ thi", "Em ôn kỹ rồi mà. Tối nay ngủ sớm, mai vào đọc đề thật chậm là được.", "Động viên kèm một việc nhỏ làm được ngay."],
+      ["Người đang mệt mỏi kéo dài", "Dạo này trông cậu mệt. Cậu có muốn kể không, hay để tớ ngồi cùng thôi cũng được.", "Hỏi han và để người kia chọn cách được an ủi."],
+      ["Người vừa mất người thân", "Em rất tiếc. Chị cần gì, kể cả trông con hay nấu bữa cơm, chị cứ nói với em.", "Lời chia buồn ngắn, kèm việc cụ thể."],
+      ["Tránh câu an ủi làm người ta buồn thêm", "Chuyện này khó thật. Tớ hiểu vì sao cậu buồn.", "Tốt hơn “có gì đâu mà buồn” hay “người khác còn khổ hơn”."],
+      ["Động viên người mới bắt đầu", "Tuần đầu ai cũng bỡ ngỡ cả. Em ghi lại câu hỏi, chiều nào mình cũng ngồi 15 phút giải đáp nhé.", "Bình thường hóa khó khăn và đưa cách hỗ trợ."],
+      ["Chúc mừng sau khi vượt khó", "Mấy tháng qua chị thấy em cố gắng thế nào. Kết quả này em xứng đáng.", "Ghi nhận cả hành trình, không chỉ kết quả."]
+    ]),
+    G("Đồng ý và bày tỏ ý kiến khác", [
+      ["Đồng ý có thêm ý", "Em đồng ý, và em nghĩ mình nên thêm một bước kiểm tra trước khi gửi khách.", "Đồng ý nhưng vẫn đóng góp, không chỉ gật."],
+      ["Đồng ý một phần", "Phần chi phí em thấy hợp lý. Riêng thời gian thì em nghĩ hơi gấp.", "Tách rõ phần đồng ý và phần chưa đồng ý."],
+      ["Không đồng ý với cấp trên", "Em hiểu lý do anh chọn phương án A. Em xin trình bày thêm một rủi ro em thấy, để anh cân nhắc.", "Tôn trọng quyết định, đưa thông tin thay vì phản đối."],
+      ["Không đồng ý với bạn bè", "Tớ nghĩ khác chút. Tớ thấy đi tàu tiện hơn vì không phải chờ ra sân bay.", "Nói “tớ nghĩ khác” nhẹ hơn “cậu sai rồi”."],
+      ["Không đồng ý với người lớn tuổi", "Cháu thưa bác, cháu có đọc thông tin hơi khác, cháu gửi bác xem thử ạ.", "Đưa nguồn để bác tự xem, tránh đối đầu."],
+      ["Khi chưa có ý kiến", "Em chưa đủ thông tin để nói chắc. Cho em đến chiều mai để xem số liệu nhé.", "Thành thật hơn là nói bừa cho có."],
+      ["Đổi ý khi được thuyết phục", "Nghe anh nói em thấy hợp lý hơn, em đổi ý.", "Dám đổi ý là dấu hiệu tư duy tốt, không phải yếu."],
+      ["Giữ ý kiến khi bị áp lực", "Em hiểu mọi người đều nghiêng về hướng kia. Em vẫn giữ ý kiến của em và xin ghi lại để sau mình xem lại.", "Giữ lập trường mà không làm căng không khí."],
+      ["Kết thúc cuộc tranh luận không đi đến đâu", "Mình mỗi người một ý cũng được. Tạm dừng ở đây, mai nghĩ thêm rồi nói tiếp nhé.", "Dừng đúng lúc để giữ quan hệ."],
+      ["Xin nói tiếp khi bị ngắt lời", "Cho em nói nốt ý này một chút rồi em nghe anh nhé.", "Giành lại lượt nói lịch sự, không gắt."]
+    ]),
+    G("Xin phép, kết thúc câu chuyện và giữ ranh giới", [
+      ["Xin phép về trước", "Em xin phép về trước ạ, mai em có ca sáng. Mọi người ở lại vui nhé.", "Có lý do và lời chúc, không lặng lẽ biến mất."],
+      ["Kết thúc cuộc gọi dài", "Thôi em để anh nghỉ nhé, có gì mai mình nói tiếp ạ.", "Kết thúc bằng sự quan tâm đến người kia."],
+      ["Rời khỏi cuộc nói chuyện ở tiệc", "Nói chuyện với chị vui quá. Em đi chào chủ nhà một chút rồi quay lại nhé.", "Có cớ tự nhiên để chuyển chỗ."],
+      ["Xin phép nghe điện thoại", "Em xin lỗi, em có cuộc gọi gấp của nhà, em nghe một phút ạ.", "Xin phép trước khi rời cuộc trò chuyện."],
+      ["Xin phép nghỉ làm", "Anh ơi, em xin nghỉ chiều thứ Sáu để đưa con đi khám. Việc gấp em đã bàn giao cho Hà.", "Xin phép kèm cách xử lý công việc."],
+      ["Giữ ranh giới về thời gian", "Sau 9 giờ tối em không xem tin nhắn công việc, việc gấp anh gọi điện giúp em nhé.", "Ranh giới rõ, kèm cách liên lạc khi thật sự gấp."],
+      ["Giữ ranh giới khi bị đùa quá đà", "Câu đùa đó làm em không thoải mái, anh đừng nói vậy nữa nhé.", "Nói thẳng, bình tĩnh, nói về cảm nhận của mình."],
+      ["Từ chối bàn chuyện người vắng mặt", "Chuyện của chị ấy để chị ấy tự kể thì hơn, mình nói chuyện khác đi.", "Không tham gia nói sau lưng mà không làm ai ngượng."],
+      ["Xin phép khi muốn chụp ảnh, đăng ảnh người khác", "Ảnh này đẹp quá, em đăng lên trang cá nhân được không chị?", "Hỏi trước khi đăng ảnh người khác là phép lịch sự."],
+      ["Chào ra về khi đến nhà người khác", "Cháu xin phép hai bác cháu về ạ. Hôm nay cháu ăn ngon quá, cháu cảm ơn hai bác.", "Chào đủ người, cảm ơn, nói điều mình thấy vui."]
+    ])
+  );
+})();
+
+/* NGÔN TỪ – 100 mẫu câu diễn đạt
+   10 nhóm × 10 câu. Mỗi mẫu: g (nhóm) · when (dùng khi nào) · x (cách nói thường gặp) · say (cách nói tốt hơn) · why (vì sao). */
+window.NT = window.NT || {};
+NT.modPhrases = NT.modPhrases || {};
+(function () {
+  const G = (g, items) => items.map(([when, x, say, why]) => ({ g, when, x, say, why }));
+  NT.modPhrases["dien-dat"] = [].concat(
+    G("Vào thẳng ý chính", [
+      ["Mở đầu một báo cáo", "Thì là em xin báo cáo một số vấn đề như sau ạ.", "Tóm lại trước: tháng này doanh thu đạt 92% kế hoạch, thiếu chủ yếu ở kênh online.", "Người nghe biết ngay điều quan trọng nhất."],
+      ["Trả lời câu hỏi có hoặc không", "Cái này thì cũng tùy, còn phụ thuộc nhiều yếu tố.", "Có, nhưng cần thêm một tuần để kiểm thử.", "Trả lời trước, điều kiện sau."],
+      ["Xin ý kiến sếp", "Em muốn hỏi anh về chuyện dự án một chút ạ.", "Em cần anh chọn giữa hai phương án giao hàng trước thứ Tư.", "Nói rõ mình cần gì từ người nghe."],
+      ["Gửi email nhờ việc", "Em viết email này để trao đổi với anh một số nội dung.", "Nhờ anh gửi số liệu tồn kho tháng 11 trước 3 giờ chiều mai.", "Câu đầu đã là việc cần làm."],
+      ["Kể một sự cố", "Hôm qua có một chuyện xảy ra, để em kể từ đầu nhé.", "Hôm qua khách nhận nhầm hàng; em đã đổi lại xong, giờ chỉ cần anh duyệt phí giao lại.", "Kết quả và việc còn lại đi trước, chi tiết sau."],
+      ["Đề xuất ý tưởng", "Em có một ý tưởng này, không biết có hay không.", "Em đề xuất giao hàng hai lần một tuần thay vì mỗi ngày, tiết kiệm khoảng 15% phí vận chuyển.", "Đề xuất kèm lợi ích, bớt rào đón."],
+      ["Từ chối ngắn gọn", "Dạ thì em cũng muốn lắm nhưng mà dạo này thì...", "Tuần này em không nhận thêm được ạ.", "Câu rõ ràng tôn trọng thời gian của cả hai."],
+      ["Trả lời phỏng vấn", "Câu hỏi này hay quá, để em nghĩ chút đã.", "Điểm mạnh nhất của em là sắp xếp việc; ví dụ là em từng điều phối ba bộ phận trong đợt kiểm toán.", "Ý chính rồi đến ví dụ."],
+      ["Nhắn tin hẹn gặp", "Cậu ơi, cậu có rảnh không?", "Thứ Bảy này 3 giờ chiều đi cà phê ở quán cũ không cậu?", "Có sẵn thời gian và địa điểm, người kia chỉ cần trả lời có hoặc không."],
+      ["Kết luận cuộc họp", "Vậy thôi chắc mình dừng ở đây nhé mọi người.", "Chốt lại ba việc: Lan gửi báo giá thứ Hai, Nam liên hệ kho, em tổng hợp thứ Tư.", "Ai làm gì, khi nào đều rõ."]
+    ]),
+    G("Nói ngắn và bớt từ thừa", [
+      ["Câu nhiều từ đệm", "Thì là kiểu như là em thấy là cái này hơi khó.", "Em thấy việc này khó.", "Bỏ từ đệm, ý còn nguyên."],
+      ["Lặp ý", "Mình cần phải cần thiết chuẩn bị trước cho kỹ lưỡng và cẩn thận.", "Mình cần chuẩn bị kỹ.", "Một từ đúng thay cho bốn từ chồng nghĩa."],
+      ["Dùng “rất” quá nhiều", "Bữa này rất là rất ngon, rất là vui.", "Bữa này ngon, cả nhà cười suốt.", "Chi tiết thay cho “rất”."],
+      ["Câu bị động dài", "Việc kiểm tra đã được thực hiện bởi bộ phận kỹ thuật.", "Bộ phận kỹ thuật đã kiểm tra.", "Người làm đứng đầu câu, câu ngắn hơn."],
+      ["Giải thích quá dài", "Lý do là vì do bởi vì xe bị hỏng nên vì thế em đến muộn.", "Xe em hỏng nên em đến muộn.", "Một từ nối là đủ."],
+      ["Mở đầu bằng lời xin lỗi thừa", "Xin lỗi đã làm phiền, xin lỗi vì câu hỏi có thể hơi ngớ ngẩn...", "Em hỏi nhanh một câu: file này gửi cho khách hay nội bộ ạ?", "Lịch sự nằm ở câu hỏi rõ, không ở nhiều lời xin lỗi."],
+      ["Liệt kê dài trong một câu", "Mình cần mua rau, thịt, cá, trứng, sữa, giấy, nước rửa bát và cả pin nữa.", "Mình cần mua hai nhóm: đồ ăn (rau, thịt, cá, trứng, sữa) và đồ dùng (giấy, nước rửa bát, pin).", "Chia nhóm giúp người nghe nhớ."],
+      ["Nói vòng vo trước khi vào chuyện", "Dạo này anh khỏe không, công việc ổn không, à mà em định nói là...", "Anh ơi, em muốn bàn chuyện tăng ca tuần sau.", "Hỏi thăm ngắn rồi vào chuyện, không dùng hỏi thăm làm vỏ bọc."],
+      ["Câu quá dài", "Em đã gọi cho khách nhưng khách không nghe máy nên em nhắn tin và khách trả lời là chiều mới xem được nên em định chờ đến chiều.", "Khách chưa nghe máy. Khách nhắn sẽ xem lúc chiều. Em chờ đến 4 giờ rồi báo anh.", "Tách thành ba câu, mỗi câu một ý."],
+      ["Kết thúc lời nói", "Đó, đại khái là như vậy, không biết mọi người hiểu không.", "Tóm lại: mình giữ giá, đổi cách giao hàng. Mọi người có câu hỏi gì không?", "Kết thúc bằng câu tóm tắt, không bằng lời lo lắng."]
+    ]),
+    G("Chọn từ chính xác", [
+      ["Tả cảm xúc", "Tôi thấy không ổn.", "Tôi thấy hụt hẫng vì cả tháng chuẩn bị mà buổi gặp bị hủy.", "Gọi đúng tên cảm xúc và nguyên nhân."],
+      ["Tả mức độ", "Doanh thu tăng nhiều lắm.", "Doanh thu tăng 18% so với tháng trước.", "Con số thay cho “nhiều lắm”."],
+      ["Tả thời gian", "Em sẽ gửi sớm.", "Em gửi trước 11 giờ sáng mai.", "Mốc cụ thể không gây hiểu lầm."],
+      ["Nhận xét người khác", "Bạn ấy làm việc ổn.", "Bạn ấy làm đúng hạn và hay chủ động hỏi khi chưa rõ.", "Chỉ rõ “ổn” ở đâu."],
+      ["Mô tả vấn đề", "Máy bị gì đó rồi.", "Máy in báo lỗi kẹt giấy dù khay trống.", "Mô tả hiện tượng để người sửa hiểu ngay."],
+      ["Khen", "Hay quá!", "Đoạn mở đầu kể chuyện bà ngoại làm mình nhớ cả bài.", "Khen chi tiết cho người kia biết điều gì hiệu quả."],
+      ["Phân biệt “nên” và “phải”", "Em phải nghỉ ngơi đi.", "Em nên nghỉ một hôm cho lại sức.", "“Nên” là lời khuyên, “phải” là mệnh lệnh."],
+      ["Phân biệt “chắc chắn” và “có thể”", "Chắc chắn tuần sau xong.", "Nhiều khả năng tuần sau xong, nếu khách duyệt trước thứ Ba.", "Đúng mức chắc chắn giữ được uy tín."],
+      ["Tránh từ chung chung", "Cái vấn đề này khá là phức tạp.", "Vấn đề này có ba bên liên quan và hai quy định mâu thuẫn nhau.", "Nói vì sao phức tạp."],
+      ["Dùng từ Hán Việt đúng chỗ", "Em xin được phép trình bày quan điểm cá nhân của bản thân em.", "Em xin nói ý kiến của em.", "Câu giản dị thường tự nhiên hơn."]
+    ]),
+    G("Nói giảm, nói tránh, nói tế nhị", [
+      ["Chê sản phẩm của người khác", "Thiết kế này xấu.", "Thiết kế này chưa làm nổi phần giá, mình thử đổi màu nút nhé.", "Nói điều chưa đạt và hướng sửa, không phán xét."],
+      ["Báo tin không vui", "Anh bị loại rồi.", "Lần này công ty chọn một ứng viên khác, nhưng bên em muốn giữ hồ sơ của anh cho đợt sau.", "Tin xấu vẫn nói rõ, kèm điều tích cực có thật."],
+      ["Nhắc người đến muộn", "Lần nào anh cũng muộn.", "Ba buổi gần đây mình đều bắt đầu muộn, tuần sau mình cố đúng 9 giờ nhé.", "Nói sự việc, tránh “lần nào cũng”."],
+      ["Nói về cân nặng, ngoại hình", "Dạo này béo lên à?", "Dạo này trông cậu có vẻ khỏe ra đấy. (hoặc không nhắc đến)", "Ngoại hình là chuyện riêng, tốt nhất không bình phẩm."],
+      ["Nói về tuổi tác", "Già rồi còn học làm gì.", "Học lúc nào cũng có cái hay của lúc ấy.", "Bỏ định kiến tuổi tác."],
+      ["Từ chối món ăn", "Món này em không ăn được, dở lắm.", "Em không quen ăn cay lắm, em xin món khác nhé.", "Nói về mình, không chê món."],
+      ["Góp ý giọng nói, cách nói", "Anh nói to quá, khó chịu.", "Phòng nhỏ nên tiếng hơi vang, anh nói nhỏ một chút giúp em nhé.", "Đưa lý do khách quan."],
+      ["Nói về người đã mất", "Ông chết năm ngoái.", "Ông mất năm ngoái.", "Từ nhẹ hơn thể hiện sự kính trọng."],
+      ["Nói về khó khăn tài chính của người khác", "Nhà nó nghèo lắm.", "Nhà bạn ấy đang có giai đoạn khó khăn.", "Không gắn nhãn, nói về hoàn cảnh tạm thời."],
+      ["Từ chối ý tưởng trong họp", "Ý này không được đâu.", "Ý này hay, nhưng ngân sách quý này chưa đủ. Mình để dành cho quý sau nhé.", "Ghi nhận ý tưởng, nói rõ lý do chưa làm."]
+    ]),
+    G("Nhấn mạnh và tạo điểm nhớ", [
+      ["Nhấn mạnh điều quan trọng nhất", "Có nhiều điều cần lưu ý, ví dụ như là...", "Nếu chỉ nhớ một điều, hãy nhớ: kiểm tra số tài khoản trước khi chuyển tiền.", "Câu “nếu chỉ nhớ một điều” giúp người nghe chú ý."],
+      ["Dùng so sánh", "Dự án này rất lớn.", "Dự án này lớn bằng cả ba dự án năm ngoái cộng lại.", "So sánh làm con số có cảm giác."],
+      ["Dùng hình ảnh", "Thời gian trôi nhanh lắm.", "Mới đây còn dắt con đi mẫu giáo, giờ con đã đòi tự đi xe buýt.", "Hình ảnh đời thường đọng lại lâu hơn."],
+      ["Dùng quy tắc ba", "Sản phẩm này tốt về nhiều mặt.", "Sản phẩm này bền, rẻ và dễ sửa.", "Ba ý ngắn dễ nhớ nhất."],
+      ["Lặp lại có chủ ý", "Chúng ta cần cố gắng hơn.", "Cố thêm một tuần. Một tuần nữa thôi, rồi cả nhóm được nghỉ.", "Lặp một cụm từ để nhấn nhịp."],
+      ["Đặt câu hỏi gợi suy nghĩ", "Tiết kiệm rất quan trọng.", "Nếu mai mất việc, bạn sống được mấy tháng với số tiền đang có?", "Câu hỏi khiến người nghe tự liên hệ."],
+      ["Dùng con số đúng lúc", "Nhiều khách phàn nàn.", "Cứ mười khách thì ba người phàn nàn về thời gian chờ.", "Con số dễ hình dung hơn tỉ lệ phần trăm khô."],
+      ["Đối lập để làm rõ", "Mình nên tập trung vào khách cũ.", "Tìm khách mới tốn gấp năm lần giữ khách cũ.", "Đặt hai thứ cạnh nhau để thấy khác biệt."],
+      ["Kết thúc bằng câu đọng lại", "Vậy thôi, cảm ơn mọi người.", "Khách không nhớ mình nói gì, họ nhớ mình làm họ thấy thế nào.", "Câu cuối là câu người ta mang về."],
+      ["Ngừng đúng lúc", "Và kết quả là, ừm, thì doanh số tăng gấp đôi.", "Và kết quả là... doanh số tăng gấp đôi.", "Một nhịp ngừng trước điều quan trọng thay cho từ đệm."]
+    ]),
+    G("Nối ý và chuyển ý mượt", [
+      ["Chuyển sang ý mới", "Rồi, giờ nói cái khác.", "Xong phần chi phí, giờ mình sang phần nhân sự.", "Báo hiệu đã xong ý cũ và sang ý mới."],
+      ["Thêm ý", "Với lại còn nữa là...", "Ngoài ra, còn một điểm nữa về bảo hành.", "Từ nối gọn, rõ."],
+      ["Nêu ý trái lại", "Nhưng mà nhưng mà...", "Tuy vậy, chi phí lại cao hơn 20%.", "“Tuy vậy” chuyển ý trái mà không đột ngột."],
+      ["Nêu nguyên nhân", "Thì là tại vì...", "Lý do chính là đơn hàng về muộn hai ngày.", "Gọi thẳng “lý do chính”."],
+      ["Nêu hệ quả", "Rồi thì nó thành ra như vậy.", "Vì thế, cả lịch giao hàng phải dời một tuần.", "Từ nối chỉ quan hệ nhân quả."],
+      ["Đưa ví dụ", "Kiểu như là...", "Ví dụ, tuần trước khách ở Đà Nẵng đã hủy đơn vì chờ lâu.", "Ví dụ cụ thể có địa điểm, thời gian."],
+      ["Quay lại ý chính sau khi lạc đề", "À mà nãy đang nói gì nhỉ?", "Quay lại câu hỏi ban đầu: mình có tăng giá không?", "Chủ động kéo câu chuyện về đúng hướng."],
+      ["Tóm ý giữa chừng", "...", "Tóm lại đến đây: mình đồng ý về giá, còn thời gian giao thì chưa.", "Tóm giữa chừng giúp mọi người cùng nhịp."],
+      ["Chuyển từ chuyện vui sang chuyện nghiêm túc", "Thôi giờ vào việc.", "Vui vậy đủ rồi, giờ có một chuyện em cần mọi người giúp.", "Chuyển nhẹ nhàng, có báo trước."],
+      ["Kết nối với ý người khác", "Ừ, còn tôi thì...", "Tiếp ý của chị Lan về chi phí, em muốn bổ sung phần thời gian.", "Ghi nhận người nói trước, nối ý mạch lạc."]
+    ]),
+    G("Hỏi lại và xác nhận", [
+      ["Chưa hiểu ý người khác", "Hả? Gì cơ?", "Anh nói lại giúp em phần hạn chót được không ạ?", "Hỏi lại đúng phần chưa rõ."],
+      ["Xác nhận đã hiểu đúng", "Ok em hiểu rồi.", "Em nhắc lại cho chắc: anh cần bản tiếng Anh, 5 trang, trước thứ Sáu, đúng không ạ?", "Nhắc lại giúp phát hiện hiểu nhầm sớm."],
+      ["Hỏi để làm rõ yêu cầu mơ hồ", "Làm cho đẹp là sao anh?", "Anh muốn đẹp theo hướng gọn, ít chữ, hay theo hướng nhiều hình ạ?", "Đưa lựa chọn cho người kia dễ trả lời."],
+      ["Hỏi lại khi nghe tin đồn", "Thật hả, ai nói thế?", "Tin này mình nghe ở đâu nhỉ, có văn bản chính thức chưa?", "Hỏi nguồn thay vì lan truyền tiếp."],
+      ["Hỏi ý kiến người im lặng trong họp", "Còn ai ý kiến gì không?", "Chị Hà theo dõi khách này lâu nhất, chị thấy phương án nào hợp hơn?", "Gọi tên và nói lý do hỏi khiến người kia dễ lên tiếng."],
+      ["Xác nhận lịch hẹn", "Mai gặp nhé.", "Mai 9 giờ sáng, quán cà phê đầu ngõ, cậu nhé.", "Đủ giờ, đủ địa điểm, khỏi nhắn qua lại."],
+      ["Hỏi lại khi bị trách", "Em làm gì sai đâu?", "Anh chỉ giúp em chỗ nào chưa đúng để em sửa ngay ạ.", "Hỏi để sửa, không hỏi để cãi."],
+      ["Hỏi về cảm xúc người khác", "Sao mặt cậu khó đăm đăm thế?", "Hôm nay trông cậu hơi mệt, có chuyện gì không?", "Nói điều mình thấy, mở lời nhẹ."],
+      ["Hỏi lại số liệu", "Số này sai rồi.", "Số 1,2 tỷ ở dòng 5 lấy từ báo cáo nào vậy anh? Em thấy khác bảng tổng.", "Hỏi nguồn trước khi kết luận sai."],
+      ["Kết thúc bằng câu hỏi kiểm tra", "Hiểu chưa?", "Có phần nào mình nói chưa rõ không?", "Nhận trách nhiệm về cách nói, không đổ cho người nghe."]
+    ]),
+    G("Diễn tả cảm xúc tinh tế", [
+      ["Nói mình đang bực", "Tôi phát điên lên được!", "Mình đang bực, cho mình mười phút rồi nói tiếp nhé.", "Gọi tên cảm xúc và xin thời gian."],
+      ["Nói mình buồn mà không trách", "Anh chẳng bao giờ quan tâm em.", "Tối qua anh không nhắn gì, em thấy hơi buồn.", "Nói về một việc cụ thể và cảm xúc của mình."],
+      ["Nói nhớ ai đó", "Nhớ quá trời quá đất.", "Đi qua quán phở mình hay ăn, tự nhiên nhớ cậu.", "Một chi tiết nhỏ nói nỗi nhớ rõ hơn."],
+      ["Nói mình vui", "Vui quá trời luôn.", "Nhận tin đỗ, mình đứng giữa đường cười một mình.", "Hình ảnh cho thấy niềm vui."],
+      ["Nói mình lo", "Tôi lo quá, không biết sao.", "Mình lo vì mai đã họp mà số liệu còn chưa về.", "Lo về điều cụ thể thì dễ tìm cách giải quyết."],
+      ["Nói mình thất vọng", "Em thất vọng về anh quá.", "Em đã mong anh đến buổi biểu diễn của con, nên em thấy hụt hẫng.", "Nói mong đợi của mình thay vì phán xét người kia."],
+      ["Nói lời cảm ơn có cảm xúc", "Cảm ơn nhiều nha.", "Câu động viên của chị hôm đó em nhớ mãi, nhờ nó mà em không bỏ dở.", "Cảm ơn kèm tác động thật."],
+      ["Nói mình xấu hổ", "Thôi chuyện đó quên đi.", "Nghĩ lại chuyện hôm đó em vẫn còn ngượng.", "Thừa nhận cảm xúc làm người kia thấy mình chân thành."],
+      ["Nói mình đang quá tải", "Em chịu hết nổi rồi.", "Em đang ôm năm việc cùng lúc, em cần anh giúp xếp thứ tự ưu tiên.", "Nói tình trạng và điều cần."],
+      ["Nói tự hào về người khác", "Con giỏi lắm.", "Mẹ tự hào vì con dám đứng lên nói dù con run.", "Tự hào về nỗ lực, không chỉ kết quả."]
+    ]),
+    G("Kể và mô tả sinh động", [
+      ["Tả một nơi chốn", "Quán đó đẹp lắm.", "Quán nhỏ có cái cửa sổ nhìn ra hồ, chiều nắng chiếu vào bàn gỗ.", "Chi tiết nhìn thấy được."],
+      ["Tả một người", "Ông ấy hiền lắm.", "Ông nói chậm, cười trước khi nói, và luôn rót trà cho khách trước.", "Hành động cho thấy tính cách."],
+      ["Tả một món ăn", "Ngon xuất sắc.", "Nước dùng trong, ngọt xương, thơm mùi quế nhẹ.", "Mô tả mùi vị cụ thể."],
+      ["Kể một chuyến đi", "Đi chơi vui lắm.", "Chuyện nhớ nhất là lạc đường, rồi được một bà cụ dẫn đi bộ hai cây số.", "Kể một khoảnh khắc thay vì liệt kê."],
+      ["Tả thời tiết", "Trời lạnh kinh khủng.", "Lạnh đến mức nói chuyện thấy cả hơi thở.", "Hình ảnh thay cho tính từ."],
+      ["Kể chuyện có mở đầu hấp dẫn", "Để em kể chuyện này từ đầu nhé.", "Lần đó tôi suýt mất việc chỉ vì một cái email.", "Câu mở đầu gây tò mò."],
+      ["Tả âm thanh", "Ồn quá.", "Tiếng khoan tường bên cạnh át cả tiếng nói trong cuộc gọi.", "Âm thanh cụ thể giúp người nghe hình dung."],
+      ["Tả sự thay đổi", "Khu này khác lắm rồi.", "Chỗ ruộng ngày xưa giờ là ba tòa chung cư, chỉ còn cây đa đầu làng.", "Đặt trước và sau cạnh nhau."],
+      ["Kể lại cuộc hội thoại", "Rồi nó nói kiểu là, rồi tôi nói kiểu là...", "Anh ấy hỏi: “Em chắc chưa?”. Tôi im một lúc rồi gật đầu.", "Dẫn lời trực tiếp ngắn gọn, có nhịp."],
+      ["Kết câu chuyện", "Đó, chuyện chỉ có vậy.", "Từ hôm đó, tôi đọc lại email hai lần trước khi gửi.", "Kết bằng bài học hoặc thay đổi."]
+    ]),
+    G("Lời nói hợp người nghe", [
+      ["Giải thích cho trẻ nhỏ", "Do thiếu ngủ nên cơ thể suy giảm miễn dịch.", "Ngủ ít thì người mệt, dễ bị ốm, nên mình đi ngủ sớm con nhé.", "Từ đơn giản, câu ngắn."],
+      ["Giải thích cho người lớn tuổi", "Bác cài app rồi đăng nhập OTP.", "Bác bấm vào hình chiếc lá màu xanh, rồi nhập sáu số tin nhắn vừa gửi về máy bác.", "Thay thuật ngữ bằng điều bác nhìn thấy."],
+      ["Nói với sếp lớn", "Em xin báo cáo chi tiết từng hạng mục.", "Tóm lại: kịp hạn, vượt chi 5%, cần anh duyệt thêm 30 triệu.", "Sếp lớn cần kết luận và việc cần quyết."],
+      ["Nói với khách hàng", "Do lỗi hệ thống bên em nên đơn bị treo.", "Đơn của anh bị chậm do lỗi bên em. Em đã xử lý, hàng giao trong chiều nay.", "Nhận lỗi, nói kết quả, bỏ thuật ngữ nội bộ."],
+      ["Nói với đồng nghiệp mới", "Cứ làm theo quy trình cũ là được.", "Quy trình có bốn bước, em gửi bản hướng dẫn; bước 3 hay sai nhất, em để ý nhé.", "Người mới cần hướng dẫn cụ thể."],
+      ["Nói với người đang buồn", "Bình tĩnh lại đi.", "Chị ở đây, em cứ từ từ kể.", "Người buồn cần được nghe trước."],
+      ["Nói với người đang vội", "Để em giải thích kỹ cho anh hiểu nhé.", "Anh cần ký trang 3 thôi, phần còn lại em gửi email sau.", "Chỉ nói đúng điều cần ngay lúc đó."],
+      ["Nói với người không cùng chuyên môn", "ROE quý này giảm do đòn bẩy giảm.", "Lợi nhuận trên mỗi đồng vốn giảm, vì công ty vay ít đi.", "Dịch thuật ngữ sang lời thường."],
+      ["Nói trước đám đông", "Hôm nay tôi sẽ trình bày về các vấn đề liên quan.", "Hôm nay tôi chia sẻ một câu chuyện và ba bài học từ nó.", "Cho khán giả biết họ sắp nghe gì."],
+      ["Nói qua tin nhắn với người ít thân", "ok", "Dạ vâng, em nhận được rồi ạ, em cảm ơn anh.", "Tin nhắn cộc lốc dễ bị hiểu là khó chịu."]
+    ])
+  );
+})();
+
+/* NGÔN TỪ – 100 mẫu câu tư duy và lập luận
+   10 nhóm × 10 câu. Mỗi mẫu: g (nhóm) · when (dùng khi nào) · say (câu nói) · why (vì sao). */
+window.NT = window.NT || {};
+NT.modPhrases = NT.modPhrases || {};
+(function () {
+  const G = (g, items) => items.map(([when, say, why]) => ({ g, when, say, why }));
+  NT.modPhrases["tu-duy"] = [].concat(
+    G("Nêu quan điểm rõ ràng", [
+      ["Mở đầu khi được hỏi ý kiến", "Quan điểm của em là nên giữ giá, vì hai lý do.", "Nói lập trường trước, báo trước số lý do để người nghe theo dõi."],
+      ["Nêu ý kiến cá nhân một cách khiêm tốn mà rõ", "Theo em thấy, phương án B hợp hơn trong ba tháng tới.", "“Theo em thấy” nhận đây là ý kiến, nhưng vẫn có câu trả lời."],
+      ["Chọn một phía khi bị hỏi dồn", "Nếu phải chọn ngay, em chọn tuyển người có kinh nghiệm.", "Không né, chọn rõ khi hoàn cảnh cần."],
+      ["Nêu quan điểm có điều kiện", "Em ủng hộ làm việc từ xa, với điều kiện có hai buổi gặp nhau mỗi tuần.", "Điều kiện rõ giúp quan điểm thực tế hơn."],
+      ["Nêu quan điểm về vấn đề gây tranh cãi", "Mình nghiêng về ý cho trẻ dùng điện thoại có giới hạn giờ, nhưng mình hiểu vì sao nhiều nhà cấm hẳn.", "Có lập trường và vẫn tôn trọng phía bên kia."],
+      ["Nói khi quan điểm đã thay đổi", "Trước đây mình nghĩ khác, nhưng sau khi đọc số liệu mới, mình đổi ý.", "Cho thấy quan điểm dựa trên căn cứ, không cố chấp."],
+      ["Tách vai trò và quan điểm", "Với vai trò kế toán, em phải nói khoản này rủi ro; còn quyết hay không là ở anh.", "Rõ phần trách nhiệm của mình."],
+      ["Nêu điều mình chưa chắc", "Phần này em chưa có quan điểm chắc chắn, em cần thêm thông tin về chi phí.", "Thành thật về giới hạn hiểu biết."],
+      ["Nói quan điểm trong một câu", "Một câu thôi: mình nên làm ít việc hơn nhưng làm cho tới.", "Ép ý vào một câu giúp chính mình nghĩ rõ hơn."],
+      ["Khép lại phần trình bày quan điểm", "Vì vậy, em vẫn đề xuất giữ giá và tăng bảo hành.", "Nhắc lại quan điểm ở cuối để người nghe nhớ."]
+    ]),
+    G("Đưa căn cứ và ví dụ", [
+      ["Đưa số liệu", "Căn cứ là báo cáo quý 3: 62% khách quay lại nhờ dịch vụ bảo hành.", "Nêu nguồn và con số cụ thể."],
+      ["Đưa ví dụ", "Ví dụ gần nhất là tháng 5, khi mình giảm giá thì doanh số chỉ tăng 3%.", "Ví dụ có thời gian, có kết quả."],
+      ["Dẫn kinh nghiệm bản thân", "Em từng thử cách này ở công ty cũ, kết quả là giảm được một nửa thời gian họp.", "Kinh nghiệm thật là căn cứ, nhưng cần nói rõ là của một trường hợp."],
+      ["Dẫn ý kiến chuyên gia", "Bác sĩ dinh dưỡng của bệnh viện tỉnh khuyên trẻ dưới 2 tuổi không ăn đồ ngọt; em gửi bài gốc đây.", "Nói ai nói, ở đâu, và đưa nguồn để kiểm tra."],
+      ["Khi căn cứ còn yếu", "Căn cứ của mình mới là khảo sát 20 người, nên chỉ coi là tín hiệu ban đầu.", "Nói rõ độ mạnh của căn cứ."],
+      ["Hỏi căn cứ của người khác", "Anh dựa vào đâu để thấy khách không thích mẫu mới?", "Hỏi căn cứ một cách tò mò, không bắt bẻ."],
+      ["Phân biệt căn cứ và cảm giác", "Em có cảm giác khách đang giảm, nhưng em chưa kiểm tra số liệu.", "Gọi đúng tên cảm giác để không bị hiểu là sự thật."],
+      ["Dùng phép so sánh", "So với cùng kỳ năm ngoái thì tăng 10%, nhưng so với kế hoạch thì vẫn thiếu 5%.", "So với mốc nào thì nói rõ mốc đó."],
+      ["Đưa phản ví dụ", "Nói người trẻ không trung thành thì chưa đúng: ba bạn giỏi nhất phòng mình đều làm trên năm năm.", "Một phản ví dụ cụ thể đủ để xem lại nhận định chung."],
+      ["Gom căn cứ lại", "Cả ba căn cứ, số liệu, phản hồi khách và chi phí, đều chỉ về một hướng.", "Tóm các căn cứ cho thấy lập luận chắc."]
+    ]),
+    G("Tách sự thật và ý kiến", [
+      ["Khi nghe một nhận xét", "Việc anh ấy đến muộn ba lần là sự thật; còn “anh ấy lười” là cách mình hiểu.", "Tách điều quan sát được và điều suy ra."],
+      ["Khi kể lại chuyện", "Sự việc là chị ấy không trả lời tin nhắn. Em chưa biết vì sao.", "Không thêm suy đoán vào câu chuyện."],
+      ["Khi góp ý", "Em thấy bản này có bốn lỗi chính tả, và theo em bố cục hơi dài.", "Tách lỗi khách quan với nhận xét chủ quan."],
+      ["Khi đọc tin tức", "Bài báo có số liệu, nhưng tiêu đề là ý kiến của người viết.", "Biết phần nào là thông tin, phần nào là quan điểm."],
+      ["Khi tranh cãi", "Mình thống nhất sự thật trước: đơn giao trễ 2 ngày. Còn lỗi của ai thì bàn sau.", "Đồng ý trên sự thật giúp tranh luận bớt căng."],
+      ["Khi tự đánh giá mình", "Sự thật là em chưa hoàn thành mục tiêu. Nhưng nói em kém cỏi thì chưa công bằng.", "Không để một sự việc thành nhãn dán cho cả con người."],
+      ["Khi nghe người khác nói về ai đó", "Bạn kể chuyện gì đã xảy ra được không, để mình hiểu trước khi nghĩ về bạn ấy?", "Hỏi sự việc trước khi nghe đánh giá."],
+      ["Khi viết báo cáo", "Số liệu: doanh thu giảm 8%. Nhận định của em: nguyên nhân có thể là đối thủ giảm giá.", "Đánh dấu rõ đâu là số liệu, đâu là nhận định."],
+      ["Khi thấy ai đó vội kết luận", "Mình mới biết là máy hỏng, chưa biết ai làm hỏng đâu.", "Kéo cuộc nói chuyện về điều đã biết."],
+      ["Khi muốn nói ý kiến mà không áp đặt", "Đây là cách em nhìn, có thể chưa đủ.", "Để ngỏ cho người khác bổ sung."]
+    ]),
+    G("Đặt câu hỏi làm rõ", [
+      ["Khi vấn đề còn mơ hồ", "Mình đang thật sự cần giải quyết điều gì nhất?", "Câu hỏi đúng giúp tránh giải sai bài toán."],
+      ["Hỏi mục tiêu", "Thành công của việc này trông như thế nào, đo bằng gì?", "Biết đích đến thì mới chọn được cách."],
+      ["Hỏi “vì sao” nhiều tầng", "Vì sao khách hủy đơn? Vì sao giao chậm? Vì sao kho nhận đơn muộn?", "Hỏi nhiều lần để tìm nguyên nhân gốc."],
+      ["Hỏi về giả định", "Mình đang ngầm giả định điều gì mà chưa kiểm tra?", "Lôi giả định ra để xem nó có đúng không."],
+      ["Hỏi về giới hạn", "Ngân sách tối đa là bao nhiêu, và hạn cuối thật sự là ngày nào?", "Biết giới hạn thì không mất công vẽ phương án không khả thi."],
+      ["Hỏi người trong cuộc", "Theo chị, khách bỏ đi vì điều gì? Chị gặp họ hằng ngày mà.", "Người làm trực tiếp thường biết điều số liệu không nói."],
+      ["Hỏi để hiểu người phản đối", "Điều gì khiến anh lo nhất ở phương án này?", "Hiểu nỗi lo thì mới thuyết phục được."],
+      ["Hỏi về trường hợp xấu nhất", "Nếu làm mà thất bại thì điều tệ nhất xảy ra là gì, mình chịu được không?", "Biết mức rủi ro giúp quyết định bình tĩnh hơn."],
+      ["Hỏi về điều mình đang bỏ qua", "Có ai bị ảnh hưởng bởi quyết định này mà mình chưa hỏi ý không?", "Mở rộng góc nhìn ra những người liên quan."],
+      ["Hỏi để kiểm tra hiểu biết của mình", "Nếu phải giải thích cho người ngoài ngành trong một phút, mình nói thế nào?", "Không giải thích đơn giản được thì có thể mình chưa hiểu kỹ."]
+    ]),
+    G("Phản biện nhẹ nhàng", [
+      ["Phản biện ý của đồng nghiệp", "Ý này có điểm hay là nhanh. Em chỉ băn khoăn chi phí tháng đầu, mình tính thử nhé.", "Ghi nhận trước, nêu băn khoăn cụ thể sau."],
+      ["Chỉ ra lỗ hổng lập luận", "Từ việc khách thích mẫu mới đến việc họ sẵn sàng trả thêm tiền vẫn còn một bước mình chưa chứng minh.", "Chỉ đúng chỗ đứt trong lập luận."],
+      ["Phản biện mà không công kích người", "Em không đồng ý với kết luận, chứ không phải với anh.", "Tách ý kiến khỏi con người."],
+      ["Hỏi thay vì bác bỏ", "Nếu khách giảm 20% thì phương án này còn đúng không ạ?", "Câu hỏi giả định giúp người kia tự kiểm tra."],
+      ["Phản biện số liệu", "Số này là trung bình, nhưng nếu tách theo vùng thì miền Trung lại đang giảm.", "Chỉ ra con số trung bình có thể che giấu khác biệt."],
+      ["Phản biện thành kiến", "Mình có đang đánh giá bạn ấy vì kết quả, hay vì cách bạn ấy ăn mặc?", "Nhắc nhẹ về tiêu chí công bằng."],
+      ["Đóng vai phản biện", "Để em thử làm người phản đối nhé, xem phương án này có trụ được không.", "Đóng vai giúp phản biện không thành cá nhân."],
+      ["Phản biện chính mình", "Lập luận của em có một điểm yếu: em mới chỉ thử ở một chi nhánh.", "Tự nêu điểm yếu tăng độ tin cậy."],
+      ["Khi người kia khái quát hóa", "Nói “ai cũng thế” thì hơi rộng, mình có bao nhiêu trường hợp rồi?", "Hỏi số lượng để kéo về thực tế."],
+      ["Kết thúc phản biện", "Em nêu băn khoăn để mình chắc hơn thôi, nếu đã tính đến rồi thì em ủng hộ.", "Cho thấy mục đích là làm tốt hơn, không phải để thắng."]
+    ]),
+    G("Nhìn từ nhiều phía", [
+      ["Xét lợi và hại", "Mặt lợi là nhanh, mặt hại là tốn kém. Mình cân xem cái nào nặng hơn.", "Đặt hai mặt lên bàn cân."],
+      ["Đặt mình vào vị trí người khác", "Nếu mình là khách, nhận email này mình sẽ thấy thế nào?", "Đổi góc nhìn sang người nhận."],
+      ["Xét ngắn hạn và dài hạn", "Ngắn hạn thì tiết kiệm được tiền, nhưng dài hạn có thể mất khách.", "Thời gian thay đổi câu trả lời."],
+      ["Nhìn từ người phản đối", "Người phản đối sẽ nói gì? Mình trả lời được không?", "Chuẩn bị trước cho phản biện."],
+      ["Xét các bên liên quan", "Quyết định này ảnh hưởng ba bên: khách, kho và kế toán. Mình hỏi từng bên chưa?", "Không bỏ sót người chịu tác động."],
+      ["Xét khi bối cảnh thay đổi", "Cách này đúng khi thị trường tốt; nếu thị trường xấu thì sao?", "Kiểm tra phương án trong hoàn cảnh khác."],
+      ["Thừa nhận ý hay của phía kia", "Bên kia có lý ở chỗ chi phí thấp hơn, cái đó mình phải công nhận.", "Công nhận điều đúng giúp cuộc bàn bạc công bằng."],
+      ["Xét cảm xúc lẫn lý trí", "Về số liệu thì nên đóng chi nhánh, nhưng mình cũng cần tính đến 15 nhân viên ở đó.", "Quyết định tốt nhìn cả con số và con người."],
+      ["Xét trường hợp ngoại lệ", "Quy định chung là vậy, nhưng trường hợp chị ấy có con nhỏ thì mình xem xét riêng.", "Biết khi nào cần linh hoạt."],
+      ["Tổng hợp nhiều góc nhìn", "Ghép ba góc nhìn lại, em thấy phương án giữa là hợp nhất.", "Từ nhiều phía đi đến một kết luận."]
+    ]),
+    G("Nhân quả và suy luận", [
+      ["Khi thấy hai thứ đi cùng nhau", "Doanh số tăng cùng lúc chạy quảng cáo, nhưng chưa chắc là nhờ quảng cáo.", "Đi cùng nhau chưa phải nhân quả."],
+      ["Tìm nguyên nhân khác", "Ngoài quảng cáo, tháng này còn có Tết, có thể đó mới là lý do chính.", "Nghĩ đến nguyên nhân thay thế."],
+      ["Suy luận từng bước", "Nếu giá tăng 10% mà khách giảm dưới 10%, thì doanh thu vẫn tăng.", "Nối các bước “nếu… thì…” rõ ràng."],
+      ["Dự đoán hệ quả", "Nếu bỏ ca đêm, đơn sau 10 giờ sẽ giao trễ một ngày, khách khó tính có thể hủy.", "Nghĩ xa thêm một bước."],
+      ["Kiểm tra lại suy luận", "Nếu kết luận này đúng thì mình phải thấy điều gì nữa? Mình có thấy không?", "Tìm bằng chứng mà kết luận đòi hỏi."],
+      ["Phân biệt nguyên nhân và điều kiện", "Mưa là điều kiện làm đường trơn, còn nguyên nhân tai nạn là đi quá nhanh.", "Không nhầm hoàn cảnh với nguyên nhân."],
+      ["Nhận ra suy diễn quá đà", "Từ một lần trễ hẹn mà kết luận là không tôn trọng mình thì hơi xa.", "Chặn chuỗi suy diễn tiêu cực."],
+      ["Suy luận từ mẫu nhỏ", "Mới năm người phản hồi, mình chưa nói được gì về toàn bộ khách hàng.", "Mẫu nhỏ thì kết luận phải nhỏ."],
+      ["Nghĩ ngược từ kết quả", "Muốn khách quay lại, mình cần điều gì trước đó? Cần họ hài lòng lần đầu.", "Đi ngược từ mục tiêu để tìm việc cần làm."],
+      ["Khi có nhiều nguyên nhân", "Giao trễ do cả ba thứ: đơn về muộn, thiếu xe và kẹt đường. Sửa cái đầu tiên được nhiều nhất.", "Xếp nguyên nhân theo mức ảnh hưởng."]
+    ]),
+    G("Cân nhắc và ra quyết định", [
+      ["Đưa tiêu chí trước khi chọn", "Mình chọn theo ba tiêu chí: giá, thời gian giao và bảo hành nhé.", "Thống nhất thước đo trước giúp chọn công bằng."],
+      ["So sánh phương án", "Phương án A rẻ hơn, phương án B nhanh hơn; mình cần cái nào hơn trong quý này?", "Đặt lựa chọn vào mục tiêu hiện tại."],
+      ["Khi không có phương án hoàn hảo", "Không có cách nào hoàn hảo, mình chọn cách ít rủi ro nhất mà vẫn kịp hạn.", "Chấp nhận đánh đổi."],
+      ["Tính chi phí của việc không làm gì", "Nếu mình chờ thêm một tháng, mình mất gì?", "Không quyết định cũng là một lựa chọn có giá."],
+      ["Quyết định có thể đổi lại", "Mình thử hai tuần, nếu không ổn thì quay lại cách cũ.", "Giảm áp lực khi quyết định có thể đảo ngược."],
+      ["Quyết định khó đổi lại", "Việc này ký rồi không rút được, nên mình đọc kỹ thêm một ngày.", "Việc không đảo ngược được cần thận trọng hơn."],
+      ["Tránh quyết định khi đang xúc động", "Giờ em đang bực, em để mai quyết.", "Biết lúc nào không nên quyết."],
+      ["Hỏi ý người có kinh nghiệm", "Trước khi chốt, em hỏi anh Tuấn, anh ấy đã làm hai dự án giống thế này.", "Mượn kinh nghiệm để bớt sai."],
+      ["Ghi lại lý do quyết định", "Em ghi lại vì sao mình chọn B, để sau này xem lại có đúng không.", "Học từ quyết định của chính mình."],
+      ["Chốt quyết định", "Vậy mình chọn B, bắt đầu thứ Hai, hai tuần sau đánh giá lại.", "Quyết định đi kèm thời điểm làm và thời điểm xem lại."]
+    ]),
+    G("Thừa nhận giới hạn và sửa sai", [
+      ["Khi không biết", "Câu này em chưa biết, em tìm hiểu rồi trả lời anh trước chiều mai.", "Nói không biết kèm hẹn trả lời."],
+      ["Khi phát hiện mình sai", "Em xem lại thì thấy mình tính nhầm. Số đúng là 1,2 tỷ, không phải 2,1 tỷ.", "Sửa nhanh, rõ, không biện minh."],
+      ["Khi được người khác chỉ ra lỗi", "Anh nói đúng, em bỏ sót chi phí vận chuyển. Em cập nhật lại bảng.", "Nhận lỗi gọn và hành động."],
+      ["Khi chưa chắc", "Em khá tin nhưng chưa chắc chắn, khoảng 70% thôi.", "Nói mức độ tin để người nghe cân nhắc."],
+      ["Khi nằm ngoài chuyên môn", "Phần pháp lý em không rành, mình nên hỏi luật sư.", "Biết giới hạn của mình là một dạng thông minh."],
+      ["Khi đổi ý trước mọi người", "Hôm qua em phản đối, nhưng nghe thêm số liệu thì em thấy mình sai.", "Dám đổi ý công khai tạo lòng tin."],
+      ["Khi kết quả không như dự đoán", "Em dự đoán tăng 10% mà chỉ tăng 2%. Em đang tìm xem mình đã giả định sai ở đâu.", "Nhìn lại giả định thay vì đổ cho may rủi."],
+      ["Khi bị hỏi điều mình không nhớ", "Em không nhớ chính xác, em kiểm tra lại cho chắc rồi báo anh.", "Không bịa số liệu."],
+      ["Khi thông tin còn thiếu", "Với thông tin hiện có thì em nghiêng về A, nhưng nếu có số liệu tháng 12 thì có thể khác.", "Kết luận tạm thời, nói rõ điều có thể thay đổi nó."],
+      ["Rút kinh nghiệm", "Lần này em học được là phải hỏi khách về ngân sách ngay từ đầu.", "Biến sai lầm thành bài học cụ thể."]
+    ]),
+    G("Kết luận vừa tầm", [
+      ["Kết luận từ ít dữ liệu", "Từ ba tuần thử nghiệm, mình mới nói được là cách này có vẻ hiệu quả.", "Kết luận không vượt quá dữ liệu."],
+      ["Kết luận có điều kiện", "Mình nên mở thêm chi nhánh, nếu doanh thu quý 1 giữ được như quý 4.", "Điều kiện cho thấy suy nghĩ cẩn trọng."],
+      ["Tránh từ tuyệt đối", "Cách này thường hiệu quả với khách mới, không phải luôn luôn.", "“Thường” chính xác hơn “luôn luôn”."],
+      ["Tóm tắt lập luận", "Tóm lại: chi phí giảm, khách không giảm, nên lợi nhuận tăng.", "Ba ý nối nhau thành kết luận."],
+      ["Kết luận khi còn tranh cãi", "Mình chưa thống nhất được, nhưng ít nhất mình đồng ý là cần thêm số liệu tháng sau.", "Ghi nhận điểm chung dù chưa có kết luận cuối."],
+      ["Kết luận kèm hành động", "Vì vậy, tuần sau em sẽ thử ở hai cửa hàng và báo lại số liệu.", "Kết luận có bước tiếp theo."],
+      ["Kết luận kèm mức độ chắc chắn", "Em khá chắc về hướng đi, còn con số cụ thể thì cần kiểm tra lại.", "Phân biệt phần chắc và phần chưa chắc."],
+      ["Kết luận không đổ lỗi", "Kết luận là quy trình có lỗ hổng ở bước bàn giao, không phải lỗi riêng của ai.", "Hướng vào hệ thống để sửa được."],
+      ["Kết luận cho người không có thời gian", "Một câu: nên làm, nhưng làm nhỏ trước.", "Kết luận ngắn nhất có thể."],
+      ["Mở ra câu hỏi tiếp theo", "Vậy câu hỏi tiếp theo là: làm sao giữ được khách sau lần mua đầu?", "Kết luận tốt dẫn đến câu hỏi tốt."]
+    ])
+  );
+})();
+
 </script>
 <script>
 /* NGÔN TỪ – lõi: tiện ích, lưu trữ (LocalStorage), chỉ mục dữ liệu, lộ trình 30 ngày */
@@ -1554,12 +2390,12 @@ NT.speaking = {
   NT.groupName = id => (NT.vocabGroups.find(g => g.id === id) || {}).name || "";
 
   NT.modules = [
-    { n: "01", id: "tu-vung", en: "Vocabulary", name: "Kho từ vựng", desc: "150 từ và cụm từ theo 7 nhóm, có sắc thái, ví dụ và cách nói thay thế." },
+    { n: "01", id: "tu-vung", en: "Vocabulary", name: "Kho từ vựng", desc: words.length + " từ và cụm từ theo " + NT.vocabGroups.length + " nhóm, có sắc thái, ví dụ và cách nói thay thế." },
     { n: "02", id: "dien-dat", en: "Expression", name: "Nghệ thuật diễn đạt", desc: "16 bài sửa câu: ngắn gọn, bớt lặp, tinh tế, có chính kiến." },
-    { n: "03", id: "ung-xu", en: "Communication", name: "Giao tiếp ứng xử", desc: "30 tình huống thật, mỗi tình huống ba cách phản hồi có phân tích." },
+    { n: "03", id: "ung-xu", en: "Communication", name: "Giao tiếp ứng xử", desc: NT.situations.length + " tình huống thật, mỗi tình huống ba cách phản hồi có phân tích." },
     { n: "04", id: "tu-duy", en: "Critical thinking", name: "Tư duy và lập luận", desc: "15 bài về quan điểm, căn cứ, phản biện, với 30 câu hỏi mở." },
-    { n: "05", id: "ke-chuyen", en: "Storytelling", name: "Nghệ thuật kể chuyện", desc: "12 bài kỹ thuật và chủ đề, truyện mẫu, luyện kể 1–3 phút." },
-    { n: "06", id: "luyen-noi", en: "Speaking practice", name: "Luyện nói", desc: "6 chế độ: câu hỏi mỗi ngày, phản xạ, mô phỏng hội thoại, quan điểm 60 giây." }
+    { n: "05", id: "ke-chuyen", en: "Storytelling", name: "Nghệ thuật kể chuyện", desc: NT.stories.length + " bài kỹ thuật và chủ đề, truyện mẫu, luyện kể 1–3 phút." },
+    { n: "06", id: "luyen-noi", en: "Speaking practice", name: "Luyện nói", desc: "7 chế độ: câu hỏi mỗi ngày, phản xạ, câu hỏi phỏng vấn, mô phỏng hội thoại, quan điểm 60 giây." }
   ];
 
   /* ---------- Lưu trữ ---------- */
@@ -1619,10 +2455,12 @@ NT.speaking = {
 
   /* ---------- Lộ trình 30 ngày ---------- */
   /* Từ vựng: xen kẽ các nhóm để mỗi ngày có 5 từ khác chủ đề nhau */
-  const queues = NT.vocabGroups.map(g => g.items.slice());
+  /* Chỉ dùng 150 từ gốc (không tính nhóm và từ bổ sung) để lộ trình và tiến độ đã lưu không bị xáo trộn */
+  const queues = NT.vocabGroups.filter(g => !g.extra).map(g => g.items.filter(w => !w.more));
   const order = [];
-  while (order.length < words.length) queues.forEach(q => { if (q.length) order.push(q.shift()); });
-  const sitTopicOrder = NT.situations.slice();
+  const baseN = queues.reduce((a, q) => a + q.length, 0);
+  while (order.length < baseN) queues.forEach(q => { if (q.length) order.push(q.shift()); });
+  const sitTopicOrder = NT.situations.slice(0, 30);
   NT.program = Array.from({ length: 30 }, (_, i) => {
     const d = i + 1;
     const ex = NT.expression[i % NT.expression.length];
@@ -1668,6 +2506,12 @@ NT.speaking = {
       vocab: ["tu-duy"], expr: ["dd13", "dd14", "dd15"], sit: ["gop-y", "bat-dong"], think: NT.thinking.map(t => t.id), story: [], sims: ["mp03", "mp09"] },
     { id: "ke-chuyen-hap-dan", name: "Kể chuyện cuốn hút", desc: "Mở đầu, chi tiết, điểm nhấn, thành ngữ đúng chỗ.",
       vocab: ["thanh-ngu", "tinh-cach"], expr: ["dd04", "dd05"], sit: [], think: ["td07"], story: NT.stories.map(s => s.id), sims: [] },
+    { id: "phong-van", name: "Phỏng vấn xin việc", desc: "Giới thiệu bản thân, điểm mạnh yếu, kể chuyện công việc, hỏi lương, đặt câu hỏi cho nhà tuyển dụng.",
+      vocab: ["cong-viec", "tinh-cach"], expr: ["dd02", "dd13", "dd14", "dd15"], sit: ["phong-van"], think: ["td04", "td07", "td08"], story: ["ks06", "ks11", "ks12"], sims: ["mp01", "mp03"], speak: ["phong-van"] },
+    { id: "tinh-yeu", name: "Tình yêu và tỏ tình", desc: "Rủ đi chơi, tỏ tình, nói nhớ, dỗi, xin lỗi, từ chối và đón nhận lời từ chối. Kèm thơ tỏ tình để đọc và tự viết.",
+      vocab: ["tinh-yeu", "quan-he"], expr: ["dd10", "dd11", "dd12"], sit: ["tinh-yeu"], think: [], story: ["ks13", "ks05"], sims: ["mp11"], pieces: "poems" },
+    { id: "hai-huoc", name: "Chuyện cười và hài hước", desc: "Đùa có duyên, tự trào, giữ câu chốt, biết dừng khi câu đùa làm người khác buồn. Kèm chuyện cười để luyện kể.",
+      vocab: ["hai-huoc"], expr: ["dd05"], sit: ["hai-huoc"], think: [], story: ["ks09", "ks03"], sims: [], pieces: "jokes" },
     { id: "lan-dau-gap-go", name: "Lần đầu gặp gỡ", desc: "Làm quen, bắt chuyện, tạo thiện cảm tự nhiên.",
       vocab: ["sac-thai"], expr: ["dd03"], sit: ["lam-quen", "tu-choi"], think: [], story: ["ks02"], sims: ["mp08", "mp10"] }
   ];
@@ -1685,6 +2529,11 @@ NT.speaking = {
     NT.speaking.sims.forEach(x => { if (hit(x.title, x.role)) res.push({ mod: "Luyện nói", title: "Mô phỏng: " + x.title, sub: x.role, href: "#luyen-noi-" + x.id }); });
     NT.speaking.daily.forEach((x, i) => { if (hit(x.q)) res.push({ mod: "Luyện nói", title: x.q, sub: "Câu hỏi mỗi ngày", href: "#luyen-noi-hang-ngay", idx: i }); });
     NT.speaking.opinion.forEach(x => { if (hit(x.s)) res.push({ mod: "Luyện nói", title: x.s, sub: "Trình bày quan điểm 60 giây", href: "#luyen-noi-quan-diem-60" }); });
+    (NT.speaking.interview || []).forEach(x => { if (hit(x.q, x.sample)) res.push({ mod: "Luyện nói", title: x.q, sub: "Câu hỏi phỏng vấn", href: "#luyen-noi-phong-van" }); });
+    (NT.poems || []).forEach(x => { if (hit(x.title, x.text)) res.push({ mod: "Thơ tỏ tình", title: x.title, sub: x.text.replace(/\n/g, " / "), href: "#chu-de-tinh-yeu" }); });
+    (NT.jokes || []).forEach(x => { if (hit(x.title, x.text)) res.push({ mod: "Chuyện cười", title: x.title, sub: x.text, href: "#chu-de-hai-huoc" }); });
+    Object.keys(NT.modPhrases || {}).forEach(k => NT.modPhrases[k].forEach(x => { if (hit(x.when, x.say, x.x)) res.push({ mod: "Mẫu câu", title: x.say, sub: x.g + " · " + x.when, href: "#" + k + "-mau-cau" }); }));
+    Object.keys(NT.phrases || {}).forEach(k => NT.phrases[k].forEach(x => { if (hit(x.when, x.say)) res.push({ mod: "Mẫu câu", title: x.say, sub: x.when, href: "#chu-de-" + k }); }));
     NT.speaking.topics.forEach(x => { if (hit(x.t, x.hint)) res.push({ mod: "Luyện nói", title: "Chủ đề: " + x.t, sub: x.hint, href: "#luyen-noi-chu-de" }); });
     return res;
   };
@@ -1988,7 +2837,7 @@ NT.speaking = {
   NT.ui = { vocab: { g: "all", s: "all", q: "", open: null }, sp: {}, sim: {}, rv: null, q5: null, search: "" };
   NT.drafts = {};
 
-  const modName = { "tu-vung": "Từ vựng", "dien-dat": "Diễn đạt", "ung-xu": "Ứng xử", "tu-duy": "Tư duy", "ke-chuyen": "Kể chuyện", "luyen-noi": "Luyện nói", "lo-trinh": "Lộ trình" };
+  const modName = { "chu-de": "Theo chủ đề", "tu-vung": "Từ vựng", "dien-dat": "Diễn đạt", "ung-xu": "Ứng xử", "tu-duy": "Tư duy", "ke-chuyen": "Kể chuyện", "luyen-noi": "Luyện nói", "lo-trinh": "Lộ trình" };
   const heart = on => on ? "♥ Đã lưu" : "♡ Lưu";
   const favBtn = k => `<button class="btn small ${st.isFav(k) ? "on" : "quiet"}" data-act="fav" data-k="${esc(k)}" aria-pressed="${st.isFav(k)}">${heart(st.isFav(k))}</button>`;
   const crumb = (...parts) => `<div class="crumb">${parts.map(p => Array.isArray(p) ? `<a href="${p[1]}">${esc(p[0])}</a>` : esc(p)).join(" / ")}</div>`;
@@ -2249,9 +3098,28 @@ NT.speaking = {
   }
 
   /* ================= MODULE 02: DIỄN ĐẠT ================= */
+  /* ================= 100 MẪU CÂU THEO MODULE ================= */
+  const phInfo = { "ung-xu": { crumb: "Module 03", name: "Giao tiếp ứng xử", h: "100 câu giao tiếp ứng xử" }, "dien-dat": { crumb: "Module 02", name: "Nghệ thuật diễn đạt", h: "100 mẫu câu diễn đạt" }, "tu-duy": { crumb: "Module 04", name: "Tư duy và lập luận", h: "100 mẫu câu tư duy" } };
+  const phF = {};
+  function phLink(mod) {
+    const L = (NT.modPhrases || {})[mod] || []; if (!L.length) return "";
+    const gs = [...new Set(L.map(x => x.g))];
+    return `<a class="card" href="#${mod}-mau-cau" style="display:block;text-decoration:none;color:inherit;margin:14px 0 4px"><h3 style="margin:0 0 4px">${esc(phInfo[mod].h)} →</h3><p class="small muted" style="margin:0">${gs.length} nhóm: ${esc(gs.join(", "))}.</p></a>`;
+  }
+  function phraseView(mod) {
+    const L = (NT.modPhrases || {})[mod] || []; const I = phInfo[mod];
+    const gs = [...new Set(L.map(x => x.g))]; const f = phF[mod] || "all";
+    const shown = gs.filter(g => f === "all" || f === g);
+    let n = 0; const num = {}; L.forEach(x => { num[L.indexOf(x)] = ++n; });
+    return `${crumb(["Trang chủ", "#"], [I.crumb, "#" + mod], I.h)}<h1>${esc(I.h)}</h1>
+      <p class="muted">Khung để tham khảo và tự biến tấu cho hợp người nghe, không phải câu để học thuộc. Chọn một nhóm để xem nhanh.</p>
+      <div class="chips" style="flex-wrap:wrap">${[["all", "Tất cả"]].concat(gs.map(g => [g, g])).map(([id, nm]) => `<button class="chip ${f === id ? "on" : ""}" data-act="ph-g" data-id="${esc(id)}" data-mod="${mod}">${esc(nm)}</button>`).join("")}</div>
+      ${shown.map(g => `<div class="sec"><h2>${esc(g)}</h2></div><div class="card">${L.map((x, i) => [x, i]).filter(([x]) => x.g === g).map(([x, i]) => `<div class="item"><div class="small" style="color:var(--olive);font-weight:600">${num[i]}. ${esc(x.when)}</div>${x.x ? `<div class="small muted" style="margin-top:4px">Thay vì: “${esc(x.x)}”</div>` : ""}<p class="quote" style="margin:4px 0">“${esc(x.say)}”</p><div class="small muted">${esc(x.why)}</div></div>`).join("")}</div>`).join("")}`;
+  }
+
   function exprList() {
     return `${crumb(["Trang chủ", "#"], "Module 02")}<h1>Nghệ thuật diễn đạt</h1>
-      <p class="muted">Cùng một ý, nói theo nhiều cách. Mỗi bài đi qua 6 bước: cách nói ban đầu, điểm chưa tốt, cách cải thiện, vì sao tốt hơn, khi nào áp dụng, và bài tập tự làm.</p>
+      <p class="muted">Cùng một ý, nói theo nhiều cách. Mỗi bài đi qua 6 bước: cách nói ban đầu, điểm chưa tốt, cách cải thiện, vì sao tốt hơn, khi nào áp dụng, và bài tập tự làm.</p>${phLink("dien-dat")}
       ${NT.exprTopics.map(t => `<div class="sec"><h2>${esc(t.name)}</h2></div><div class="card">${NT.expression.filter(x => x.topic === t.id).map(x => {
         const n = x.exercises.filter((_, i) => st.isDone("dd:" + x.id + ":" + i)).length;
         return `<div class="item row between"><div><h3><a class="t" href="#dien-dat-${x.id}">${esc(x.title)}</a></h3><p class="small muted" style="margin:0">Trước: “${esc(x.before.slice(0, 90))}${x.before.length > 90 ? "…" : ""}”</p></div><span class="tag ${n === x.exercises.length ? "olive" : ""}">${n}/${x.exercises.length} bài tập</span></div>`;
@@ -2282,7 +3150,7 @@ NT.speaking = {
   /* ================= MODULE 03: ỨNG XỬ ================= */
   function sitList() {
     return `${crumb(["Trang chủ", "#"], "Module 03")}<h1>Giao tiếp ứng xử</h1>
-      <p class="muted">${NT.situations.length} tình huống thật. Đọc hoàn cảnh, chọn cách bạn sẽ phản hồi, xem phân tích từng phương án, rồi tự viết câu của mình. Chân thành và đúng hoàn cảnh quan trọng hơn câu mẫu.</p>
+      <p class="muted">${NT.situations.length} tình huống thật. Đọc hoàn cảnh, chọn cách bạn sẽ phản hồi, xem phân tích từng phương án, rồi tự viết câu của mình. Chân thành và đúng hoàn cảnh quan trọng hơn câu mẫu.</p>${phLink("ung-xu")}
       ${NT.sitGroups.map(g => `<div class="sec"><h2>${esc(g.name)}</h2></div><div class="card">${NT.situations.filter(s => s.group === g.id).map(s => `<div class="item row between"><div><h3><a class="t" href="#ung-xu-${s.id}">${esc(s.title)}</a></h3><p class="small muted" style="margin:0">${esc(s.context.slice(0, 120))}${s.context.length > 120 ? "…" : ""}</p></div>${st.isDone("ux:" + s.id) ? `<span class="tag olive">Đã làm</span>` : ""}</div>`).join("")}</div>`).join("")}`;
   }
   const ratingName = { tot: "Nên dùng", tam: "Tạm được", tranh: "Nên tránh" };
@@ -2336,7 +3204,7 @@ NT.speaking = {
   /* ================= MODULE 04: TƯ DUY ================= */
   function thinkList() {
     return `${crumb(["Trang chủ", "#"], "Module 04")}<h1>Tư duy và lập luận</h1>
-      <p class="muted">Rèn cách nghĩ trước khi nói: xây quan điểm, tách sự thật khỏi ý kiến, lập luận có căn cứ, phản biện mà không công kích. Mỗi bài có hai câu hỏi mở để bạn tự trả lời.</p>
+      <p class="muted">Rèn cách nghĩ trước khi nói: xây quan điểm, tách sự thật khỏi ý kiến, lập luận có căn cứ, phản biện mà không công kích. Mỗi bài có hai câu hỏi mở để bạn tự trả lời.</p>${phLink("tu-duy")}
       ${NT.thinkTopics.map(t => `<div class="sec"><h2>${esc(t.name)}</h2></div><div class="card">${NT.thinking.filter(x => x.topic === t.id).map(x => { const n = x.questions.filter((_, i) => st.isDone("td:" + x.id + ":" + i)).length; return `<div class="item row between"><div><h3><a class="t" href="#tu-duy-${x.id}">${esc(x.title)}</a></h3><p class="small muted" style="margin:0">${esc(x.intro.slice(0, 120))}…</p></div><span class="tag ${n === 2 ? "olive" : ""}">${n}/2 câu hỏi</span></div>`; }).join("")}</div>`).join("")}`;
   }
   function thinkDetail(id) {
@@ -2405,13 +3273,16 @@ NT.speaking = {
     } else if (mid === "quan-diem-60") {
       const idx = sp[mid] != null ? sp[mid] : Math.floor(Math.random() * S.opinion.length); sp[mid] = idx;
       const q = S.opinion[idx]; ctx = { prompt: "Nhận định: “" + q.s + "” Bạn đồng ý, không đồng ý, hay đồng ý có điều kiện? Trình bày trong 60 giây.", hint: q.hint + " Khung: Kết luận – Lý do – Ví dụ – Kết luận.", doneKey: "sp:quan-diem:" + idx };
+    } else if (mid === "phong-van") {
+      const idx = sp[mid] != null ? sp[mid] : 0; sp[mid] = idx;
+      const q = S.interview[idx]; ctx = { prompt: q.q, hint: q.hint, sample: q.sample, doneKey: "sp:phong-van:" + idx };
     } else if (mid === "ke-2-phut") {
       const idx = sp[mid] != null ? sp[mid] : Math.floor(Math.random() * NT.stories.length); sp[mid] = idx;
       const s = NT.stories[idx]; ctx = { prompt: s.exercise.prompt.replace(/\s*\d phút\.?$/, ""), hint: "Khung: " + NT.storySteps.map(x => x.name).join(" → "), checklist: s.exercise.checklist, doneKey: "sp:ke:" + idx };
     }
     Object.assign(ctx, { key: "sp-" + mid + "-" + sp[mid], mod: "luyen-noi", ref: mid, title: m.name, label: m.name, time: m.time, focus: mid === "quan-diem-60" ? ["td", "dd"] : mid === "phan-xa" ? ["dd", "tn"] : null });
     return `${crumb(["Trang chủ", "#"], ["Luyện nói", "#luyen-noi"], m.name)}
-      <div class="row between"><h1>${esc(m.name)}</h1><button class="btn ghost" data-act="sp-next" data-m="${mid}">${mid === "hang-ngay" ? "Câu hỏi khác" : "Câu ngẫu nhiên khác"}</button></div>
+      <div class="row between"><h1>${esc(m.name)}</h1><span class="row">${mid === "phong-van" ? `<span class="small muted">Câu ${sp[mid] + 1}/${S.interview.length}</span><button class="btn quiet" data-act="pv-step" data-n="-1" ${sp[mid] === 0 ? "disabled" : ""}>← Câu trước</button><button class="btn ghost" data-act="pv-step" data-n="1" ${sp[mid] === S.interview.length - 1 ? "disabled" : ""}>Câu tiếp →</button>` : `<button class="btn ghost" data-act="sp-next" data-m="${mid}">${mid === "hang-ngay" ? "Câu hỏi khác" : "Câu ngẫu nhiên khác"}</button>`}</span></div>
       <p class="muted">${esc(m.desc)}</p>
       ${NT.practice(ctx)}`;
   }
@@ -2628,12 +3499,19 @@ NT.speaking = {
     const t = NT.themes.find(x => x.id === id); if (!t) return notFound();
     const sec = (title, items) => items.length ? `<div class="sec"><h2>${title}</h2></div><div class="card">${items.join("")}</div>` : "";
     const li = (href, name, sub, done) => `<div class="item row between"><div><a class="t" href="${href}"><b>${esc(name)}</b></a>${sub ? `<div class="small muted">${esc(sub)}</div>` : ""}</div>${done ? `<span class="tag olive">Đã làm</span>` : ""}</div>`;
+    const ph = (NT.phrases || {})[t.id] || [];
+    const piece = t.pieces === "poems" ? { h: "Thơ tỏ tình", note: "Các bài thơ do NGÔN TỪ tự viết. Đọc để cảm cách nói, rồi viết bằng lời của chính bạn: một câu thật vẫn hơn mười câu hay mà không phải của mình.", items: NT.poems.map(p => ({ title: p.title, tag: p.form, text: p.text, note: p.note })), pr: { prompt: "Viết 4 câu thơ hoặc một tin nhắn ngắn tỏ tình bằng lời của bạn, có một chi tiết chỉ hai người mới biết.", hint: "Chọn một khoảnh khắc chung (một quán, một bài hát, một câu nói). Không cần vần, cần thật.", sample: NT.poems[6].text.replace(/\n/g, " ") } }
+      : t.pieces === "jokes" ? { h: "Chuyện cười để luyện kể", note: "Các chuyện cười do NGÔN TỪ tự viết, không đùa về vùng miền, ngoại hình hay giới tính. Đọc thành tiếng, giữ câu chốt đến cuối và ngừng một nhịp trước khi nói.", items: NT.jokes.map(j => ({ title: j.title, text: j.text, note: j.note })), pr: { prompt: "Kể lại một chuyện cười (ở trên hoặc của bạn) theo cách của bạn, trong 1 phút. Giữ câu chốt đến cuối.", hint: "Bối cảnh ngắn, chi tiết cụ thể, ngừng một nhịp, rồi câu chốt. Không tự cười trước.", sample: NT.jokes[7].text, time: 60, checklist: ["Bối cảnh không quá hai câu", "Không lộ câu chốt sớm", "Có một nhịp ngừng trước câu chốt", "Không đùa về một người cụ thể"] } } : null;
     return `${crumb(["Trang chủ", "#"], ["Theo chủ đề", "#chu-de"], t.name)}<h1>${esc(t.name)}</h1><p class="muted">${esc(t.desc)}</p>
+      ${ph.length ? `<div class="sec"><h2>${ph.length} mẫu câu</h2></div><p class="small muted">Khung để tham khảo và tự biến tấu cho hợp người nghe, không phải câu để học thuộc.</p><div class="card">${ph.map((x, i) => `<div class="item"><div class="small" style="color:var(--olive);font-weight:600">${i + 1}. ${esc(x.when)}</div><p class="quote" style="margin:4px 0">“${esc(x.say)}”</p><div class="small muted">${esc(x.why)}</div></div>`).join("")}</div>` : ""}
+      ${piece ? `<div class="sec"><h2>${piece.h}</h2></div><p class="small muted">${esc(piece.note)}</p><div class="grid g2">${piece.items.map(p => `<div class="card"><div class="row between"><h3 style="margin:0">${esc(p.title)}</h3>${p.tag ? `<span class="tag">${esc(p.tag)}</span>` : ""}</div><p class="quote" style="white-space:pre-line;margin:10px 0">${esc(p.text)}</p><p class="small muted" style="margin:0">${esc(p.note)}</p></div>`).join("")}</div>
+        <div style="margin-top:16px">${NT.practice(Object.assign({ key: "cd-" + t.id, mod: "chu-de", ref: t.id, title: piece.h, label: "Đến lượt bạn", doneKey: "cd:" + t.id, focus: t.pieces === "poems" ? ["tu", "tn"] : ["dd", "tn"], needExample: false }, piece.pr))}</div>` : ""}
       ${sec("Nhóm từ vựng", t.vocab.map(g => { const G = NT.vocabGroups.find(x => x.id === g); return `<div class="item row between"><div><a class="t" href="#tu-vung" data-act="v-goto" data-id="${g}"><b>${esc(G.name)}</b></a><div class="small muted">${G.items.slice(0, 6).map(i => i.w).join(", ")}…</div></div></div>`; }))}
       ${sec("Diễn đạt", t.expr.map(i => NT.byId["dd:" + i]).map(x => li("#dien-dat-" + x.id, x.title, "", x.exercises.every((_, k) => st.isDone("dd:" + x.id + ":" + k)))))}
       ${sec("Tình huống ứng xử", NT.situations.filter(s => t.sit.includes(s.group)).map(s => li("#ung-xu-" + s.id, s.title, s.question, st.isDone("ux:" + s.id))))}
       ${sec("Tư duy", t.think.map(i => NT.byId["td:" + i]).map(x => li("#tu-duy-" + x.id, x.title)))}
       ${sec("Kể chuyện", t.story.map(i => NT.byId["ks:" + i]).map(x => li("#ke-chuyen-" + x.id, x.title, "", st.isDone("ks:" + x.id))))}
+      ${sec("Luyện nói", (t.speak || []).map(m => NT.speaking.modes.find(x => x.id === m)).map(m => li("#luyen-noi-" + m.id, m.name, m.desc)))}
       ${sec("Mô phỏng hội thoại", t.sims.map(i => NT.byId["mp:" + i]).map(x => li("#luyen-noi-" + x.id, x.title, x.role, st.isDone("mp:" + x.id))))}`;
   }
 
@@ -2689,7 +3567,7 @@ NT.speaking = {
   const routes = [
     [/^(trang-chu)?$/, home, ""],
     [/^tu-vung$/, vocab, "tu-vung"],
-    [/^dien-dat$/, exprList, "dien-dat"], [/^dien-dat-(dd\d+)$/, exprDetail, "dien-dat"],
+    [/^dien-dat$/, exprList, "dien-dat"], [/^(dien-dat|ung-xu|tu-duy)-mau-cau$/, phraseView, "$1"], [/^dien-dat-(dd\d+)$/, exprDetail, "dien-dat"],
     [/^ung-xu$/, sitList, "ung-xu"], [/^ung-xu-(ux\d+)$/, sitDetail, "ung-xu"],
     [/^tu-duy$/, thinkList, "tu-duy"], [/^tu-duy-(td\d+)$/, thinkDetail, "tu-duy"],
     [/^ke-chuyen$/, storyList, "ke-chuyen"], [/^ke-chuyen-(ks\d+)$/, storyDetail, "ke-chuyen"],
@@ -2705,10 +3583,10 @@ NT.speaking = {
     const main = $("#main");
     let html = null, nav = "";
     pn = 0; Object.keys(P).forEach(k => delete P[k]);
-    for (const [re, fn, n] of routes) { const m = h.match(re); if (m) { html = fn(m[1]); nav = n; break; } }
+    for (const [re, fn, n] of routes) { const m = h.match(re); if (m) { html = fn(m[1]); nav = n === "$1" ? m[1] : n; break; } }
     if (html == null) html = notFound();
     if (lastRoute !== h) { clearTimers(); if (h !== "nhanh-5-phut") { clearInterval(q5iv); q5iv = null; } }
-    main.innerHTML = html;
+    main.innerHTML = (h && h !== "trang-chu" ? `<button class="backbtn" type="button" data-act="back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Quay lại</button>` : "") + html;
     if (lastRoute !== h) window.scrollTo(0, 0);
     lastRoute = h;
     $$("nav.menu a").forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + nav || (nav === "" && a.getAttribute("href") === "#")));
@@ -2730,6 +3608,7 @@ NT.speaking = {
     const a = b.dataset.act, id = b.dataset.id, p = b.dataset.p;
     const acts = {
       "nav-toggle"() { const o = document.body.classList.toggle("nav-open"); $$(".navbtn").forEach(x => x.setAttribute("aria-expanded", o)); },
+      back() { if (navDepth > 0) { navDepth -= 2; history.back(); return; } const links = $$("#main .crumb a"); location.hash = links.length ? links[links.length - 1].getAttribute("href").replace(/^#/, "") || "" : ""; if (!links.length) render(); },
       fav() { const on = st.toggleFav(b.dataset.k); b.classList.toggle("on", on); b.classList.toggle("quiet", !on); b.textContent = heart(on); b.setAttribute("aria-pressed", on); NT.toast(on ? "Đã lưu vào Yêu thích." : "Đã bỏ khỏi Yêu thích."); },
       "open-word"() { const w = NT.byId["w:" + id]; NT.ui.vocab = { g: w.g, s: "all", q: "", open: id }; if (location.hash === "#tu-vung") { e.preventDefault(); render(); } },
       "v-goto"() { NT.ui.vocab = { g: id, s: "all", q: "", open: null }; },
@@ -2746,7 +3625,9 @@ NT.speaking = {
       "save-self"() { saveSelf(p, b.dataset.e); },
       ai() { askAI(p, b.dataset.e, b); },
       "sit-pick"() { sitPick(id, Number(b.dataset.i)); if (location.hash.startsWith("#ngay-")) dayRefresh(); },
-      "sp-next"() { const m = b.dataset.m; const S = NT.speaking; const len = { "hang-ngay": S.daily.length, "chu-de": S.topics.length, "phan-xa": S.reflex.length, "quan-diem-60": S.opinion.length, "ke-2-phut": NT.stories.length }[m]; let n; do { n = Math.floor(Math.random() * len); } while (len > 1 && n === NT.ui.sp[m]); NT.ui.sp[m] = n; render(); },
+      "sp-next"() { const m = b.dataset.m; const S = NT.speaking; const len = { "hang-ngay": S.daily.length, "chu-de": S.topics.length, "phan-xa": S.reflex.length, "quan-diem-60": S.opinion.length, "ke-2-phut": NT.stories.length, "phong-van": S.interview.length }[m]; let n; do { n = Math.floor(Math.random() * len); } while (len > 1 && n === NT.ui.sp[m]); NT.ui.sp[m] = n; render(); },
+      "pv-step"() { NT.ui.sp["phong-van"] = Math.max(0, Math.min(NT.speaking.interview.length - 1, (NT.ui.sp["phong-van"] || 0) + Number(b.dataset.n))); render(); },
+      theme() { setTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"); },
       "sim-send"() { simSend(id); }, "sim-end"() { simEnd(id); },
       "sim-reset"() { delete NT.ui.sim[id]; render(); },
       "sim-mic"() { const ta = $("#ta-sim-" + id); const bb = $("#simmic-" + id); if (NT.voice.active) { NT.voice.stop(); return; } NT.voice.start(ta, on => { if (bb) bb.innerHTML = on ? '<span class="rec-dot"></span> Dừng chép lời' : "🎙 Nói để chép lời"; }); },
@@ -2755,6 +3636,7 @@ NT.speaking = {
       "rv-show"() { NT.ui.rv.show = true; render(); },
       "rv-ans"() { const rv = NT.ui.rv; st.reviewAnswer(rv.q[rv.i], b.dataset.ok === "1"); rv.i++; rv.show = false; render(); updateHeader(); },
       "j-f"() { jFilter = id; render(); },
+      "ph-g"() { phF[b.dataset.mod] = id; render(); },
       "j-del"() { st.delLog(id); render(); NT.toast("Đã xóa bài."); },
       "q5-start"() { q5start(); }, "q5-again"() { NT.ui.q5 = null; q5start(); },
       "q5-show"() { NT.ui.q5.show = true; render(); },
@@ -2785,14 +3667,22 @@ NT.speaking = {
   document.addEventListener("keydown", e => {
     if (e.key === "Enter" && e.target.id === "top-q") { e.preventDefault(); location.hash = "tim-kiem"; render(); }
   });
-  window.addEventListener("hashchange", () => { document.body.classList.remove("nav-open"); render(); });
+  let navDepth = 0;
+  window.addEventListener("hashchange", () => { navDepth = Math.max(0, navDepth + 1); document.body.classList.remove("nav-open"); render(); });
   NT.on("ai", () => { if (/^#(du-lieu|luyen-noi-mp)/.test(location.hash)) render(); });
   NT.on("voice", () => { if ($(".practice")) { const drafts = $$("textarea[data-draft]").map(t => [t.id, t.value]); render(); drafts.forEach(([i, v]) => { const t = $("#" + i); if (t) t.value = v; }); } });
+
+  /* ---------- Giao diện sáng / tối ---------- */
+  function isDark() { const t = document.documentElement.dataset.theme; return t ? t === "dark" : !!(window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches); }
+  function themeBtn() { const b = $("#theme-btn"); if (!b) return; const d = isDark(); b.innerHTML = d ? '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span>Sáng</span>' : '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Tối</span>'; b.setAttribute("aria-label", d ? "Chuyển sang giao diện sáng" : "Chuyển sang giao diện tối"); }
+  function setTheme(t) { document.documentElement.dataset.theme = t; try { localStorage.setItem("ngontu.theme", t); } catch (e) { } themeBtn(); }
+  try { const t = localStorage.getItem("ngontu.theme"); if (t === "dark" || t === "light") document.documentElement.dataset.theme = t; } catch (e) { }
+  if (window.matchMedia) { const mq = matchMedia("(prefers-color-scheme: dark)"); mq.addEventListener && mq.addEventListener("change", themeBtn); }
 
   /* ---------- Khởi động ---------- */
   function start() {
     const tq = $("#top-q"); if (tq) tq.value = "";
-    render(); updateHeader();
+    render(); updateHeader(); themeBtn();
     NT.ai.init(); NT.voice.init();
     const hot = window.claude && window.claude.hot;
     if (hot) {
