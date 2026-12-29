@@ -11478,6 +11478,126 @@ window.NT = window.NT || {};
   });
 })();
 
+/* Nhóm: Câu nói thường ngày (thêm 29/12/2026 theo lời fami).
+   Mỗi dòng: [câu, nghĩa, sắc thái và lúc nên/không nên dùng, cách nói tương tự, cách nói ngược, ví dụ tự viết]. */
+window.NT = window.NT || {};
+NT.addVocabGroup("thuong-ngay", "Câu nói thường ngày", "Những câu cửa miệng người Việt nói mỗi ngày ở nhà, ở chợ, ở chỗ làm. Nghe thì đơn giản, nhưng mỗi câu có sắc thái riêng: câu nào thân mật, câu nào lịch sự, câu nào dễ làm người nghe phật lòng nếu nói sai lúc.", [
+  ["Ăn cơm chưa?", "Câu chào hỏi quen thuộc, ý là hỏi thăm chứ không hẳn hỏi chuyện ăn uống.", "Thân mật, hợp với người quen, hàng xóm, người lớn tuổi. Người được hỏi thường chỉ cần đáp “Cháu ăn rồi ạ” hoặc hỏi lại.", "dạo này thế nào", "", "Bác ăn cơm chưa ạ? Cháu mang ít bánh sang biếu bác."],
+  ["Đi đâu đấy?", "Câu chào khi gặp nhau ngoài đường, ý là chào hơn là muốn biết chỗ đến.", "Thân mật. Người nghe có thể đáp chung chung “Đi có tí việc” mà không bị coi là giấu.", "đi đâu thế", "", "Ơ, đi đâu đấy? Lâu lắm mới thấy cậu ra ngõ."],
+  ["Có gì đâu", "Đáp lại lời cảm ơn, ý là việc mình làm nhỏ, không cần để tâm.", "Thân mật, nhẹ nhàng. Với người lớn hoặc khách nên thêm “ạ”: “Có gì đâu ạ”.", "không có gì", "", "– Cảm ơn cậu chở mình về. – Có gì đâu, tiện đường mà."],
+  ["Không sao đâu", "Trấn an người khác rằng chuyện vừa xảy ra không đáng lo.", "Dùng khi người kia xin lỗi hoặc lo lắng. Nếu mình thật sự có phiền thì nói rõ hơn, đừng nói “không sao” rồi giận ngầm.", "không vấn đề gì", "", "Cậu làm đổ nước à? Không sao đâu, để mình lau."],
+  ["Thôi kệ", "Bỏ qua, không bận tâm nữa.", "Tự nói với mình hoặc với bạn thân. Nói với người đang buồn có thể nghe như gạt đi cảm xúc của họ.", "thôi bỏ qua", "để tâm", "Lỡ chuyến xe rồi, thôi kệ, đi chuyến sau."],
+  ["Để mai tính", "Hoãn việc sang hôm sau, chưa quyết bây giờ.", "Đời thường, nói vui. Ở công việc nên hẹn rõ giờ: “Sáng mai 9 giờ em gửi anh”.", "để sau", "làm luôn", "Mệt quá rồi, đống quần áo để mai tính."],
+  ["Từ từ đã", "Xin chậm lại một chút trước khi làm hoặc quyết.", "Dùng khi người kia vội. Giọng nhẹ thì lịch sự, giọng gắt thì như ngăn cản.", "khoan đã", "làm ngay", "Từ từ đã, để em đọc lại hợp đồng rồi mình ký."],
+  ["Ra là thế", "Vỡ lẽ, hiểu ra điều mình chưa biết.", "Thân mật, tự nhiên. Nói kèm gật đầu cho người kể thấy mình đang nghe.", "à, hiểu rồi", "", "Ra là thế, bảo sao hôm qua chị ấy về sớm."],
+  ["Bó tay", "Chịu, không còn cách nào xoay xở.", "Đùa giữa bạn bè. Ở công việc nói “Phần này em chưa có cách xử lý, nhờ anh hỗ trợ” thì rõ hơn.", "chịu thua", "", "Máy in kẹt giấy lần thứ năm rồi, bó tay."],
+  ["Hú hồn", "Vừa thoát một chuyện đáng sợ hay suýt hỏng việc.", "Thân mật. Hợp khi kể lại chuyện suýt nữa thì gặp rắc rối.", "hú vía", "", "Hú hồn, suýt nữa thì quên ví ở quán."],
+  ["Chết thật", "Cảm thán khi chợt nhớ ra mình quên hoặc lỡ điều gì.", "Thân mật, không mang nghĩa xấu. Với người lớn nói nhẹ hơn: “Ôi, cháu quên mất ạ”.", "thôi chết", "", "Chết thật, em quên mang tài liệu rồi."],
+  ["Ngại gì", "Động viên người khác cứ làm, đừng e dè.", "Dùng với bạn bè khi rủ rê. Đừng ép người đã từ chối rõ.", "cứ thử đi", "", "Ngại gì, lên hát một bài đi."],
+  ["Thật á?", "Hỏi lại vì ngạc nhiên, chưa tin hẳn.", "Thân mật. Nói nhiều lần dễ làm người kể nghĩ mình không tin họ.", "thế á", "", "Thật á? Cậu được nhận vào công ty đó rồi à?"],
+  ["Biết rồi, khổ lắm, nói mãi", "Câu đùa ý là đã nghe điều này quá nhiều lần.", "Chỉ dùng đùa với người thân, bạn thân. Nói với người lớn hay cấp trên là thiếu tôn trọng.", "nghe rồi", "", "Mẹ dặn mang áo mưa ba lần, con bảo: “Biết rồi, khổ lắm, nói mãi”, rồi vẫn quên."],
+  ["Cứ tự nhiên", "Mời khách thoải mái như ở nhà.", "Lịch sự khi đón khách. Câu này ấm hơn khi đi kèm việc mời nước, chỉ chỗ ngồi.", "đừng khách sáo", "", "Anh chị cứ tự nhiên, nhà em hơi chật."],
+  ["Làm phiền quá", "Cảm ơn kèm ý áy náy vì người kia đã mất công giúp mình.", "Lịch sự, hợp với hàng xóm, đồng nghiệp, người lớn.", "phiền anh quá", "", "Làm phiền chị quá, lần sau em mời chị cà phê nhé."],
+  ["Vất vả rồi", "Ghi nhận công sức người khác vừa bỏ ra.", "Hợp khi cảm ơn người làm việc chân tay, đồng nghiệp sau dự án, người nhà đi làm về.", "cảm ơn nhiều", "", "Cả nhóm vất vả rồi, tối nay mình đi ăn nhé."],
+  ["Chịu thôi", "Đành chấp nhận vì không đổi được.", "Thân mật. Nghe hơi buông xuôi, nên kèm cách xử lý nếu đang nói chuyện công việc.", "đành vậy", "", "Tắc đường cả tiếng, chịu thôi, đi sớm hơn cũng không kịp."],
+  ["Tưởng gì", "Ý là chuyện này nhỏ hơn mình nghĩ.", "Dùng đùa để làm nhẹ chuyện. Với người đang lo thật, câu này dễ làm họ thấy bị xem nhẹ.", "chuyện nhỏ", "", "Tưởng gì, hỏng cái khóa kéo thì ra tiệm sửa năm phút là xong."],
+  ["Ối giời ơi", "Cảm thán khi bất ngờ, ngán ngẩm hay buồn cười.", "Rất thân mật, mang giọng miền Bắc. Không hợp nơi trang trọng.", "trời ơi", "", "Ối giời ơi, lại mất điện đúng lúc nấu cơm."],
+  ["Thôi được rồi", "Đồng ý sau khi đã cân nhắc hoặc bị thuyết phục.", "Giọng vui thì là đồng ý thật, giọng mệt thì như miễn cưỡng. Để ý giọng khi nói.", "ừ, đồng ý", "", "Thôi được rồi, cuối tuần mình đi Ba Vì."],
+  ["Lâu lắm mới gặp", "Chào khi gặp lại người quen sau một thời gian dài.", "Thân thiện, mở đầu câu chuyện rất tự nhiên.", "lâu quá không gặp", "", "Lâu lắm mới gặp, dạo này cậu vẫn làm ở chỗ cũ à?"],
+  ["Dạo này thế nào?", "Hỏi thăm chung về cuộc sống, công việc.", "Hợp mọi mối quan hệ. Hỏi xong nhớ lắng nghe câu trả lời, đừng chuyển ngay sang chuyện mình.", "khỏe không", "", "Dạo này thế nào, công việc mới ổn chứ?"],
+  ["Cho hỏi chút", "Mở lời hỏi đường, hỏi thông tin với người lạ.", "Lịch sự vừa đủ. Với người lớn tuổi nói “Cho cháu hỏi chút ạ”.", "xin hỏi", "", "Cho hỏi chút, bến xe buýt số 32 ở đâu ạ?"],
+  ["Nhờ tí", "Nhờ một việc nhỏ.", "Thân mật, dùng với người ngang hàng. Việc lớn thì nói rõ là việc gì và cảm ơn rõ ràng.", "giúp mình với", "", "Nhờ tí, cậu cầm hộ mình cái túi."],
+  ["Xin phép về trước", "Báo mình rời đi khi mọi người còn ở lại.", "Lịch sự, hợp bữa tiệc, buổi họp, nhà người khác. Có thể kèm lý do ngắn.", "em về trước nhé", "", "Em xin phép về trước, mai em đi công tác sớm."],
+  ["Về cẩn thận nhé", "Dặn dò khi chia tay, nhất là lúc trời tối hay đường xa.", "Ấm áp, hợp mọi mối quan hệ.", "đi đường cẩn thận", "", "Mưa to đấy, về cẩn thận nhé, tới nhà nhắn mình."],
+  ["Ăn nhiều vào", "Mời người khác ăn, thể hiện quan tâm.", "Hay nghe trong bữa cơm gia đình. Không nên ép khi người kia đã no.", "ăn đi", "", "Ăn nhiều vào con, đi học về chắc đói lắm."],
+  ["Đừng khách sáo", "Mời người kia thoải mái, không cần giữ kẽ.", "Thân thiện. Hợp khi người kia ngại nhận quà hoặc sự giúp đỡ.", "cứ tự nhiên", "", "Đừng khách sáo, quà quê thôi mà."],
+  ["Sao cũng được", "Để người khác quyết, mình không đòi hỏi gì.", "Nói một lần thì dễ chịu. Nói mãi khiến người kia phải đoán, nhất là khi chọn quán ăn. Nên kèm một gợi ý.", "tùy cậu", "", "Sao cũng được, nhưng mình hơi thèm bún chả."],
+  ["Ừ nhỉ", "Đồng ý vì chợt nhận ra người kia nói đúng.", "Thân mật, tự nhiên.", "đúng rồi", "", "Ừ nhỉ, mai là thứ Bảy, không phải đi làm."],
+  ["Hay đấy", "Khen một ý tưởng, một việc thú vị.", "Thân mật. Muốn khen chân thành hơn thì nói rõ hay ở chỗ nào.", "được đấy", "dở", "Hay đấy, mình chưa nghĩ ra cách này."],
+  ["Nói vui thôi", "Rút lại một câu đùa vì sợ người kia hiểu sai.", "Dùng khi thấy người nghe không cười. Nếu câu đùa đã làm họ buồn thì nên xin lỗi thật lòng.", "đùa thôi", "nói thật", "Nói vui thôi, áo cậu đẹp mà."],
+  ["Tiện tay", "Làm luôn một việc vì đang sẵn dịp.", "Thân mật. Hay dùng khi nhờ thêm việc nhỏ.", "nhân tiện", "", "Cậu đi lấy nước thì tiện tay lấy giúp mình cốc nữa."],
+  ["Mệt ghê", "Than mệt một cách nhẹ nhàng.", "Thân mật. Than với người thân thì được, than liên tục ở chỗ làm dễ tạo cảm giác ngại việc.", "mệt quá", "khỏe re", "Chạy ba cuộc họp liền, mệt ghê."],
+  ["Đỡ hơn chưa?", "Hỏi thăm người đang ốm hay đang buồn.", "Ân cần. Hỏi xong nên hỏi thêm mình giúp được gì.", "khỏe hơn chưa", "", "Đỡ hơn chưa? Cần gì cứ nhắn mình mang qua."],
+  ["Thế thì tốt", "Mừng vì mọi chuyện ổn.", "Đáp lại khi người kia báo tin vui hay tin đã ổn.", "may quá", "", "– Kết quả khám bình thường rồi. – Thế thì tốt quá."],
+  ["Chờ tí nhé", "Xin người kia đợi trong chốc lát.", "Thân mật. Nếu lâu hơn vài phút thì nói rõ thời gian.", "đợi chút", "", "Chờ tí nhé, mình tìm chìa khóa đã."],
+  ["Gớm", "Cảm thán khi thấy điều gì quá mức, nửa khen nửa trêu.", "Thân mật, giọng miền Bắc. Dễ nghe như mỉa nếu nói với người không thân.", "chà", "", "Gớm, hôm nay diện thế, đi hẹn hò à?"],
+  ["Chúc cuối tuần vui", "Lời chào khi chia tay vào chiều thứ Sáu.", "Lịch sự, hợp đồng nghiệp, khách hàng.", "nghỉ ngơi vui vẻ", "", "Em gửi báo cáo rồi ạ, chúc anh cuối tuần vui."]
+]);
+
+/* Nhóm: Nói lái và chơi chữ (thêm 29/12/2026 theo lời fami).
+   Nói lái kiểu thường gặp: hai tiếng đổi vần và dấu cho nhau, giữ nguyên phụ âm đầu
+   (bí mật → b + ật, m + í → bật mí). Từng cặp dưới đây đã được kiểm tra bằng quy tắc đó.
+   Riêng “đầu tiên → tiền đâu” là kiểu lái dấu (đổi dấu rồi đảo vị trí).
+   Ví dụ và câu chơi chữ do NGÔN TỪ tự viết; câu dân gian có ghi rõ.
+   Mỗi dòng: [câu, nghĩa, cách chơi và lúc nên dùng, tương tự, ngược, ví dụ]. */
+window.NT = window.NT || {};
+NT.addVocabGroup("noi-lai", "Nói lái và chơi chữ", "Trò chơi ngôn ngữ của người Việt. Nói lái là đổi vần và dấu của hai tiếng cho nhau để ra một cụm khác, nghe vui tai (bí mật → bật mí). Chơi chữ là dùng từ đồng âm, từ nhiều nghĩa để câu nói có hai lớp nghĩa. Dùng đúng lúc thì duyên, nhưng tránh nói lái ra từ thô và tránh lấy tên người khác ra chơi chữ khi họ không vui.", [
+  ["bí mật → bật mí", "“Bật mí” là nói lái của “bí mật”, nghĩa là hé lộ điều đang giấu.", "Cặp nói lái phổ biến đến mức “bật mí” đã thành từ dùng hằng ngày. Cách lái: b + ật, m + í.", "tiết lộ", "giữ kín", "Chị bật mí một chút đi, quà sinh nhật năm nay là gì thế?"],
+  ["thầy giáo → tháo giày", "Lái “thầy giáo” thành “tháo giày”.", "Câu đố vui quen thuộc với học sinh: “Thầy giáo nói lái là gì?”. Cách lái: th + áo, gi + ày.", "", "", "Bọn trẻ đố nhau: thầy giáo nói lái là gì? Đáp: tháo giày, rồi cười cả lớp."],
+  ["đầu tiên → tiền đâu", "Lái dấu “đầu tiên” thành “tiền đâu”.", "Kiểu lái dấu: đổi dấu hai tiếng rồi đảo vị trí. Hay dùng đùa chuyện tiền nong cuối tháng.", "", "", "Việc đầu tiên khi lương chưa về là tự hỏi: tiền đâu?"],
+  ["đại học → đọc hại", "Lái “đại học” thành “đọc hại”.", "Đùa vui cảnh ôn thi đến mỏi mắt. Cách lái: đ + ọc, h + ại.", "", "", "Mùa thi đại học, thức khuya đọc mãi, đúng là đọc hại."],
+  ["cá đối → cối đá", "Lái “cá đối” thành “cối đá”.", "Cặp lái có trong câu dân gian “Con cá đối nằm trên cối đá”. Cách lái: c + ối, đ + á.", "", "", "Bà kể câu “con cá đối nằm trên cối đá” rồi bảo con đọc nhanh ba lần."],
+  ["mèo cái → mái kèo", "Lái “mèo cái” thành “mái kèo”.", "Đi cùng câu dân gian “Con mèo cái nằm trên mái kèo”. Cách lái: m + ái, c + èo (viết thành k).", "", "", "Con mèo cái nhà bà Tư lại leo lên mái kèo phơi nắng."],
+  ["hết tiền → hiền tết", "Lái “hết tiền” thành “hiền tết”.", "Đùa tự trào: hết tiền thì tự nhiên hiền hẳn như ngày tết. Cách lái: h + iền, t + ết.", "", "", "Cuối tháng hết tiền nên mình hiền tết lắm, không dám đòi đi đâu."],
+  ["đi ngủ → đủ nghi", "Lái “đi ngủ” thành “đủ nghi”.", "Trêu người nói đi ngủ mà vẫn sáng đèn. Cách lái: đ + ủ, ng + i (viết thành nghi).", "", "", "Mười hai giờ đêm còn online mà bảo đi ngủ, nghe đủ nghi rồi."],
+  ["bận rộn → bộn rận", "Lái “bận rộn” thành “bộn rận”.", "Đùa cảnh bận đến rối tung. Chỉ nói với bạn bè cho vui. Cách lái: b + ộn, r + ận.", "", "", "Tuần này bận rộn quá, bàn làm việc bộn rận đủ thứ giấy tờ."],
+  ["thầy bói → thói bầy", "Lái “thầy bói” thành “thói bầy”.", "Hay đi kèm câu “thầy bói xem voi”, đùa chuyện mỗi người đoán một kiểu. Cách lái: th + ói, b + ầy.", "", "", "Cả nhóm đoán lung tung như thầy bói, thành thói bầy mất rồi."],
+  ["chợ búa → chúa bợ", "Lái “chợ búa” thành “chúa bợ”.", "Trêu người mê đi chợ, thấy gì cũng bợ về. Cách lái: ch + úa, b + ợ.", "", "", "Mẹ đi chợ búa về toàn đồ giảm giá, đúng là chúa bợ."],
+  ["họp hành → hành họp", "Lái “họp hành” thành “hành họp”, nghe như “họp hành hạ người”.", "Đùa chuyện họp quá nhiều ở chỗ làm. Chỉ nói với đồng nghiệp thân, đừng nói trước mặt người chủ trì. Cách lái: h + ành, h + ọp.", "", "", "Ngày ba cuộc họp hành, về đến nhà thấy bị hành họp thật."],
+  ["hát hay → hay hát", "Lái “hát hay” thành “hay hát”, hai cụm khác hẳn nghĩa.", "Trêu nhẹ: người hay hát chưa chắc đã hát hay. Cách lái: h + ay, h + át.", "", "", "Anh ấy không hát hay, nhưng được cái hay hát."],
+  ["bánh bao → bao bánh", "Lái “bánh bao” thành “bao bánh”.", "Cặp lái dễ, hợp để dạy trẻ con hiểu nói lái là gì. Cách lái: b + ao, b + ánh.", "", "", "Mua bánh bao nhớ xin thêm cái bao bánh để đựng."],
+  ["đồng hồ → đồ hồng", "Lái “đồng hồ” thành “đồ hồng”.", "Cặp lái vui tai, hợp câu đố. Cách lái: đ + ồ, h + ồng.", "", "", "Đồng hồ màu hồng thì gọi là đồ hồng cho nhanh."],
+  ["bố đẻ → bẻ đố", "Lái “bố đẻ” thành “bẻ đố”.", "Đùa trong nhà: bố hay ra câu đố, con bẻ lại. Cách lái: b + ẻ, đ + ố.", "", "", "Bố đẻ ra câu đố nào là con bẻ đố câu đó."],
+  ["chơi chữ đồng âm “đá”", "“Đá” vừa là hòn đá, đá viên, vừa là động tác đá chân.", "Chơi chữ đồng âm: một tiếng nhiều nghĩa trong cùng câu. Câu dân gian quen thuộc: “Con ngựa đá con ngựa đá”.", "", "", "Cà phê đen như đời mình, may mà còn có đá."],
+  ["chơi chữ đồng âm “bàn”", "“Bàn” là cái bàn, cũng là bàn bạc.", "Hay dùng đùa cảnh họp. Chơi chữ đồng âm.", "", "", "Ngồi vào bàn để bàn xem có nên mua cái bàn mới không."],
+  ["chơi chữ đồng âm “đường”", "“Đường” là con đường, cũng là đường ăn.", "Chơi chữ nhẹ nhàng, hợp lời chúc, lời tán tỉnh vui.", "", "", "Đường về nhà em xa, nên anh pha cà phê thêm đường cho ngọt."],
+  ["chơi chữ đồng âm “đậu”", "“Đậu” là hạt đậu, cũng là đậu lại một chỗ, hay đậu kỳ thi.", "Câu dân gian “Ruồi đậu mâm xôi đậu” là ví dụ quen thuộc. Hợp lời chúc thi cử.", "", "", "Chúc em ăn chè đậu, thi đậu, xe đỗ đâu cũng có chỗ đậu."],
+  ["chơi chữ đồng âm “bò”", "“Bò” là con bò, cũng là động tác bò.", "Câu dân gian “Kiến bò đĩa thịt bò”. Chơi chữ đồng âm.", "", "", "Thằng cu nhà mình bò ra bếp đòi ăn phở bò."],
+  ["chơi chữ “bay”", "“Bay” là bay trên trời, cũng là tiêu hết rất nhanh.", "Đùa chuyện tiền lương. Thân mật.", "", "", "Lương vừa về đã bay, mà mình còn chưa được bay chuyến nào."],
+  ["chơi chữ “chạy”", "“Chạy” là chạy bộ, cũng là lo xoay xở cho xong việc.", "Đùa đời sống công sở. Từ nhiều nghĩa.", "", "", "Đầu năm hứa chạy bộ, cuối năm chỉ chạy deadline."],
+  ["chơi chữ “nóng”", "“Nóng” là trời nóng, cũng là nóng tính, hay tin nóng.", "Từ nhiều nghĩa, hợp câu đùa ngày hè.", "", "", "Trời nóng, tin nóng, sếp cũng nóng, mình đành mát tính."],
+  ["chơi chữ “cạn”", "“Cạn” là hết nước, cũng là “cạn lời”, hết điều để nói.", "Hợp khi muốn đùa là mình không biết nói gì thêm.", "", "", "Cốc trà đá cạn rồi, mình cũng cạn lời với cậu luôn."],
+  ["chơi chữ “nhạt”", "“Nhạt” là thiếu muối, cũng là kém thú vị.", "Trêu bạn thân kể chuyện không ai cười. Nói với người lạ dễ thành chê.", "", "", "Canh hôm nay nhạt, may mà chuyện cậu kể còn nhạt hơn."],
+  ["chơi chữ “ngọt”", "“Ngọt” là vị ngọt, cũng là nói khéo, dễ nghe.", "Hợp khen vui ai đó nói chuyện dễ thương.", "", "", "Chè bà bán đã ngọt, bà mời khách còn ngọt hơn."],
+  ["chơi chữ “xanh”", "“Xanh” là màu xanh, cũng là còn non, chưa chín.", "Hay dùng đùa về người trẻ hoặc trái cây.", "", "", "Quả xoài này còn xanh, giống mình hồi mới đi làm."],
+  ["chơi chữ “cao”", "“Cao” là chiều cao, cũng là giỏi, hay giá cao.", "Từ nhiều nghĩa, hợp lời khen vui.", "", "", "Anh ấy không cao, nhưng chiêu nào cũng cao."],
+  ["chơi chữ “cũ”", "“Cũ” là đồ cũ, cũng là người yêu cũ.", "Đùa nhẹ giữa bạn bè. Tránh khi người kia vừa chia tay và đang buồn.", "", "mới", "Áo cũ thì mặc ở nhà, người cũ thì để ở quá khứ."],
+  ["nói tránh cho vui", "Đổi cách nói để chuyện kém vui nghe nhẹ hơn, tạo tiếng cười.", "Ví dụ “dáng hơi đầy đặn”, “đang tiết kiệm năng lượng”. Hợp tự trào. Không dùng để giấu chuyện cần nói thật.", "nói giảm", "nói thẳng", "Mình không lười đâu, mình đang ở chế độ tiết kiệm năng lượng."],
+  ["so sánh hài", "Đặt hai thứ không liên quan cạnh nhau để gây cười.", "Chọn hình ảnh ai cũng gặp. Đùa về mình thì an toàn hơn đùa về người khác.", "", "", "Lương của mình giống người yêu cũ: đến nhanh, đi còn nhanh hơn."]
+]);
+
+/* Nhóm: Châm biếm vui (thêm 29/12/2026 theo lời fami).
+   Gồm thành ngữ, tục ngữ dân gian mang ý châm biếm (không trùng nhóm Thành ngữ) và câu châm biếm
+   đời sống hiện đại do NGÔN TỪ tự viết. Ví dụ đều tự viết.
+   Mỗi dòng: [câu, nghĩa, lúc nên dùng và lưu ý, tương tự, ngược, ví dụ]. */
+window.NT = window.NT || {};
+NT.addVocabGroup("cham-biem", "Châm biếm vui", "Câu nói chế giễu nhẹ những thói quen ai cũng từng gặp: khoe khoang, nói nhiều làm ít, có mới nới cũ. Châm biếm có duyên là nhắm vào thói xấu chứ không nhắm vào một người cụ thể, và hợp nhất khi tự giễu mình. Dùng để mỉa người khác trước đám đông thì dễ mất lòng.", [
+  ["mèo khen mèo dài đuôi", "Tự khen mình hoặc khen người phe mình.", "Thành ngữ dân gian. Hay dùng để tự trào khi vừa khoe xong.", "tự khen", "khiêm tốn", "Món này mình nấu ngon nhất xóm, nói thế hơi mèo khen mèo dài đuôi nhỉ."],
+  ["nói như rồng leo, làm như mèo mửa", "Nói hay nhưng làm thì kém.", "Tục ngữ dân gian, ý châm biếm khá mạnh. Đừng nói thẳng vào một người, dễ thành xúc phạm.", "nói nhiều làm ít", "nói ít làm nhiều", "Đầu năm hứa đủ thứ, cuối năm nhìn lại thấy mình nói như rồng leo, làm như mèo mửa."],
+  ["ăn cơm nhà vác tù và hàng tổng", "Làm việc chung không công, lo chuyện của người khác.", "Thành ngữ dân gian, nửa khen nửa trêu người hay ôm việc không ai trả công.", "làm không công", "", "Cuối tuần lại đi lo đám cưới cho cả họ, đúng là ăn cơm nhà vác tù và hàng tổng."],
+  ["vẽ rắn thêm chân", "Làm thêm điều thừa, khiến việc tốt hóa hỏng.", "Thành ngữ gốc Hán. Hợp góp ý vui khi ai đó thêm thắt quá nhiều.", "thừa thãi", "vừa đủ", "Slide đã rõ rồi, thêm hiệu ứng nhấp nháy nữa là vẽ rắn thêm chân."],
+  ["gậy ông đập lưng ông", "Việc mình bày ra để hại người lại quay về hại mình.", "Thành ngữ dân gian. Hợp kể chuyện vui khi ai đó tự làm khó mình.", "tự hại mình", "", "Đặt mật khẩu khó để không ai đoán ra, giờ chính mình quên, gậy ông đập lưng ông."],
+  ["đẽo cày giữa đường", "Nghe ai góp ý cũng sửa, cuối cùng chẳng ra gì.", "Truyện ngụ ngôn dân gian. Hợp nhắc nhau giữ chủ kiến.", "không có chủ kiến", "có chính kiến", "Logo sửa theo ý mười người, giờ thành đẽo cày giữa đường."],
+  ["múa rìu qua mắt thợ", "Khoe tài trước người giỏi hơn mình.", "Thành ngữ dân gian. Dùng tự trào khi phải trình bày trước chuyên gia thì rất duyên.", "khoe tài", "", "Em nói về pha chế trước mặt chị là múa rìu qua mắt thợ rồi."],
+  ["đầu voi đuôi chuột", "Bắt đầu hoành tráng, kết thúc qua loa.", "Thành ngữ dân gian, hợp nói về kế hoạch, sự kiện.", "bỏ dở", "đến nơi đến chốn", "Kế hoạch tập gym tháng này lại đầu voi đuôi chuột."],
+  ["có mới nới cũ", "Có cái mới thì bỏ bê cái cũ.", "Thành ngữ dân gian. Đùa về đồ đạc thì vui, nói về chuyện tình cảm của người khác dễ làm họ tổn thương.", "", "chung thủy", "Mua điện thoại mới xong cái cũ nằm ngăn kéo, đúng là có mới nới cũ."],
+  ["mất bò mới lo làm chuồng", "Đợi chuyện xấu xảy ra rồi mới lo phòng.", "Tục ngữ dân gian. Hợp nhắc nhở vui về sao lưu dữ liệu, khóa cửa.", "nước đến chân mới nhảy", "lo xa", "Mất hết ảnh rồi mới cài sao lưu, đúng kiểu mất bò mới lo làm chuồng."],
+  ["chưa đỗ ông Nghè đã đe hàng tổng", "Chưa đạt được gì đã ra oai.", "Tục ngữ dân gian. Hợp trêu bạn bè hơi vội khoe.", "khoe sớm", "", "Mới qua vòng một đã đòi khao, chưa đỗ ông Nghè đã đe hàng tổng."],
+  ["cả vú lấp miệng em", "Dùng lời lẽ, vị thế để át người khác, không cho họ nói.", "Thành ngữ dân gian. Dùng khi nhận xét chung một kiểu tranh luận, tránh gắn cho một người.", "lấn át", "lắng nghe", "Cuộc họp mà một người nói át cả phòng thì thành cả vú lấp miệng em."],
+  ["treo đầu dê bán thịt chó", "Quảng cáo một đằng, bán một nẻo.", "Thành ngữ gốc Hán. Hợp nói về quảng cáo, hàng hóa không đúng mô tả.", "lừa đảo", "đúng như quảng cáo", "Ảnh phòng khách sạn rộng thênh thang, đến nơi thì chật, đúng là treo đầu dê bán thịt chó."],
+  ["ăn không nói có", "Bịa chuyện, nói điều không có thật.", "Thành ngữ dân gian, ý khá nặng. Không nên gán cho ai khi chưa rõ đúng sai.", "bịa đặt", "nói thật", "Tin đồn trên nhóm đó toàn ăn không nói có, đọc cho vui thôi."],
+  ["thầy bói xem voi", "Mỗi người chỉ biết một phần mà tưởng mình biết hết.", "Truyện ngụ ngôn dân gian. Hợp nhắc nhau nhìn toàn cảnh.", "phiến diện", "toàn diện", "Mỗi phòng chỉ nhìn số liệu của mình, bàn mãi như thầy bói xem voi."],
+  ["họp để bàn việc bớt họp", "Câu tự viết, châm biếm cảnh họp nhiều mà ít việc.", "Đùa đời sống công sở. Nói với đồng nghiệp thân cho vui.", "", "", "Chiều nay có cuộc họp để bàn việc bớt họp, ai cũng phải dự."],
+  ["deadline là nguồn cảm hứng", "Câu tự viết, châm biếm thói để nước đến chân mới nhảy.", "Tự trào thì duyên, đừng dùng để biện minh với cấp trên.", "", "", "Cả tuần không nghĩ ra ý gì, đến đêm trước deadline thì cảm hứng tuôn trào."],
+  ["sống ảo, sống thật", "Câu tự viết, chế giễu thói khoe đời đẹp trên mạng khác xa đời thật.", "Đùa về mình hay xu hướng chung. Tránh nói về ảnh của một người cụ thể.", "", "", "Ảnh đăng là bữa sáng kiểu Âu, đời thật là gói mì lúc mười giờ."],
+  ["mai mình bắt đầu", "Câu tự viết, châm biếm thói hẹn lần hẹn lữa.", "Tự trào nhẹ nhàng, hợp kể chuyện giảm cân, học tiếng Anh.", "để mai tính", "làm luôn", "Học tiếng Anh à? Mai mình bắt đầu, cái mai này đã kéo dài ba năm."],
+  ["chuyên gia mạng", "Câu tự viết, châm biếm người đọc vài bài trên mạng đã nói như chuyên gia.", "Nói về hiện tượng chung. Gắn cho một người cụ thể dễ thành mỉa mai.", "biết nửa vời", "", "Đọc hai bài báo xong mình đã thành chuyên gia mạng về chứng khoán."],
+  ["lương tháng tính bằng ngày", "Câu tự viết, đùa lương về chỉ đủ tiêu vài ngày.", "Tự trào chuyện tiền nong. Không dùng để so lương với người khác.", "", "", "Lương tháng của mình tính bằng ngày, mùng năm đã cạn."],
+  ["kế hoạch đẹp như mơ", "Câu tự viết, châm biếm kế hoạch chỉ hay trên giấy.", "Góp ý vui trong nhóm, kèm đề xuất cụ thể thì không làm ai mất lòng.", "", "thực tế", "Kế hoạch đẹp như mơ, chỉ thiếu người làm và tiền."],
+  ["nói ít thôi, làm đi", "Câu nói đời thường, nhắc bớt bàn, bắt tay vào làm.", "Nói với mình hoặc cả nhóm. Nói thẳng với một người có thể nghe như trách.", "bắt tay vào việc", "nói nhiều làm ít", "Bàn hai tiếng rồi, nói ít thôi, làm đi các bạn."],
+  ["giàu đâu bằng giàu ý tưởng", "Câu tự viết, tự giễu nhiều ý tưởng mà ít tiền làm.", "Tự trào vui, hợp người hay lên kế hoạch kinh doanh.", "", "", "Mình nghèo tiền nhưng giàu ý tưởng, mỗi tuần một dự án mở quán."]
+]);
+
 /* NGÔN TỪ · Liên kết 6 module và lộ trình 4 giai đoạn
    NT.paths: chủ đề học liên thông. Mỗi chủ đề trỏ tới nhóm/bài có sẵn ở 6 module (chỉ là id, không chép nội dung).
      tv: id nhóm từ vựng · dd: id chủ đề diễn đạt · ux: id nhóm tình huống · td: id chủ đề tư duy
@@ -17881,7 +18001,9 @@ NT.eqSims = [
     { id: "lan-dau-gap-go", name: "Lần đầu gặp gỡ", desc: "Làm quen, bắt chuyện, tạo thiện cảm tự nhiên.",
       vocab: ["sac-thai"], expr: ["dd03"], sit: ["lam-quen", "tu-choi"], think: [], story: ["ks02"], sims: ["mp08", "mp10"] },
     { id: "gen-z", name: "Ngôn ngữ Gen Z", desc: "Từ lóng giới trẻ đang dùng trên mạng: hiểu để theo kịp câu chuyện, biết lúc nào dùng cho vui và lúc nào nên chuyển sang cách nói trang trọng. Kèm các tình huống nhắn tin, mạng xã hội.",
-      vocab: ["gen-z"], expr: ["dd01", "dd03", "dd06"], sit: [], sitIds: ["ux1401", "ux1402", "ux1403", "ux1404", "ux1409", "ux1411", "ux1412", "ux1415"], think: [], story: [], sims: ["mp21"] }
+      vocab: ["gen-z"], expr: ["dd01", "dd03", "dd06"], sit: [], sitIds: ["ux1401", "ux1402", "ux1403", "ux1404", "ux1409", "ux1411", "ux1412", "ux1415"], think: [], story: [], sims: ["mp21"] },
+    { id: "noi-vui", name: "Nói vui: câu thường ngày, nói lái, chơi chữ", desc: "Câu cửa miệng hằng ngày, nói lái, chơi chữ đồng âm và những câu châm biếm nhẹ. Học để nói chuyện có duyên, biết đùa đúng lúc, đúng người, và biết dừng khi câu đùa làm người khác buồn.",
+      vocab: ["thuong-ngay", "noi-lai", "cham-biem", "hai-huoc"], showWords: ["thuong-ngay", "noi-lai", "cham-biem"], expr: ["dd05"], sit: [], sitIds: ["ux37", "ux38", "ux39"], think: [], story: ["ks09"], sims: [], pieces: "jokes" }
   ];
 
   /* ---------- Tìm kiếm toàn bộ thư viện ---------- */
@@ -18357,16 +18479,17 @@ NT.eqSims = [
 
   /* Thẻ "Từ của hôm nay": 10 thẻ mỗi ngày, lật để sang từ mới, đổi ngày thì bộ thẻ mới */
   const WOD_N = 10;
-  function wodDeck(firstId) {
+  function wodDeck() {
     const S = st.S, t = today();
-    if (!S.wod || S.wod.d !== t || !Array.isArray(S.wod.ids) || S.wod.ids[0] !== firstId || S.wod.ids.some(x => !NT.byId["w:" + x])) {
+    if (!S.wod || S.wod.d !== t || !Array.isArray(S.wod.ids) || S.wod.ids.length < 2 || S.wod.ids.some(x => !NT.byId["w:" + x])) {
+      const prev = new Set(S.wod && Array.isArray(S.wod.ids) ? S.wod.ids : []);
       let h = 0; for (const ch of t) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
       const rnd = () => { h = (h * 1664525 + 1013904223) >>> 0; return h / 4294967296; };
-      const ok = x => x.id !== firstId && x.m && x.e;
+      const ok = x => x.m && x.e && !prev.has(x.id);
       let pool = NT.words.filter(x => ok(x) && !st.wordState(x.id));
       if (pool.length < WOD_N) pool = NT.words.filter(ok);
       pool = pool.slice();
-      const ids = [firstId];
+      const ids = [];
       while (ids.length < WOD_N && pool.length) ids.push(pool.splice(Math.floor(rnd() * pool.length), 1)[0].id);
       S.wod = { d: t, ids, i: 0 };
       st.save();
@@ -18402,7 +18525,7 @@ NT.eqSims = [
       "ke-chuyen": NT.stories.filter(x => st.isDone("ks:" + x.id)).length / NT.stories.length,
       "luyen-noi": Math.min(1, st.S.log.filter(e => e.mod === "luyen-noi").length / 30)
     };
-    const D0 = wodDeck(w.id);
+    const D0 = wodDeck();
     return `
     <section class="hero">
       <div class="intro">
@@ -19543,6 +19666,7 @@ NT.eqSims = [
       : t.pieces === "jokes" ? { h: "Chuyện cười để luyện kể", note: "Các chuyện cười do NGÔN TỪ tự viết, không đùa về vùng miền, ngoại hình hay giới tính. Đọc thành tiếng, giữ câu chốt đến cuối và ngừng một nhịp trước khi nói.", items: NT.jokes.map(j => ({ title: j.title, text: j.text, note: j.note })), pr: { prompt: "Kể lại một chuyện cười (ở trên hoặc của bạn) theo cách của bạn, trong 1 phút. Giữ câu chốt đến cuối.", hint: "Bối cảnh ngắn, chi tiết cụ thể, ngừng một nhịp, rồi câu chốt. Không tự cười trước.", sample: NT.jokes[7].text, time: 60, checklist: ["Bối cảnh không quá hai câu", "Không lộ câu chốt sớm", "Có một nhịp ngừng trước câu chốt", "Không đùa về một người cụ thể"] } } : null;
     return `${crumb(["Trang chủ", "#"], ["Theo chủ đề", "#chu-de"], t.name)}<h1>${esc(t.name)}</h1><p class="muted">${esc(t.desc)}</p>
       ${ph.length ? `<div class="sec"><h2>${ph.length} mẫu câu</h2></div><p class="small muted">Khung để tham khảo và tự biến tấu cho hợp người nghe, không phải câu để học thuộc.</p><div class="card">${ph.map((x, i) => `<div class="item"><div class="small" style="color:var(--olive);font-weight:600">${i + 1}. ${esc(x.when)}</div><p class="quote" style="margin:4px 0">“${esc(x.say)}”</p><div class="small muted">${esc(x.why)}</div></div>`).join("")}</div>` : ""}
+      ${t.showWords ? t.showWords.map(g => { const G = NT.vocabGroups.find(x => x.id === g); if (!G) return ""; return `<div class="sec"><h2>${esc(G.name)} (${G.items.length})</h2></div><p class="small muted">${esc(G.desc)}</p><div class="card">${G.items.map(i => `<div class="item"><a class="t" href="#tu-vung" data-act="open-word" data-id="${i.id}"><b>${esc(i.w)}</b></a><div class="small">${esc(i.m)}</div><p class="quote" style="margin:6px 0">${esc(i.e)}</p><div class="small muted">${esc(i.n)}</div></div>`).join("")}</div>`; }).join("") : ""}
       ${piece ? `<div class="sec"><h2>${piece.h}</h2></div><p class="small muted">${esc(piece.note)}</p><div class="grid g2">${piece.items.map(p => `<div class="card"><div class="row between"><h3 style="margin:0">${esc(p.title)}</h3>${p.tag ? `<span class="tag">${esc(p.tag)}</span>` : ""}</div><p class="quote" style="white-space:pre-line;margin:10px 0">${esc(p.text)}</p><p class="small muted" style="margin:0">${esc(p.note)}</p></div>`).join("")}</div>
         <div style="margin-top:16px">${NT.practice(Object.assign({ key: "cd-" + t.id, mod: "chu-de", ref: t.id, title: piece.h, label: "Đến lượt bạn", doneKey: "cd:" + t.id, focus: t.pieces === "poems" ? ["tu", "tn"] : ["dd", "tn"], needExample: false }, piece.pr))}</div>` : ""}
       ${sec("Nhóm từ vựng", t.vocab.map(g => { const G = NT.vocabGroups.find(x => x.id === g); return `<div class="item row between"><div><a class="t" href="#tu-vung" data-act="v-goto" data-id="${g}"><b>${esc(G.name)}</b></a><div class="small muted">${G.items.slice(0, 6).map(i => i.w).join(", ")}…</div></div></div>`; }))}
@@ -20262,6 +20386,11 @@ NT.eqSims = [
     if (e.key === "Enter" && e.target.id === "top-q") { e.preventDefault(); location.hash = "tim-kiem"; render(); }
     if ((e.key === "Enter" || e.key === " ") && e.target.classList && e.target.classList.contains("wod-tap")) { e.preventDefault(); e.target.click(); }
   });
+  let wodDay = today();
+  const dayCheck = () => { const t = today(); if (t === wodDay) return; wodDay = t; if (!location.hash || location.hash === "#" || location.hash === "#trang-chu") render(); else { const db = $("#day-bar"); if (db) db.innerHTML = dayBar(); } };
+  setInterval(dayCheck, 60000);
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) dayCheck(); });
+  window.addEventListener("focus", dayCheck);
   let navDepth = 0;
   window.addEventListener("hashchange", () => { navDepth = Math.max(0, navDepth + 1); document.body.classList.remove("nav-open"); render(); });
   NT.on("ai", () => { if (/^#(du-lieu|luyen-noi-mp)/.test(location.hash)) render(); });
